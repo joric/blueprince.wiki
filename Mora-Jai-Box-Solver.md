@@ -1,5 +1,22 @@
 Note that in order to solve the puzzle you must set the color of the corner tiles. You can find it in the clues (e.g. Arch Aries flag color) or just try different colors.
 
+To rearrange the colored tiles, you’ll need to press the colored tiles on the board, each of which have their own functions:
+
+* Gray — Tile acts as an empty space and has no function.
+* Black — Moves all of the tiles in the row one to the right.
+* Red — Turns all white tiles black and all black tiles red.
+* Green — Tile swaps positions with a tile in the opposite position.
+* Yellow — Tile moves up one position.
+* Pink — Rotates every adjacent tile one clockwise position.
+* Purple (Violet) — Tile moves down one position.
+* Orange — Tile changes colors to match the majority of its adjacent tiles. If there adjacent tiles are evenly split, the tile will not change colors.
+* White — Tile expands outwards if there are any adjacent gray tiles. If there are no adjacent gray tiles, the white tile will disappear.
+* Blue — Tile will copy the ability of the tile in the middle of the 3x3 grid.
+
+If you've made a mistake that precludes the ability to solve that puzzle box — such as getting rid of all of your white tiles — you can reset the grid by pressing the symbols in the corner when the color isn’t matching the Realm’s color.
+
+Once all four corner tiles match the Realm’s color, press the symbols to complete the Mora Jai puzzle box.
+
 <details>
 <summary>Picture (click to expand)</summary>
 
