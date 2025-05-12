@@ -14,4 +14,4 @@ Note that in order to solve the puzzle you must set the color of the corner tile
 * https://www.online-python.com/OBbh7oa60v
 * https://brtlgames.itch.io/mora-jai-box-maker
 * https://github.com/tehalexf/mora-jai-solver
-* https://kkawabat.github.io/MoraJaiBox/
+* https://github.com/kkawabat/MoraJaiBox
