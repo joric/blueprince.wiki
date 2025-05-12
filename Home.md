@@ -1,6 +1,6 @@
 Welcome to the blueprince wiki!
 
-Articles: [[Mora Jai Box Solver]]
+Articles: [[Mora Jai Box]]
 
 ## References
 
