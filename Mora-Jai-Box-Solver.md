@@ -1,3 +1,3 @@
 * Live demo: https://joric.github.io/blueprince/jai/
 
-Note that in order to solve the puzzle you must set the color of the corner tiles. You can find it in the clues (e.g. flag color) or just try different colors.
+Note that in order to solve the puzzle you must set the color of the corner tiles. You can find it in the clues (e.g. Arch Aries flag color) or just try different colors.
