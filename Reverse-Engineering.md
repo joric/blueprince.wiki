@@ -1,4 +1,4 @@
-Kudos to [Hyphz](https://www.reddit.com/user/Hyphz/) for the tips.
+Kudos to [Hyphz](https://www.reddit.com/user/Hyphz/) for the posts.
 
 ## Decompiling
 
