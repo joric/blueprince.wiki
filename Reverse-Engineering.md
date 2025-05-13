@@ -87,3 +87,50 @@ And that's not all - on the later weeks, the three slots of the draft have diffe
 
 Also the authors of this game had some kind of freaky obsession with the PlaymakerFSM library and with giving things names like "THE BIG RESET".
 
+Having managed to take a look at some of the code, the RNG appears to be quite a lot not-random. There's a lot of calls to some kind of internal Finite State Machine and constantly shifting probability lists. The deck appears to actually be resorted each time you draft a room (although previously drafted rooms are not added back in)
+
+Yea, it's a bugger to work through because it's il2cpp and so everything is split in half and there's a bunch of code marshalling between the two. There seems to be something called "publisher mode" which gives you free keys and gems and lets you rotate rooms for the entire game, but I couldn't see how it's enabled.
+
+It honestly isn't. The sneaky bugger we're interested in is called "RoomDraftHelper". It has some debugging messages left over in it, which are:
+
+"Indicates how many cards needs to be left in the stack, before starting to offer the next rarity tier. (Free rooms)"
+"Indicates how many cards needs to be left in the stack, before starting to offer the next rarity tier. (Gem rooms)"
+"If set to true, it will invert the final dead end check, only offering 3 dead ends."
+"Define the chance of a particular rarity of rooms being ignored for the next door's draft, if they were in the last draft round."
+
+I have managed to extract part of the FSM but it's very hard to read and massive. It does give a strong suspicion that the game knows when you have no gems and draws gem rooms just to piss you off.
+
+Some more code messing. There's an incredibly suspicious object called Luck Calculator.
+
+What's more interesting is that there's a whole bunch of lists of edge rooms in many more categories than you'd think. I don't know what the names mean, though. Here:
+
+
+EDGE CREEP EAST: Utility Closet, Coat check, Boudoir, East Wing Hall, Pantry.
+EDGE CREEP WEST: Utility Closet, Coat check, Boudoir, West Wing Hall, Pantry.
+EDGE CREEP RARE: Furnance, Mail Room, Gymnasium, Study, Workshop, Gallery, Conference Room, Bunk Room, Maid’s Chamber, Library, Closed Exhibit.
+EDGE CREEP RARE G: Laundry Room, Freezer, Drafting STudio, Foyer, Ballroom, Locksmith, Servant’s Quarters, Walk-In Closet, Vault, Showroom, Attic, Trophy Room, Music Room.
+EDGE ADVANCE WEST G: Veranda, Aquarium, Secret Passage, Nursery, Garage, Kitchen, Courtyard, Patio, Rumpus Room, Laboratory, Pool.
+EDGE RETREAT WEST G: Boiler Room, Laboratory, The Pool, Nursery, Office, Kitchen, Courtyard, Greenhouse, Veranda, Rumpus Room, Aquarium, Secret Passage, Her Ladyship’s Chamber.
+EDGE ADVANCE EAST G: Boiler Room, Secret Passage, The Pool, Nursery, Greenhouse, Kitchen, Courtyard, Veranda, Office, Rumpus Room, Aquarium, Laboratory, Master Bedroom.
+EDGE RETREAT EAST G: Veranda, The Pool, Secret Passage, Nursery, Patio, Kitchen, Courtyard, Office, Rumpus Room, Aquarium, Laboratory, Master Bedroom.
+EDGE PIERCE EAST: Terrace, Library, Coat Check, Boudoir, East Wing Hall, Pantry, Utility Closet, Bunk Room, Master Bedroom, Dovecote.
+EDGE PIERCE WEST: Terrace, Library, Coat Check, Boudoir, Pantry, West Wing Hall, Utility CLoset, Bunk Room, Dovecote.
+EDGE PIERCE G: Patio, Walk In Closet, Nursery, Office, Kitchen, Courtyard, Aquarium, Laboratory, The Pool.
+EDGE PIERCE RARE: Furnace, Mail Room, Wine Cellar, Study, Gymnasium, Maid’s Chamber, Conference Room, Closed Exhibit.
+EDGE PIERCE RARE G: Vault, Locksmith, Freezer, Attic, Music Room, Trophy Room, Servant’s Quarters, Laundry Room.
+
+So some actual legit gameplay questions.
+
+After West Gate: I noticed that the Shelter activated on the Lavatory when I drafted it. Does the Lavatory actually have any negative effects other than being a dead end that doesn't have any other bonus?
+
+Rare Draft: Is there any actual point to the Chamber of Mirrors apart from screwing you by adding all your throwaways back into the deck? I got to the central button and it took me to an upside-down version where I couldn't do anything.
+
+Parlor: Some of the puzzles seem to be awkwardly designed and have short circuits. For example, I just got "One of the other statements is false." "One of the other boxes contains gems." "If you replace ONE in the other statements with BOTH they would both be false." I didn't bother working out the knights and knaves, I just opened the second box straight away because it being false is the only statement that could place the gems in a single box.
+
+I think it shows the flaw in the game that when I got the Gallery it was late and I was tired but since you can't save in the middle and ending the day would mean having to wait however-long-it-takes to draw the Gallery again, I just looked them up. Some of the explanations I saw attached to them just seemed like BS. I hope they're wrong and there's more convincing ones than (2nd Gallery picture) "P on da R(ight)"
+
+A non-exhaustive thing from reverse engineering: The probability distribution of rooms changes on weeks 2 and 3.
+
+
+
+
