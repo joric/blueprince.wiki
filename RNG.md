@@ -34,6 +34,10 @@ However, here's the snag: a lot of this game isn't in that code. Most of the pro
 
 So next step is: BepinEx ILCPP win64 6.0.0 and RunTimeUnityEditor Bepin6 IL2CPP v6.0. The object tree for this game is big, so expect a few seconds of lag when you hit F12. The place to look in the object tree is in "__SYSTEM/THE DRAFT/Draft Code" and nearby items (capitals sic). There's a probabilities object and a whole bunch of room lists.
 
+There is a dumper out there to generate a header file for Ghidra, information is pretty limited and the closest thing you will find to a guide is this:
+
+* https://gist.github.com/BadMagic100/47096cbcf64ec0509cf75d48cfbdaea5
+
 ### SomethingAwful
 
 * https://forums.somethingawful.com/showthread.php?threadid=4086243&pagenumber=31
