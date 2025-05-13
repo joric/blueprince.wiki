@@ -15,7 +15,7 @@ Orange | Changes colors to match the majority of its adjacent tiles. If they are
 White  | Expands outwards if there are any adjacent gray tiles. If there are none, the tile disappears.
 Blue   | Copies the ability of the tile in the middle of the 3x3 grid.
 
-If you've made a mistake that precludes the ability to solve that puzzle box (such as getting rid of all of your white tiles) you can reset the grid by pressing the symbols in the corner when the color isn't matching.
+If you've made a mistake (such as getting rid of all of your white tiles) you can reset the grid by pressing the symbols in the corner when the color isn't matching.
 
 <details>
 <summary>Pictures (click to expand)</summary>
