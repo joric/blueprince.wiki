@@ -1,5 +1,9 @@
 ### Reddit
 
+* https://www.reddit.com/r/BluePrince/comments/1jyghzo/some_tips_for_skeptical_players_of_the_blue_prince/mna7f58/
+
+Should also note. The game makes the probability curves significantly easier on day 7 and then again on day 14. So if you’re suddenly hitting 46 on those days, don’t start crowing about skill!
+
 * https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng/
 
 So, like a lot of people I got rather frustrated with the RNG in this game, especially in the context that it's essentially using a gambling mechanic to encourage you to spend more time on the game than you otherwise would.
