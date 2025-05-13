@@ -69,7 +69,7 @@ The boxes say:
 | There are two false statements                                   | This is the only true statement                            | The white box is empty                                                                                          | WHITE    |
 | Only one statement is false                                      | Only one statement is true                                 | The gems are in a box with a false statement                                                                    | WHITE    |
 
-Other solutions:
+Latest additions:
 
 | Day | Blue Box                                                         | White Box                                                      | Black Box                                                                                                       | Solution |
 |-----|------------------------------------------------------------------|----------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|
