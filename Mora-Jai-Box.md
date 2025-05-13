@@ -1,6 +1,6 @@
 * Live demo: https://joric.github.io/blueprince/
 
-Order to solve the puzzle you must know the color of the corner tiles. You can find it in the clues (e.g. Arch Aries flag color) or just try different colors. Once all four corner tiles match the Realm's color, press the corners to complete the Mora Jai box.
+Order to solve the puzzle you must know the color of the corner tiles. You can find it in the clues (e.g. Arch Aries flag color) or just guess by pressing the corners (wrong color resets the puzzle). Once all four corner tiles match the color, press the corners to complete the Mora Jai box.
 
 Color  | Action
 -------|---------
@@ -15,7 +15,7 @@ Orange | Changes colors to match the majority of its adjacent tiles. If they are
 White  | Expands outwards if there are any adjacent gray tiles. If there are none, the tile disappears.
 Blue   | Copies the ability of the tile in the middle of the 3x3 grid.
 
-If you've made a mistake that precludes the ability to solve that puzzle box (such as getting rid of all of your white tiles) you can reset the grid by pressing the symbols in the corner when the color isn’t matching the Realm’s color.
+If you've made a mistake that precludes the ability to solve that puzzle box (such as getting rid of all of your white tiles) you can reset the grid by pressing the symbols in the corner when the color isn't matching.
 
 <details>
 <summary>Pictures (click to expand)</summary>
