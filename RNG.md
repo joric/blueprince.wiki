@@ -14,3 +14,10 @@ But I think I've found:
 Rooms that cost gems are in separate category lists. If the game keeps giving you gem rooms when you have no gems, it knows exactly what it's doing.
 * There was at some point a display that showed the probability information on rooms on the draft screen, but the code seems to have been removed. There was also a "publisher mode" which let you give yourself gems and keys and rotate rooms freely, but only a help texture seems to be left. There are some "cheat objects" left in the scene graph.
 * Internally this game is nowhere near as serious as it feels in play :)
+
+Weird find of the day. RoomDraftContext::RedraftSlot seems to use this logic:
+
+* Try once to pick a room
+* If that didn't work, try again to pick a room
+* If that didn't work, pick the Closet (!)
+
