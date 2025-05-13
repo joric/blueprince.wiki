@@ -29,6 +29,7 @@ Once all four corner tiles match the Realm’s color, press the symbols to compl
 
 * https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 * https://www.online-python.com/OBbh7oa60v
+* https://www.reddit.com/r/BluePrince/comments/1jwyu8z/late_game_puzzle_help_box/
 * https://brtlgames.itch.io/mora-jai-box-maker
 * https://github.com/tehalexf/mora-jai-solver
 * https://github.com/kkawabat/MoraJaiBox
