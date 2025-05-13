@@ -1,8 +1,8 @@
+The solution is supposed to be logical. In case if two contradicting boxes the 3rd box has the prize.
+
 1. There will be at least one box that displays only true statements.
 2. There will be at least one box that displays only false statements.
 3. Only one box has a prize within. The other two are always empty.
-
-There should be a logical solution. In case if two contradicting boxes and no other logical solution the 3rd box has the prize.
 
 <details>
 <summary>The boxes say (click to expand)</summary>
