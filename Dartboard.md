@@ -1,16 +1,15 @@
-The colors represent algebraic processes:
+The colors represent algebraic processes. Innermost colors execute first and expand clockwise. The bullseye is applied after each level.
 
 * Green: Addition
 * Yellow: Subtraction
 * Pink: Multiplication
 * Purple: Division
 
-You need to prioritize the innermost colors first, those closer to the center, before those at the edges.
-
 More rules here https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
 
 ## References
 
+* https://www.gamespot.com/gallery/blue-prince-billiards-darts-puzzle-solution/2900-6422/
 * https://www.reddit.com/r/BluePrince/comments/1k3vfa9/i_made_an_interactive_solver_for_the_billiards
 * https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
 * https://github.com/adamrb/blue-prince-dartboard-puzzle-solver
