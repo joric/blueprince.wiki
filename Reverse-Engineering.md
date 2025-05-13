@@ -128,8 +128,6 @@ Rare Draft: Is there any actual point to the Chamber of Mirrors apart from screw
 
 Parlor: Some of the puzzles seem to be awkwardly designed and have short circuits. For example, I just got "One of the other statements is false." "One of the other boxes contains gems." "If you replace ONE in the other statements with BOTH they would both be false." I didn't bother working out the knights and knaves, I just opened the second box straight away because it being false is the only statement that could place the gems in a single box.
 
-I think it shows the flaw in the game that when I got the Gallery it was late and I was tired but since you can't save in the middle and ending the day would mean having to wait however-long-it-takes to draw the Gallery again, I just looked them up. Some of the explanations I saw attached to them just seemed like BS. I hope they're wrong and there's more convincing ones than (2nd Gallery picture) "P on da R(ight)"
-
 A non-exhaustive thing from reverse engineering: The probability distribution of rooms changes on weeks 2 and 3.
 
 
