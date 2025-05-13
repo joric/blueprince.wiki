@@ -1,6 +1,6 @@
 Welcome to the blueprince wiki!
 
-Notable articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]], [[RNG]].
+Notable articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]], [[Drafting]].
 
 ## TL;DR
 
