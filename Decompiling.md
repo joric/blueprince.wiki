@@ -49,7 +49,7 @@ Weird find of the day. RoomDraftContext::RedraftSlot seems to use this logic:
 * If that didn't work, try again to pick a room
 * If that didn't work, pick the Closet (!)
 
-#### Probabilites
+### Tables
 
 * https://forums.somethingawful.com/showthread.php?threadid=4086243&pagenumber=31
 
