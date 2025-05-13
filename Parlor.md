@@ -72,7 +72,7 @@ There should be a logical solution. In case if two contradicting boxes and no ot
 
 </details>
 
-Community solutions:
+More solutions:
 
 | Blue Box                                                         | White Box                                                  | Black Box                                                                                                       | Solution | Day |
 |------------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|----:|
