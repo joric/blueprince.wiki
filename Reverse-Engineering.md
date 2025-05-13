@@ -122,8 +122,6 @@ EDGE PIERCE RARE: Furnace, Mail Room, Wine Cellar, Study, Gymnasium, Maid’s Ch
 EDGE PIERCE RARE G: Vault, Locksmith, Freezer, Attic, Music Room, Trophy Room, Servant’s Quarters, Laundry Room.
 ```
 
-So some actual legit gameplay questions.
-
 After West Gate: I noticed that the Shelter activated on the Lavatory when I drafted it. Does the Lavatory actually have any negative effects other than being a dead end that doesn't have any other bonus?
 
 Rare Draft: Is there any actual point to the Chamber of Mirrors apart from screwing you by adding all your throwaways back into the deck? I got to the central button and it took me to an upside-down version where I couldn't do anything.
