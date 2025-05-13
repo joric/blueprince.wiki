@@ -1,3 +1,5 @@
+Cudos to [Hyphz](https://www.reddit.com/user/Hyphz/) for reverse engineering this game.
+
 ### Reddit
 
 * https://www.reddit.com/r/BluePrince/comments/1jyghzo/some_tips_for_skeptical_players_of_the_blue_prince/mna7f58/
