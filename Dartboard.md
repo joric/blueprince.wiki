@@ -7,8 +7,6 @@ The edges/scores on the dartboard are numbered from 1 to 20. The smaller section
 
 You need to prioritize the innermost colors first, those closer to the center, before those at the edges.
 
-Exponents are designated by a square symbol in the center of the board. It usually has a color that matches one of the operations. In this case, it's purple, which means we need to find the exponential result from the quotient.
-
 More rules here https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
 
 ## References
