@@ -1,4 +1,4 @@
-The edges/scores on the dartboard are numbered from 1 to 20. The smaller sections have colors that represent algebraic processes:
+The colors represent algebraic processes:
 
 * Green: Addition
 * Yellow: Subtraction
