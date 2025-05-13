@@ -21,3 +21,40 @@ Weird find of the day. RoomDraftContext::RedraftSlot seems to use this logic:
 * If that didn't work, try again to pick a room
 * If that didn't work, pick the Closet (!)
 
+Posted on SomethingAwful:
+
+* https://forums.somethingawful.com/showthread.php?threadid=4086243&pagenumber=31
+
+At the start of the game your percentage probabilities for drawing each room rarity on each rank are:
+
+```
+Rank Common Standard Unusual Rare
+1    99.48  0.5      0.01    0.01          
+2    99.28  0.7      0.01    0.01    
+3    97.89  2        0.1     0.01    
+4    95.49  4        0.5     0.01    
+5    91.95  7        1       0.05    
+6    89.65  7.5      2.5     0.35    
+7    88.6   8        3       0.4     
+8    87.5   8.5      3.5     0.5     
+9    86     9        4       1       
+```
+
+However, these change as you play. The game has 4 probability schedules: "Week 1", "Week 2", "Week 3", and "Solarium". So just taking more days increases your probabilities. As an example, by week 3, here's the chart:
+
+```
+Rank Common Standand Unusual Rare
+1    91.8   7        1       0.2
+2    89.7   8        2       0.3
+3    87.5   9        3       0.5
+4    74.3   20       5       0.7
+5    71     22       6       1
+6    64     28.5     7.5     2
+7    60     28       9       3
+8    57     29.9     10      3.5
+9    56     30       11      3
+```
+
+And that's not all - on the later weeks, the three slots of the draft have different probabilities, with the right hand slots notably more likely to get rarer prints.
+
+Also the authors of this game had some kind of freaky obsession with the PlaymakerFSM library and with giving things names like "THE BIG RESET".
