@@ -12,7 +12,7 @@ There is a lot of content but the game is pretty much unplayable as is. I use th
 
 * https://flingtrainer.com/trainer/blue-prince-trainer/
 
-It does not allow setting 0 values though, but I was able to get [Key of Aries](https://www.gamespot.com/gallery/blue-prince-treasure-trove-royal-scepter/2900-6456/) by spending all my stuff beforehand. Note that if you end your day in the "Coat Check" room while "Blessing of the Monk" is active, the next day the room will be removed from the inner pool and you won't find it there.
+It does not allow setting 0 values though, but I was able to get [Key of Aries](https://www.gamespot.com/gallery/blue-prince-treasure-trove-royal-scepter/2900-6456/) by spending all my stuff. If you end your day in the "Coat Check" room while "Blessing of the Monk" is active, the next day the room will be removed from the inner pool.
 
 ## References
 
