@@ -1,4 +1,4 @@
-The solution is supposed to be logical. In case if two contradicting boxes the 3rd box has the prize.
+The solution is supposed to be logical. In case if two clearly contradicting boxes the 3rd box has the prize.
 
 1. There will be at least one box that displays only true statements.
 2. There will be at least one box that displays only false statements.
