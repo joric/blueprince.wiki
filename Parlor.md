@@ -72,6 +72,16 @@ There should be a logical solution. In case if two contradicting boxes and no ot
 
 </details>
 
+Community solutions:
+
+| Blue Box                                                         | White Box                                                  | Black Box                                                                                                       | Solution | Day |
+|------------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|----:|
+| The gems are in the only true box.                               | Only one statement is true.                                | The gems are in the blue box.                                                                                   | BLACK    |  -  |
+| This box's statement is both true and false.                     | The blue box contains the gems if its statement is false.  | This statement is as true as the white box's statement                                                          | BLUE     |  -  |
+| Only one box is true                                             | The black box contains the gems                            | The blue box contains the gems                                                                                  | WHITE    |  -  |
+| The gems are in this box                                         | This statement is of no help at all                        | The gems are in the blue box                                                                                    | BLUE     |  43 |
+| The gems are in the black box                                    | Every statement with the word black is false               | The gems are in the blue box                                                                                    | BLACK    |  44 |
+
 ## References 
 
 * https://gamerant.com/blue-prince-parlor-game-solution-three-boxes-puzzle-white-blue-black-box/
