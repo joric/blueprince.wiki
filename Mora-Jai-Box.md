@@ -1,6 +1,6 @@
 * Live demo: https://joric.github.io/blueprince/
 
-Order to solve the puzzle you must know the color of the corner tiles. You can find it in the clues (e.g. Arch Aries flag color) or just try different colors. Once all four corner tiles match the Realm's color, press the corners to complete the Mora Jai puzzle box.
+Order to solve the puzzle you must know the color of the corner tiles. You can find it in the clues (e.g. Arch Aries flag color) or just try different colors. Once all four corner tiles match the Realm's color, press the corners to complete the Mora Jai box.
 
 Color  | Action
 -------|---------
