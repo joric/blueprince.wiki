@@ -16,14 +16,6 @@ There is a dumper out there to generate a header file for Ghidra, information is
 
 ## RNG
 
-### Curves
-
-* https://www.reddit.com/r/BluePrince/comments/1jyghzo/some_tips_for_skeptical_players_of_the_blue_prince/mna7f58/
-
-Should also note. The game makes the probability curves significantly easier on day 7 and then again on day 14. So if you’re suddenly hitting 46 on those days, don’t start crowing about skill!
-
-I mean the easier curve helps everything. You’re like 10x more likely to get rare rooms on day 21 than day 1.
-
 ### Tips
 
 * https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng/
@@ -48,6 +40,15 @@ Weird find of the day. RoomDraftContext::RedraftSlot seems to use this logic:
 * Try once to pick a room
 * If that didn't work, try again to pick a room
 * If that didn't work, pick the Closet (!)
+
+### Curves
+
+* https://www.reddit.com/r/BluePrince/comments/1jyghzo/some_tips_for_skeptical_players_of_the_blue_prince/mna7f58/
+
+Should also note. The game makes the probability curves significantly easier on day 7 and then again on day 14. So if you’re suddenly hitting 46 on those days, don’t start crowing about skill!
+
+I mean the easier curve helps everything. You’re like 10x more likely to get rare rooms on day 21 than day 1.
+
 
 ### Misc
 
