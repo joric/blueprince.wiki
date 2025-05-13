@@ -1,4 +1,4 @@
-The solution is supposed to be logical. In case if two opposing statements on the boxes the 3rd box has the prize.
+The solution is supposed to be logical. In case if two equally possible but opposing statements on the boxes the 3rd box has the prize.
 
 1. There will be at least one box that displays only true statements.
 2. There will be at least one box that displays only false statements.
