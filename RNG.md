@@ -1,3 +1,5 @@
+### Reddit
+
 * https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng/
 
 So, like a lot of people I got rather frustrated with the RNG in this game, especially in the context that it's essentially using a gambling mechanic to encourage you to spend more time on the game than you otherwise would.
