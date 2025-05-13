@@ -1,14 +1,28 @@
 Kudos to [Hyphz](https://www.reddit.com/user/Hyphz/) for reverse engineering.
 
-## RNG
+### Decompiling
 
-### Reddit
+* https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng/mndw7j9/
+
+Ill2CppDumper-net6-v6.7.46 and Ghidra 11.3.1 plus potentially a .NET DLL analyser will get you started on the code. However, reading il2cpp'ed code is a pain in the ass - everything is NULL checked, meaning that there's a huge nest of IF statements in the decompiled output, and the CPP compiler also sticks in an anonymous function for almost any duplicated code. The class you're looking to start with for the RNG is RoomDraftHelper. There's a lot of other code for Rooms, but most of it is to do with displaying the rooms you can see while culling the ones that can't be visible to increase performance.
+
+However, here's the snag: a lot of this game isn't in that code. Most of the probability data is in Unity objects. Plus, a lot of the game logic is in PlaymakerFsms.
+
+So next step is: BepinEx ILCPP win64 6.0.0 and RunTimeUnityEditor Bepin6 IL2CPP v6.0. The object tree for this game is big, so expect a few seconds of lag when you hit F12. The place to look in the object tree is in "__SYSTEM/THE DRAFT/Draft Code" and nearby items (capitals sic). There's a probabilities object and a whole bunch of room lists.
+
+There is a dumper out there to generate a header file for Ghidra, information is pretty limited and the closest thing you will find to a guide is this:
+
+* https://gist.github.com/BadMagic100/47096cbcf64ec0509cf75d48cfbdaea5
+
+#### Curves
 
 * https://www.reddit.com/r/BluePrince/comments/1jyghzo/some_tips_for_skeptical_players_of_the_blue_prince/mna7f58/
 
 Should also note. The game makes the probability curves significantly easier on day 7 and then again on day 14. So if you’re suddenly hitting 46 on those days, don’t start crowing about skill!
 
 I mean the easier curve helps everything. You’re like 10x more likely to get rare rooms on day 21 than day 1.
+
+### Tips
 
 * https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng/
 
@@ -33,22 +47,7 @@ Weird find of the day. RoomDraftContext::RedraftSlot seems to use this logic:
 * If that didn't work, try again to pick a room
 * If that didn't work, pick the Closet (!)
 
-
-#### Decompiling
-
-* https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng/mndw7j9/
-
-Ill2CppDumper-net6-v6.7.46 and Ghidra 11.3.1 plus potentially a .NET DLL analyser will get you started on the code. However, reading il2cpp'ed code is a pain in the ass - everything is NULL checked, meaning that there's a huge nest of IF statements in the decompiled output, and the CPP compiler also sticks in an anonymous function for almost any duplicated code. The class you're looking to start with for the RNG is RoomDraftHelper. There's a lot of other code for Rooms, but most of it is to do with displaying the rooms you can see while culling the ones that can't be visible to increase performance.
-
-However, here's the snag: a lot of this game isn't in that code. Most of the probability data is in Unity objects. Plus, a lot of the game logic is in PlaymakerFsms.
-
-So next step is: BepinEx ILCPP win64 6.0.0 and RunTimeUnityEditor Bepin6 IL2CPP v6.0. The object tree for this game is big, so expect a few seconds of lag when you hit F12. The place to look in the object tree is in "__SYSTEM/THE DRAFT/Draft Code" and nearby items (capitals sic). There's a probabilities object and a whole bunch of room lists.
-
-There is a dumper out there to generate a header file for Ghidra, information is pretty limited and the closest thing you will find to a guide is this:
-
-* https://gist.github.com/BadMagic100/47096cbcf64ec0509cf75d48cfbdaea5
-
-### SomethingAwful
+#### Probabilites
 
 * https://forums.somethingawful.com/showthread.php?threadid=4086243&pagenumber=31
 
