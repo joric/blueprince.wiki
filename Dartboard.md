@@ -1,4 +1,4 @@
-The colors represent algebraic processes. Innermost colors execute first, then apply bullseye op, then expand clockwise.
+The colors represent algebraic processes. Innermost colors execute first, then expand clockwise. The bullseye operation is applied on each level.
 
 * Green: Addition
 * Yellow: Subtraction
