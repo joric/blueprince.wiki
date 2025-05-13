@@ -49,7 +49,7 @@ Weird find of the day. RoomDraftContext::RedraftSlot seems to use this logic:
 * If that didn't work, try again to pick a room
 * If that didn't work, pick the Closet (!)
 
-### Tables
+### Misc
 
 * https://forums.somethingawful.com/showthread.php?threadid=4086243&pagenumber=31
 
@@ -87,7 +87,7 @@ And that's not all - on the later weeks, the three slots of the draft have diffe
 
 Also the authors of this game had some kind of freaky obsession with the PlaymakerFSM library and with giving things names like "THE BIG RESET".
 
-### Misc
+* https://forums.somethingawful.com/showthread.php?threadid=4086243&userid=40311
 
 Having managed to take a look at some of the code, the RNG appears to be quite a lot not-random. There's a lot of calls to some kind of internal Finite State Machine and constantly shifting probability lists. The deck appears to actually be resorted each time you draft a room (although previously drafted rooms are not added back in)
 
