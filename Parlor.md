@@ -72,7 +72,7 @@ The solution is supposed to be logical. In case if two clearly contradicting box
 
 </details>
 
-More solutions:
+Per day:
 
 | Blue Box                                                         | White Box                                                  | Black Box                                                                                                       | Solution | Day |
 |------------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|:---:|
