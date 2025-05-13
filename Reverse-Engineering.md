@@ -24,7 +24,7 @@ Should also note. The game makes the probability curves significantly easier on 
 
 I mean the easier curve helps everything. You’re like 10x more likely to get rare rooms on day 21 than day 1.
 
-### Misc
+### Tips
 
 * https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng/
 
@@ -86,6 +86,8 @@ Rank Common Standand Unusual Rare
 And that's not all - on the later weeks, the three slots of the draft have different probabilities, with the right hand slots notably more likely to get rarer prints.
 
 Also the authors of this game had some kind of freaky obsession with the PlaymakerFSM library and with giving things names like "THE BIG RESET".
+
+### Misc
 
 Having managed to take a look at some of the code, the RNG appears to be quite a lot not-random. There's a lot of calls to some kind of internal Finite State Machine and constantly shifting probability lists. The deck appears to actually be resorted each time you draft a room (although previously drafted rooms are not added back in)
 
