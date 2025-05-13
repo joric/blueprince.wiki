@@ -23,6 +23,17 @@ Weird find of the day. RoomDraftContext::RedraftSlot seems to use this logic:
 * If that didn't work, try again to pick a room
 * If that didn't work, pick the Closet (!)
 
+
+#### Decompiling
+
+* https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng/mndw7j9/
+
+Ill2CppDumper-net6-v6.7.46 and Ghidra 11.3.1 plus potentially a .NET DLL analyser will get you started on the code. However, reading il2cpp'ed code is a pain in the ass - everything is NULL checked, meaning that there's a huge nest of IF statements in the decompiled output, and the CPP compiler also sticks in an anonymous function for almost any duplicated code. The class you're looking to start with for the RNG is RoomDraftHelper. There's a lot of other code for Rooms, but most of it is to do with displaying the rooms you can see while culling the ones that can't be visible to increase performance.
+
+However, here's the snag: a lot of this game isn't in that code. Most of the probability data is in Unity objects. Plus, a lot of the game logic is in PlaymakerFsms.
+
+So next step is: BepinEx ILCPP win64 6.0.0 and RunTimeUnityEditor Bepin6 IL2CPP v6.0. The object tree for this game is big, so expect a few seconds of lag when you hit F12. The place to look in the object tree is in "__SYSTEM/THE DRAFT/Draft Code" and nearby items (capitals sic). There's a probabilities object and a whole bunch of room lists.
+
 ### SomethingAwful
 
 * https://forums.somethingawful.com/showthread.php?threadid=4086243&pagenumber=31
@@ -61,12 +72,3 @@ And that's not all - on the later weeks, the three slots of the draft have diffe
 
 Also the authors of this game had some kind of freaky obsession with the PlaymakerFSM library and with giving things names like "THE BIG RESET".
 
-### Decompiling
-
-* https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng/mndw7j9/
-
-Ill2CppDumper-net6-v6.7.46 and Ghidra 11.3.1 plus potentially a .NET DLL analyser will get you started on the code. However, reading il2cpp'ed code is a pain in the ass - everything is NULL checked, meaning that there's a huge nest of IF statements in the decompiled output, and the CPP compiler also sticks in an anonymous function for almost any duplicated code. The class you're looking to start with for the RNG is RoomDraftHelper. There's a lot of other code for Rooms, but most of it is to do with displaying the rooms you can see while culling the ones that can't be visible to increase performance.
-
-However, here's the snag: a lot of this game isn't in that code. Most of the probability data is in Unity objects. Plus, a lot of the game logic is in PlaymakerFsms.
-
-So next step is: BepinEx ILCPP win64 6.0.0 and RunTimeUnityEditor Bepin6 IL2CPP v6.0. The object tree for this game is big, so expect a few seconds of lag when you hit F12. The place to look in the object tree is in "__SYSTEM/THE DRAFT/Draft Code" and nearby items (capitals sic). There's a probabilities object and a whole bunch of room lists.
