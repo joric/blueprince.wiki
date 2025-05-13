@@ -1,4 +1,4 @@
-Note that in order to solve the puzzle you must set the color of the corner tiles. You can find it in the clues (e.g. Arch Aries flag color) or just try different colors.
+Order to solve the puzzle you must know the color of the corner tiles. You can find it in the clues (e.g. Arch Aries flag color) or just try different colors.
 
 <details>
 <summary>Game rules (click to expand)</summary>
