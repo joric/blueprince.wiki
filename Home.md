@@ -4,7 +4,7 @@ Articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]].
 
 ## TL;DR
 
-_I think your testosterone has to be below a certain level to enjoy this game. That's my theory. Cause you have to enjoy just to being bust around and have very little volition._ -- [Jonathan Blow](https://www.twitch.tv/videos/2432437318?t=1h38m42s)
+_I think your testosterone has to be below a certain level to enjoy this game. That's my theory. Cause you have to enjoy just to being bust around and have very little volition._ ([Jonathan Blow](https://www.twitch.tv/videos/2432437318?t=1h38m42s))
 
 ## Trainers
 
