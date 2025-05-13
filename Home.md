@@ -8,7 +8,7 @@ _I think your testosterone has to be below a certain level to enjoy this game. T
 
 ## Trainers
 
-There is a lot of content but the game but it's pretty much unplayable. I recommend this trainer for unlimited dice and 2.5x speed:
+Tons of content but the game but it's pretty much unplayable. I recommend this trainer for unlimited dice and 2.5x speed:
 
 * https://flingtrainer.com/trainer/blue-prince-trainer/
 
