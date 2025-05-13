@@ -21,7 +21,7 @@ Weird find of the day. RoomDraftContext::RedraftSlot seems to use this logic:
 * If that didn't work, try again to pick a room
 * If that didn't work, pick the Closet (!)
 
-Posted on SomethingAwful:
+### SomethingAwful
 
 * https://forums.somethingawful.com/showthread.php?threadid=4086243&pagenumber=31
 
@@ -59,7 +59,7 @@ And that's not all - on the later weeks, the three slots of the draft have diffe
 
 Also the authors of this game had some kind of freaky obsession with the PlaymakerFSM library and with giving things names like "THE BIG RESET".
 
-## Decompiling
+### Decompiling
 
 * https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng/mndw7j9/
 
