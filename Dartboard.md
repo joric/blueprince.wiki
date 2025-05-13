@@ -1,4 +1,4 @@
-The colors represent algebraic operators. Innermost colors execute first, then expanding outward (circular direction doesn't matter). The operator in the bullseye is applied on each level after the corresponding colors are computed.
+The colors represent algebraic operators. Innermost colors execute first, then expand outward (circular direction doesn't matter). The operator in the bullseye is applied on each level after the corresponding colors are computed.
 
 * Green: Addition
 * Yellow: Subtraction
