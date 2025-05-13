@@ -1,6 +1,6 @@
 Kudos to [Hyphz](https://www.reddit.com/user/Hyphz/) for reverse engineering.
 
-### Decompiling
+## Decompiling
 
 * https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng/mndw7j9/
 
@@ -14,7 +14,9 @@ There is a dumper out there to generate a header file for Ghidra, information is
 
 * https://gist.github.com/BadMagic100/47096cbcf64ec0509cf75d48cfbdaea5
 
-#### Curves
+## RNG
+
+### Curves
 
 * https://www.reddit.com/r/BluePrince/comments/1jyghzo/some_tips_for_skeptical_players_of_the_blue_prince/mna7f58/
 
