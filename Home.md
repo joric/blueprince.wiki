@@ -4,7 +4,7 @@ Articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]].
 
 _I think your testosterone has to be below a certain level to enjoy this game. That's my theory. Cause you have to enjoy just to being bust around and have very little volition._ -- [Jonathan Blow](https://www.twitch.tv/videos/2432437318?t=1h38m42s)
 
-The game is pretty much unplayable due to RNG, I recommend this trainer (you get unlimited dice throw and 2.5x speed):
+That could be a great game but it's pretty much unplayable now due to RNG, I recommend this trainer for unlimited dice and 2.5x speed:
 
 * https://flingtrainer.com/trainer/blue-prince-trainer/
 
