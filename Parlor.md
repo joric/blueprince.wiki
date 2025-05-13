@@ -4,7 +4,8 @@
 
 There should be a logical solution. In case if two contradicting boxes and no other logical solution the 3rd box has the prize.
 
-The boxes say:
+<details>
+<summary>The boxes say (click to expand)</summary>
 
 | Blue Box                                                         | White Box                                                  | Black Box                                                                                                       | Solution |
 |------------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|
@@ -69,17 +70,9 @@ The boxes say:
 | There are two false statements                                   | This is the only true statement                            | The white box is empty                                                                                          | WHITE    |
 | Only one statement is false                                      | Only one statement is true                                 | The gems are in a box with a false statement                                                                    | WHITE    |
 
-Latest additions:
-
-| Day | Blue Box                                                         | White Box                                                      | Black Box                                                                                                       | Solution |
-|-----|------------------------------------------------------------------|----------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|
-|  -  | The gems are in the only true box.                               | Only one statement is true.                                    | The gems are in the blue box.                                                                                   | BLACK    |
-|  -  | This box's statement is both true and false.                     | The blue box contains the gems if its statement is false.      | This statement is as true as the white box's statement                                                          | BLUE     |
-|  -  | Only one box is true                                             | The black box contains the gems                                | The blue box contains the gems                                                                                  | WHITE    |
-|  43 | The gems are in this box                                         | This statement is of no help at all                            | The gems are in the blue box                                                                                    | BLUE     |
-|  44 | The gems are in the black box | Every statement with the word black is false | The gems are in the blue box | BLACK
-
+</details>
 
 ## References 
 
 * https://gamerant.com/blue-prince-parlor-game-solution-three-boxes-puzzle-white-blue-black-box/
+* https://www.reddit.com/r/BluePrince/comments/1k45il6/guide_solve_every_parlor_puzzle_using_truth_tables/
