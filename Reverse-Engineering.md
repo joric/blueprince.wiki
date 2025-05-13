@@ -24,7 +24,7 @@ Should also note. The game makes the probability curves significantly easier on 
 
 I mean the easier curve helps everything. You’re like 10x more likely to get rare rooms on day 21 than day 1.
 
-### Tips
+### Misc
 
 * https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng/
 
