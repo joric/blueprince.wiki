@@ -104,7 +104,7 @@ Some more code messing. There's an incredibly suspicious object called Luck Calc
 
 What's more interesting is that there's a whole bunch of lists of edge rooms in many more categories than you'd think. I don't know what the names mean, though. Here:
 
-
+```
 EDGE CREEP EAST: Utility Closet, Coat check, Boudoir, East Wing Hall, Pantry.
 EDGE CREEP WEST: Utility Closet, Coat check, Boudoir, West Wing Hall, Pantry.
 EDGE CREEP RARE: Furnance, Mail Room, Gymnasium, Study, Workshop, Gallery, Conference Room, Bunk Room, Maid’s Chamber, Library, Closed Exhibit.
@@ -118,6 +118,7 @@ EDGE PIERCE WEST: Terrace, Library, Coat Check, Boudoir, Pantry, West Wing Hall,
 EDGE PIERCE G: Patio, Walk In Closet, Nursery, Office, Kitchen, Courtyard, Aquarium, Laboratory, The Pool.
 EDGE PIERCE RARE: Furnace, Mail Room, Wine Cellar, Study, Gymnasium, Maid’s Chamber, Conference Room, Closed Exhibit.
 EDGE PIERCE RARE G: Vault, Locksmith, Freezer, Attic, Music Room, Trophy Room, Servant’s Quarters, Laundry Room.
+```
 
 So some actual legit gameplay questions.
 
