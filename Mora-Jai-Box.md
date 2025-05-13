@@ -15,7 +15,7 @@ General rules:
 * White — Tile expands outwards if there are any adjacent gray tiles. If there are no adjacent gray tiles, the white tile will disappear.
 * Blue — Tile will copy the ability of the tile in the middle of the 3x3 grid.
 
-If you've made a mistake that precludes the ability to solve that puzzle box — such as getting rid of all of your white tiles — you can reset the grid by pressing the symbols in the corner when the color isn’t matching the Realm’s color.
+If you've made a mistake that precludes the ability to solve that puzzle box (such as getting rid of all of your white tiles) you can reset the grid by pressing the symbols in the corner when the color isn’t matching the Realm’s color.
 
 Once all four corner tiles match the Realm’s color, press the symbols to complete the Mora Jai puzzle box.
 
