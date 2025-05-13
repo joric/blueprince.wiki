@@ -1,4 +1,4 @@
-Cudos to [Hyphz](https://www.reddit.com/user/Hyphz/) for reverse engineering tips.
+Cudos to [Hyphz](https://www.reddit.com/user/Hyphz/) for reverse engineering.
 
 ### Reddit
 
