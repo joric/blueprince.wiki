@@ -11,8 +11,8 @@ General rules:
 * Yellow - Tile moves up one position.
 * Pink - Rotates every adjacent tile one clockwise position.
 * Purple - Tile moves down one position.
-* Orange - Tile changes colors to match the majority of its adjacent tiles. If there adjacent tiles are evenly split, the tile will not change colors.
-* White - Tile expands outwards if there are any adjacent gray tiles. If there are no adjacent gray tiles, the white tile will disappear.
+* Orange - Tile changes colors to match the majority of its adjacent tiles. If they are evenly split, the color stays the same.
+* White - Tile expands outwards if there are any adjacent gray tiles. If there are none, the tile disappears.
 * Blue - Tile will copy the ability of the tile in the middle of the 3x3 grid.
 
 If you've made a mistake that precludes the ability to solve that puzzle box (such as getting rid of all of your white tiles) you can reset the grid by pressing the symbols in the corner when the color isn’t matching the Realm’s color.
