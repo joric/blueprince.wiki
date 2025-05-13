@@ -5,7 +5,7 @@ The solution is supposed to be logical. In case if two clearly contradicting box
 3. Only one box has a prize within. The other two are always empty.
 
 <details>
-<summary>The boxes say (click to expand)</summary>
+<summary>The cheat sheet (click to expand)</summary>
 
 | Blue Box                                                         | White Box                                                  | Black Box                                                                                                       | Solution |
 |------------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|
