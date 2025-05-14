@@ -28,14 +28,15 @@ In order to solve the puzzle you must establish the color of the corner tiles. I
 
 ## Alternatives
 
-Listed in order of appearance.
+Listed in order of appearance (newest first).
 
-### louislourson
+### zzAIMoo
 
-Python script only, no Web.
+Uses a mix of BFS (Breadth First Search) up to 7 steps, if that doesn't solve it then uses IDDFS.
 
-* Source code: https://www.online-python.com/OBbh7oa60v
-* Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
+* Web: https://zzaimoo.github.io
+* Source code: https://github.com/zzAIMoo/zzaimoo.github.io
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1kmgu66/i_have_created_a_solver_for_one_of_the_puzzle/
 
 ### kkawabat
 
@@ -51,13 +52,13 @@ Simple solver, supports text import.
 * Web: https://tehalexf.github.io/mora-jai-solver/
 * Source code: https://github.com/tehalexf/mora-jai-solver/
 
-### zzAIMoo
+### louislourson
 
-Uses a mix of BFS (Breadth First Search) up to 7 steps, if that doesn't solve it then uses IDDFS.
+Python script only, no Web.
 
-* Web: https://zzaimoo.github.io
-* Source code: https://github.com/zzAIMoo/zzaimoo.github.io
-* Reddit: https://www.reddit.com/r/BluePrince/comments/1kmgu66/i_have_created_a_solver_for_one_of_the_puzzle/
+* Source code: https://www.online-python.com/OBbh7oa60v
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
+
 
 ## References
 
