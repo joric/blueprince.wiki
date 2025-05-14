@@ -28,8 +28,6 @@ In order to solve the puzzle you must establish the color of the corner tiles. I
 
 ## Alternatives
 
-Listed in order of appearance (newest first).
-
 ### zzAIMoo
 
 Uses a mix of BFS (Breadth First Search) up to 7 steps, if that doesn't solve it then uses IDDFS.
