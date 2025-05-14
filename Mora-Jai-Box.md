@@ -34,8 +34,8 @@ Blue   | Copies the ability of the tile in the middle of the 3x3 grid.
 
 Python script only, no Web.
 
-* Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 * Source code: https://www.online-python.com/OBbh7oa60v
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 
 ### kkawabat
 
@@ -56,8 +56,8 @@ Simple solver, supports text import.
 Uses a mix of BFS (Breadth First Search) up to 7 steps, if that doesn't solve it then uses IDDFS.
 
 * Web: https://zzaimoo.github.io
-* Reddit: https://www.reddit.com/r/BluePrince/comments/1kmgu66/i_have_created_a_solver_for_one_of_the_puzzle/
 * Source code: https://github.com/zzAIMoo/zzaimoo.github.io
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1kmgu66/i_have_created_a_solver_for_one_of_the_puzzle/
 
 ## References
 
