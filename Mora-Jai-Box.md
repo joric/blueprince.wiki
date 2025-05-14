@@ -1,6 +1,7 @@
 In order to solve the puzzle you must establish the color of the corner tiles. You can find it in the clues (e.g. Arch Aries flag color) or just guess by pressing the corners (wrong color resets the puzzle).
 
 * Live demo: https://joric.github.io/blueprince/
+* Source code: https://github.com/joric/blueprince/
 
 ## Rules
 
