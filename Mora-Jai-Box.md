@@ -40,7 +40,7 @@ Uses a mix of BFS (Breadth First Search) up to 7 steps, if that doesn't solve it
 
 ### kkawabat
 
-Not a solver, but rather a simulator. Includes all the Mora Jai Box puzzles from the game.
+Not a solver, but rather a simulator. Includes a lot of original Mora Jai Box puzzles from the game.
 
 * Web: https://kkawabat.github.io/MoraJaiBox/
 * Source code: https://github.com/kkawabat/MoraJaiBox
