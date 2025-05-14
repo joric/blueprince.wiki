@@ -25,7 +25,7 @@ Blue   | Copies the ability of the tile in the middle of the 3x3 grid.
 
 ## Alternatives
 
-* https://zzaimoo.github.io/ (https://redd.it/1kmgu66)
+* https://zzaimoo.github.io
 
 ## References
 
