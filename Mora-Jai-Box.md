@@ -49,7 +49,7 @@ Not a solver, but rather a simulator. Includes a lot of original Mora Jai Box pu
 
 ### tehalexf
 
-Simple solver, supports text import (use uppercase letters with spaces, line breaks for rows).
+Experimental solver, supports text import (use uppercase letters with spaces, line breaks for rows).
 
 * Web: https://tehalexf.github.io/mora-jai-solver/
 * Source code: https://github.com/tehalexf/mora-jai-solver/
