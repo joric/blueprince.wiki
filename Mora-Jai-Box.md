@@ -25,13 +25,33 @@ Blue   | Copies the ability of the tile in the middle of the 3x3 grid.
 
 ## Alternatives
 
-* https://www.online-python.com/OBbh7oa60v
-* https://tehalexf.github.io/mora-jai-solver/
-* https://kkawabat.github.io/MoraJaiBox/
-* https://zzaimoo.github.io
+### louislourson
+
+Python script only, no Web.
+
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
+* Source code: https://www.online-python.com/OBbh7oa60v
+
+### kkawabat
+
+This is the most advanced version, includes all puzzles from the game.
+
+* Web: https://kkawabat.github.io/MoraJaiBox/
+* Source code: https://github.com/kkawabat/MoraJaiBox
+
+### tehalexf
+
+Simple version, supports import/export.
+
+* Web: https://tehalexf.github.io/mora-jai-solver/
+* Source code: https://github.com/tehalexf/mora-jai-solver/
+
+### zzaimoo
+
+* Web: https://zzaimoo.github.io
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1kmgu66/i_have_created_a_solver_for_one_of_the_puzzle/
+* Source code: https://github.com/zzAIMoo/zzaimoo.github.io
 
 ## References
 
 * https://www.reddit.com/r/BluePrince/comments/1jwyu8z/late_game_puzzle_help_box
-* https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
-* https://www.reddit.com/r/BluePrince/comments/1kmgu66/i_have_created_a_solver_for_one_of_the_puzzle/
