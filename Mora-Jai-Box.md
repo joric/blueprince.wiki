@@ -62,5 +62,6 @@ Python script only, no Web.
 ## References
 
 * https://www.reddit.com/r/BluePrince/comments/1jwyu8z/late_game_puzzle_help_box
+* https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-to-solve
 * https://gamerant.com/blue-prince-all-sanctum-mora-jai-puzzle-box-solutions/
 
