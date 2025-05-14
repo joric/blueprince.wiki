@@ -31,3 +31,5 @@ Blue   | Copies the ability of the tile in the middle of the 3x3 grid.
 * https://brtlgames.itch.io/mora-jai-box-maker
 * https://github.com/tehalexf/mora-jai-solver
 * https://github.com/kkawabat/MoraJaiBox
+* https://www.reddit.com/r/BluePrince/comments/1kmgu66/i_have_created_a_solver_for_one_of_the_puzzle/
+* https://zzaimoo.github.io/
