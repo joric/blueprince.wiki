@@ -25,14 +25,13 @@ Blue   | Copies the ability of the tile in the middle of the 3x3 grid.
 
 ## Alternatives
 
+* https://www.online-python.com/OBbh7oa60v
+* https://tehalexf.github.io/mora-jai-solver/
+* https://kkawabat.github.io/MoraJaiBox/
 * https://zzaimoo.github.io
 
 ## References
 
 * https://www.reddit.com/r/BluePrince/comments/1jwyu8z/late_game_puzzle_help_box
 * https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
-* https://www.online-python.com/OBbh7oa60v
-* https://github.com/tehalexf/mora-jai-solver
-* https://github.com/kkawabat/MoraJaiBox
 * https://www.reddit.com/r/BluePrince/comments/1kmgu66/i_have_created_a_solver_for_one_of_the_puzzle/
-* https://zzaimoo.github.io/
