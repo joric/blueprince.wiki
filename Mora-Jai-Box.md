@@ -7,8 +7,6 @@ In order to solve the puzzle you must establish the color of the corner tiles. I
 
 ## Rules
 
-Colors in order of appearance:
-
 * Gray   - Acts as an empty space and has no function.
 * Black  - Moves all of the tiles in the row one to the right.
 * Red    - Turns all white tiles black and all black tiles red.
@@ -29,6 +27,8 @@ Colors in order of appearance:
 </details>
 
 ## Alternatives
+
+Listed in order of appearance.
 
 ### louislourson
 
