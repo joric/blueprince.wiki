@@ -46,7 +46,9 @@ Simple solver, supports text import.
 * Web: https://tehalexf.github.io/mora-jai-solver/
 * Source code: https://github.com/tehalexf/mora-jai-solver/
 
-### zzaimoo
+### zzAIMoo
+
+Uses a mix of BFS (Breadth First Search) up to 7 steps, if that doesn't solve it then uses IDDFS.
 
 * Web: https://zzaimoo.github.io
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1kmgu66/i_have_created_a_solver_for_one_of_the_puzzle/
