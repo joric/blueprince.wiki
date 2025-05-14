@@ -54,7 +54,7 @@ Simple solver, supports text import.
 
 ### louislourson
 
-Python script only, no Web.
+Python script only, no GUI.
 
 * Source code: https://www.online-python.com/OBbh7oa60v
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
