@@ -1,9 +1,5 @@
 * Live demo: https://joric.github.io/blueprince/
 
-Alternative solvers:
-
-* https://zzaimoo.github.io/ (https://redd.it/1kmgu66)
-
 In order to solve the puzzle you must establish the color of the corner tiles. You can find it in the clues (e.g. Arch Aries flag color) or just guess by pressing the corners (wrong color resets the puzzle).
 
 Color  | Action
@@ -26,6 +22,10 @@ Blue   | Copies the ability of the tile in the middle of the 3x3 grid.
 <br>_Mora Jai Box ad (behind the first sanctum door)_
 
 </details>
+
+## Alternatives
+
+* https://zzaimoo.github.io/ (https://redd.it/1kmgu66)
 
 ## References
 
