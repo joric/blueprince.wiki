@@ -56,7 +56,7 @@ Python script only, no GUI.
 
 ### tehalexf
 
-Very early experimental solver, supports text import (list colors, e.g. "red", with spaces, line breaks for rows).
+Very early experimental solver, supports text import (color names, e.g. "red", with spaces, line breaks for rows).
 
 * Web: https://tehalexf.github.io/mora-jai-solver/
 * Source code: https://github.com/tehalexf/mora-jai-solver/
