@@ -1,7 +1,9 @@
-In order to solve the puzzle you must establish the color of the corner tiles. You can find it in the clues (e.g. Arch Aries flag color) or just guess by pressing the corners (wrong color resets the puzzle).
+My solver, based on this reddit post: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 
 * Web: https://joric.github.io/blueprince/
 * Source code: https://github.com/joric/blueprince/
+
+In order to solve the puzzle you must establish the color of the corner tiles. You can find it in the clues (e.g. Arch Aries flag color) or just guess by pressing the corners (wrong color resets the puzzle).
 
 ## Rules
 
