@@ -47,19 +47,19 @@ Not a solver, but rather a simulator. Includes a lot of original Mora Jai Box pu
 * Web: https://kkawabat.github.io/MoraJaiBox/
 * Source code: https://github.com/kkawabat/MoraJaiBox
 
-### tehalexf
-
-Experimental solver, supports text import (use uppercase letters with spaces, line breaks for rows).
-
-* Web: https://tehalexf.github.io/mora-jai-solver/
-* Source code: https://github.com/tehalexf/mora-jai-solver/
-
 ### louislourson
 
 Python script only, no GUI.
 
 * Source code: https://www.online-python.com/OBbh7oa60v
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
+
+### tehalexf
+
+Very early experimental solver, supports text import (use uppercase letters with spaces, line breaks for rows).
+
+* Web: https://tehalexf.github.io/mora-jai-solver/
+* Source code: https://github.com/tehalexf/mora-jai-solver/
 
 ## References
 
