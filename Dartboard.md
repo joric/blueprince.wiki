@@ -7,12 +7,20 @@ The colors represent algebraic operators. Innermost colors execute first, then e
 
 More rules here https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
 
+## Solvers
+
+### adamrb
+
+* Web: https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1k3vfa9/i_made_an_interactive_solver_for_the_billiards
+* Source code: https://github.com/adamrb/blue-prince-dartboard-puzzle-solver/
+
+### brenno-lugon
+
+* Web: https://brenno-lugon.github.io/blue-prince-darts-puzzle
+* Source code: https://github.com/brenno-lugon/blue-prince-darts-puzzle
+
 ## References
 
 * https://www.gamespot.com/gallery/blue-prince-billiards-darts-puzzle-solution/2900-6422/
-* https://www.reddit.com/r/BluePrince/comments/1k3vfa9/i_made_an_interactive_solver_for_the_billiards
-* https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
-* https://github.com/adamrb/blue-prince-dartboard-puzzle-solver
-* https://brenno-lugon.github.io/blue-prince-darts-puzzle
-* https://github.com/brenno-lugon/blue-prince-darts-puzzle
 
