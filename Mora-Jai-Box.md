@@ -7,6 +7,8 @@ In order to solve the puzzle you must establish the color of the corner tiles. I
 
 ## Rules
 
+From https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-to-solve
+
 * Gray   - Acts as an empty space and has no function.
 * Black  - Moves all of the tiles in the row one to the right.
 * Red    - Turns all white tiles black and all black tiles red.
@@ -61,7 +63,6 @@ Python script only, no GUI.
 
 ## References
 
-* https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-to-solve
 * https://gamerant.com/blue-prince-all-sanctum-mora-jai-puzzle-box-solutions/
 * https://www.reddit.com/r/BluePrince/comments/1jwyu8z/late_game_puzzle_help_box
 
