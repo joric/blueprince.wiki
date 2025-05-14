@@ -37,7 +37,7 @@ Python script only, no Web.
 
 ### kkawabat
 
-Not a solver, but rather a simulator. Includes all the Mora Jai puzzles from the game.
+Not a solver, but rather a simulator. Includes all the Mora Jai Box puzzles from the game.
 
 * Web: https://kkawabat.github.io/MoraJaiBox/
 * Source code: https://github.com/kkawabat/MoraJaiBox
