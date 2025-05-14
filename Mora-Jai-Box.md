@@ -41,7 +41,7 @@ This is the most advanced version, includes all puzzles from the game.
 
 ### tehalexf
 
-Simple version, supports import/export.
+Simple solver, supports text import.
 
 * Web: https://tehalexf.github.io/mora-jai-solver/
 * Source code: https://github.com/tehalexf/mora-jai-solver/
