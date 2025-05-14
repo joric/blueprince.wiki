@@ -72,7 +72,7 @@ The solution is supposed to be logical. In case if two opposing statements on th
 
 </details>
 
-More solutions:
+Additional solutions:
 
 | Blue Box                                                         | White Box                                                  | Black Box                                                                                                       | Solution | Day |
 |------------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|:---:|
