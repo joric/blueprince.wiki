@@ -1,4 +1,4 @@
-My solver, based on this post: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
+Based on this post: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 
 * Web: https://joric.github.io/blueprince/
 * Source code: https://github.com/joric/blueprince/
