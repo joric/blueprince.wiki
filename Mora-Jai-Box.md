@@ -1,5 +1,9 @@
 * Live demo: https://joric.github.io/blueprince/
 
+Alternative solvers:
+
+* https://zzaimoo.github.io/ (https://redd.it/1kmgu66)
+
 In order to solve the puzzle you must establish the color of the corner tiles. You can find it in the clues (e.g. Arch Aries flag color) or just guess by pressing the corners (wrong color resets the puzzle).
 
 Color  | Action
@@ -28,7 +32,6 @@ Blue   | Copies the ability of the tile in the middle of the 3x3 grid.
 * https://www.reddit.com/r/BluePrince/comments/1jwyu8z/late_game_puzzle_help_box
 * https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 * https://www.online-python.com/OBbh7oa60v
-* https://brtlgames.itch.io/mora-jai-box-maker
 * https://github.com/tehalexf/mora-jai-solver
 * https://github.com/kkawabat/MoraJaiBox
 * https://www.reddit.com/r/BluePrince/comments/1kmgu66/i_have_created_a_solver_for_one_of_the_puzzle/
