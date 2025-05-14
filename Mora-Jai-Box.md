@@ -14,9 +14,9 @@ Colors in order of appearance:
 * Red    - Turns all white tiles black and all black tiles red.
 * Yellow - Moves up one position.
 * Purple - Moves down one position.
-* Pink   - Rotates every adjacent tile one clockwise position.
 * Orange - Changes colors to match the majority of its adjacent tiles. If they are evenly split, the color stays the same.
 * White  - Expands outwards if there are any adjacent gray tiles. If there are none, the tile disappears.
+* Pink   - Rotates every adjacent tile one clockwise position.
 * Green  - Swaps positions with a tile in the opposite position.
 * Blue   - Copies the ability of the tile in the middle of the 3x3 grid.
 
