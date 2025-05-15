@@ -7,7 +7,7 @@ Based on this post: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_
 
 Click on the title to toggle between edit and simulation modes.
 
-In order to solve the puzzle you must know the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners (wrong color resets the puzzle).
+In order to solve the puzzle you must know the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners in the game (wrong color resets the puzzle).
 
 ### Alternatives
 
