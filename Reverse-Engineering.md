@@ -16,8 +16,9 @@ There is a dumper out there to generate a header file for Ghidra, information is
 
 ## Savefiles
 
+* https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2
 
-There are tools that allow decoding Unity save files in es3 format, such as [Blue Prince save files](https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2), i.e. EasySave3 format. They appear to be AES-encrypted JSON files. You can dump AES password with [MelonLoader](https://youtu.be/g-sC2k0OM-I).
+There are tools that allow decoding Unity save files in es3 format, such as Blue Prince save files, i.e. EasySave3 format. They appear to be AES-encrypted JSON files. You can dump AES password with [MelonLoader](https://youtu.be/g-sC2k0OM-I).
 
 * https://github.com/alextusinean/es3-editor (NodeJS-based, online version: https://es3.tusinean.ro/)
 * https://github.com/BEMZ01/LethalCompanySaveEditor (Python, also GUI tool for Windows)
@@ -25,8 +26,6 @@ There are tools that allow decoding Unity save files in es3 format, such as [Blu
 This is how you can unlock vault 370, for example (search for "370 Opened" on web):
 
 Savefiles are located at `%HOMEPATH%\AppData\LocalLow\Dogubomb\BLUE PRINCE\storage`.
-
-* https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2
 
 0. If you have a current save, make a backup in case anything goes wrong.
 1. Upload your save to https://es3.tusinean.ro/, under the Decryption heading.
