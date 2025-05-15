@@ -14,7 +14,7 @@ There is a dumper out there to generate a header file for Ghidra, information is
 
 * https://gist.github.com/BadMagic100/47096cbcf64ec0509cf75d48cfbdaea5
 
-## Savefiles
+## Save files
 
 * https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2
 
@@ -25,7 +25,7 @@ There are tools that allow decoding Unity save files in es3 format, such as Blue
 
 This is how you can unlock vault 370, for example (search for "370 Opened" on web):
 
-Savefiles are located at `%HOMEPATH%\AppData\LocalLow\Dogubomb\BLUE PRINCE\storage`.
+Save files are located at `%HOMEPATH%\AppData\LocalLow\Dogubomb\BLUE PRINCE\storage`.
 
 0. If you have a current save, make a backup in case anything goes wrong.
 1. Upload your save to https://es3.tusinean.ro/, under the Decryption heading.
