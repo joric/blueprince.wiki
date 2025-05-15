@@ -1,3 +1,9 @@
+## Solvers
+
+* https://github.com/TheShiftingQuiet/Blue-Prince-Parlor-Solver
+
+## Rules
+
 The solution is supposed to be logical. In case if two opposing statements on the boxes the remaining box has the prize.
 
 1. There will be at least one box that displays only true statements.
