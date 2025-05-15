@@ -1,12 +1,3 @@
-The colors represent algebraic operators. Innermost colors execute first, then expand outward (circular direction doesn't matter). The operator in the bullseye is applied on each level after the corresponding colors are computed.
-
-* Green: Addition
-* Yellow: Subtraction
-* Pink: Multiplication
-* Purple: Division
-
-More rules here https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
-
 ## Solvers
 
 ### adamrb
@@ -19,6 +10,17 @@ More rules here https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
 
 * Web: https://brenno-lugon.github.io/blue-prince-darts-puzzle
 * Source code: https://github.com/brenno-lugon/blue-prince-darts-puzzle
+
+## Rules
+
+The colors represent algebraic operators. Innermost colors execute first, then expand outward (circular direction doesn't matter). The operator in the bullseye is applied on each level after the corresponding colors are computed.
+
+* Green: Addition
+* Yellow: Subtraction
+* Pink: Multiplication
+* Purple: Division
+
+More rules here https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
 
 ## References
 
