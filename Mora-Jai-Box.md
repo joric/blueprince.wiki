@@ -1,4 +1,4 @@
-## Solver
+## Solvers
 
 Based on this post: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 
