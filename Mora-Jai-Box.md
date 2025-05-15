@@ -25,6 +25,7 @@ Not a solver, but rather a simulator. Includes a lot of original Mora Jai Box pu
 
 * Web: https://kkawabat.github.io/MoraJaiBox/
 * Source code: https://github.com/kkawabat/MoraJaiBox
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1jwyu8z/late_game_puzzle_help_box
 
 #### louislourson
 
@@ -70,5 +71,4 @@ From https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-
 ## References
 
 * https://gamerant.com/blue-prince-all-sanctum-mora-jai-puzzle-box-solutions/
-* https://www.reddit.com/r/BluePrince/comments/1jwyu8z/late_game_puzzle_help_box
 
