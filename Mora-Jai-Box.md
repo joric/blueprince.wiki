@@ -1,3 +1,5 @@
+## Solver
+
 Based on this post: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 
 * Web: https://joric.github.io/blueprince/
@@ -6,6 +8,37 @@ Based on this post: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_
 Click on the title to toggle between edit and simulation modes.
 
 In order to solve the puzzle you must establish the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners (wrong color resets the puzzle).
+
+### Alternatives
+
+#### zzAIMoo
+
+Uses a mix of BFS (Breadth First Search) up to 7 steps, if that doesn't solve it then uses IDDFS.
+
+* Web: https://zzaimoo.github.io
+* Source code: https://github.com/zzAIMoo/zzaimoo.github.io
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1kmgu66/i_have_created_a_solver_for_one_of_the_puzzle/
+
+#### kkawabat
+
+Not a solver, but rather a simulator. Includes a lot of original Mora Jai Box puzzles from the game.
+
+* Web: https://kkawabat.github.io/MoraJaiBox/
+* Source code: https://github.com/kkawabat/MoraJaiBox
+
+#### louislourson
+
+Python script only, no GUI.
+
+* Source code: https://www.online-python.com/OBbh7oa60v
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
+
+#### tehalexf
+
+Very early experimental solver, supports text import (lowercase color names) and simulation mode.
+
+* Web: https://tehalexf.github.io/mora-jai-solver/
+* Source code: https://github.com/tehalexf/mora-jai-solver/
 
 ## Rules
 
@@ -32,36 +65,7 @@ From https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-
 
 </details>
 
-## Alternatives
 
-### zzAIMoo
-
-Uses a mix of BFS (Breadth First Search) up to 7 steps, if that doesn't solve it then uses IDDFS.
-
-* Web: https://zzaimoo.github.io
-* Source code: https://github.com/zzAIMoo/zzaimoo.github.io
-* Reddit: https://www.reddit.com/r/BluePrince/comments/1kmgu66/i_have_created_a_solver_for_one_of_the_puzzle/
-
-### kkawabat
-
-Not a solver, but rather a simulator. Includes a lot of original Mora Jai Box puzzles from the game.
-
-* Web: https://kkawabat.github.io/MoraJaiBox/
-* Source code: https://github.com/kkawabat/MoraJaiBox
-
-### louislourson
-
-Python script only, no GUI.
-
-* Source code: https://www.online-python.com/OBbh7oa60v
-* Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
-
-### tehalexf
-
-Very early experimental solver, supports text import (lowercase color names) and simulation mode.
-
-* Web: https://tehalexf.github.io/mora-jai-solver/
-* Source code: https://github.com/tehalexf/mora-jai-solver/
 
 ## References
 
