@@ -273,6 +273,8 @@ Other solutions:
 
 ### Sigils
 
+Taken from https://www.gamespot.com/gallery/blue-prince-sigil-puzzle-sanctum-solution/2900-6451/
+
 Sigil 1: Plate
 
 * Inner motes: 5x chips
