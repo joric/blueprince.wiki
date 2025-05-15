@@ -22,7 +22,7 @@ There are tools that allow decoding Unity save files in es3 format, such as [Blu
 * https://github.com/alextusinean/es3-editor (NodeJS-based, online version: https://es3.tusinean.ro/)
 * https://github.com/BEMZ01/LethalCompanySaveEditor (Python, also GUI tool for Windows)
 
-How to unlock vault 370 (search for "370 Opened" on web):
+This is how you can unlock vault 370, for example (search for "370 Opened" on web):
 
 * https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2
 
