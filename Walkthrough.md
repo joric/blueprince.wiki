@@ -1,3 +1,10 @@
+### Room 46
+
+From https://youtu.be/h5K1kUce-CA
+
+![blue_prince_1](https://github.com/user-attachments/assets/b037e4fe-79ae-4ad2-8da2-637cb82109c4)
+
+
 ## Walkthrough
 
 ### Codes
@@ -161,12 +168,6 @@ Box | Content
 233 | 20 Coins, 1 Allowance Token, 1 compromised forged Passport
 304 | 3 Gems, 1 Upgrade Disk, 1 forged Passport for "Jean Ribbon"
 370 | (needs room 46) 3 Gems, 20 Coins, 1 note from Mary to H. S. Sinclair, 1 Sanctum Key
-
-### Room 46
-
-Taken from https://youtu.be/h5K1kUce-CA
-
-![blue_prince_1](https://github.com/user-attachments/assets/b037e4fe-79ae-4ad2-8da2-637cb82109c4)
 
 ### Time Safe
 
