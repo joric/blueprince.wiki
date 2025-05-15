@@ -269,6 +269,19 @@ See [[Parlor]] for solvers.
 
 </details>
 
+### Sanctum Keys
+
+* https://www.gamespot.com/gallery/blue-prince-found-floorplans-blueprints/2900-6455/
+
+* First key: "Found here on the furthest rank." (Room 46)
+* Second key: "Locked tight in the vault of a bank." (Vault deposit box 370)
+* Third key: "High up among all the clocks." (Clock Tower puzzle)
+* Fourth key: "Beneath all the docks." (bottom of the Reservoir)
+* Fifth key: "Held by a king on his throne." (Throne room, needs floorplan from Blackbridge Grotto)
+* Sixth key: "Left in a station by one of your own." (Safehouse accessible by the boat at water level 6)
+* Seventh key: "A major if you draft it quite late." (Music room, less than 3 rooms remaining in the manor, or draft it as outer room)
+* Eighth key: "Behind the last door of eight." (Mechanarium drafted after 7 gear rooms, needs floor plan from big gear level 2)
+
 ### Sigils
 
 Taken from https://www.gamespot.com/gallery/blue-prince-sigil-puzzle-sanctum-solution/2900-6451/
