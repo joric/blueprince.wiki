@@ -1,6 +1,7 @@
 ## Solvers
 
-* https://github.com/TheShiftingQuiet/Blue-Prince-Parlor-Solver
+* Web: https://theshiftingquiet.github.io/Blue-Prince-Parlor-Solver/
+* Source code: https://github.com/TheShiftingQuiet/Blue-Prince-Parlor-Solver
 
 ## Rules
 
