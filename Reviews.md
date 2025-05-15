@@ -2,8 +2,6 @@
 
 ### Jonathan Blow
 
-Video:
-
 [![](https://i3.ytimg.com/vi/yDcChtbT6uQ/maxresdefault.jpg)](https://youtu.be/yDcChtbT6uQ)
 
 "This is very close to being a really interesting, fun game, okay? But it's designed by somebody who hates you. And that prevents it from actually being fun." https://www.twitch.tv/videos/2430874510?t=0h34m58s
