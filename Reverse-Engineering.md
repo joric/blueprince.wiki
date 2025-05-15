@@ -16,9 +16,15 @@ There is a dumper out there to generate a header file for Ghidra, information is
 
 ## Savefiles
 
-* https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2
 
-How i unlocked vault 370 (search for "370 Opened" you edit more ofc
+There are tools that allow decoding Unity save files in es3 format, such as [Blue Prince save files](https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2), i.e. EasySave3 format. They appear to be AES-encrypted JSON files. You can dump AES password with [MelonLoader](https://youtu.be/g-sC2k0OM-I).
+
+* https://github.com/alextusinean/es3-editor, https://es3.tusinean.ro/ (NodeJS-based, but server-side only)
+* https://github.com/BEMZ01/LethalCompanySaveEditor (Python, also GUI tool for Windows)
+
+How i unlocked vault 370 (search for "370 Opened" you edit more ofc.
+
+* https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2
 
 0. If you have a current save, make a backup in case anything goes wrong.
 1. Upload your save to https://es3.tusinean.ro/, under the Decryption heading.
@@ -31,10 +37,6 @@ D#vnrl%TI_9q0euFPIx+wKRuNx%Aja2-AtuH1jtMSk2k%H1jXjUPor08QaeQE=p5l=LAIWaSYms-68SY
 5. Once you're done, upload it to the website again in the encryption section, and then download the encrypted save.
 6. Change the name to match the original save game name and put it back in the save folder.
 
-There are tools that allow decoding Unity save files in es3 format, such as [Blue Prince save files](https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2), i.e. EasySave3 format. They appear to be AES-encrypted JSON files. You can dump AES password with [MelonLoader](https://youtu.be/g-sC2k0OM-I).
-
-* https://github.com/alextusinean/es3-editor, https://es3.tusinean.ro/ (NodeJS-based, but server-side only)
-* https://github.com/BEMZ01/LethalCompanySaveEditor (Python, also GUI tool for Windows)
 
 ## RNG
 
