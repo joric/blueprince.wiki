@@ -127,6 +127,8 @@ You'll need to draft out the estate until you get 6 rooms with each chess piece 
 * The King can be found in the Office, and the Throne Room.
 * The Queen can be found in the Study, as well as Her Ladyship's Chamber.
 
+Conservatory blueprint can be dug up near the campfire. Conservatory can be spawned only in the corner.
+
 ### Throne
 
 The Crown of Blueprints is found in Room 46. With all three items, you're ready to complete the challenge.
