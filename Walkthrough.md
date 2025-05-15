@@ -323,6 +323,9 @@ Sigil 8: Diamond
 * Rays: 5x smooth curved lines (upper half)
 * Border: Shaded boxes
 
+### Mora Jai Boxes
+
+See [[Mora Jai Box]].
 
 ## References
 
