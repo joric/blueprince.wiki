@@ -39,6 +39,7 @@ D#vnrl%TI_9q0euFPIx+wKRuNx%Aja2-AtuH1jtMSk2k%H1jXjUPor08QaeQE=p5l=LAIWaSYms-68SY
 5. Once you're done, upload it to the website again in the encryption section, and then download the encrypted save.
 6. Change the name to match the original save game name and put it back in the save folder.
 
+In this case, search for "370 Opened" and set all them to true (there are 4 occurences, for all user profiles). Upload to site, download encrypted, rename to MtHollyBlueprint.es3 and you're good to go.
 
 ## RNG
 
