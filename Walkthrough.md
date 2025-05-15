@@ -309,7 +309,7 @@ Sigil 3: Mountain | * Inner motes: 5x square boxes<br>* Rays: Lightning strikes<
 Sigil 4: Hourglass | * Inner motes: 5x flowers<br>* Rays: 3x triple rods<br>* Border: Horizontal and vertical lines
 Sigil 5: Heart | * Inner motes: 8x triple vertical lines<br>* Rays: 4x skewers<br>* Border: Alternating reversed triangles
 Sigil 6: Cap | * Inner motes: 8x control pads<br>* Rays: 8x singular straight lines<br>* Border: Hollowed circles
-Sigil 7: Jigsaw | * Inner motes: 8x Nordic sun wheel--i.e. circles with bars and dots<br>* Rays: 5x wavy curved lines<br>* Border: Tire treads
+Sigil 7: Jigsaw | * Inner motes: 8x Nordic sun wheel, i.e. circles with bars and dots<br>* Rays: 5x wavy curved lines<br>* Border: Tire treads
 Sigil 8: Diamond | * Inner motes: 4x double triangles (bottom half)<br>* Rays: 5x smooth curved lines (upper half)<br>* Border: Shaded boxes
 
 ### Mora Jai Boxes
