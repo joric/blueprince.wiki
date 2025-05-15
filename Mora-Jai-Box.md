@@ -3,6 +3,8 @@ Based on this post: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_
 * Web: https://joric.github.io/blueprince/
 * Source code: https://github.com/joric/blueprince/
 
+Click on the title to toggle between edit and simulation modes.
+
 In order to solve the puzzle you must establish the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners (wrong color resets the puzzle).
 
 ## Rules
