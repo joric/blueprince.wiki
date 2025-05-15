@@ -149,7 +149,8 @@ Box | Content
 
 ### Room 46
 
-![](blue_prince_1.png)
+![blue_prince_1](https://github.com/user-attachments/assets/b037e4fe-79ae-4ad2-8da2-637cb82109c4)
+
 
 ### Time Safe
 
