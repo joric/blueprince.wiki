@@ -301,7 +301,7 @@ Taken from https://www.gamespot.com/gallery/blue-prince-found-floorplans-bluepri
 
 Taken from https://www.gamespot.com/gallery/blue-prince-sigil-puzzle-sanctum-solution/2900-6451/
 
-| # | Symbol    | Settings
+| Door | Symbol    | Settings
 |---|-----------|----------
 | 1 | Plate     | * Inner motes: 5x chips<br>* Rays: 3x Byzantine crosses<br>* Border: Small and large opaque circles
 | 2 | Pentagon  | * Inner motes: 8x double triangles<br>* Rays: 4x Byzantine crosses<br>* Border: Wavy lines
