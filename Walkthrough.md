@@ -47,6 +47,19 @@ THINK PONDER REALIZE RUMINATE
 * West door — Behind the breakable wall in the Secret Garden. Break the brick wall behind the valve handwheel with a Power Hammer to reveal another valve handwheel. Turn the wheel and reverse the direction of the arrows to find the secondary lever.
 * North door — Behind the throne in the Throne Room, a secret floor plan that can be found somewhere on the estate.
 
+### Shrine
+
+| Shrine blessing | 3 Days | 4 Days | 5 Days | 6 Days | 7 Days |
+|-----------------|--------|--------|--------|--------|--------|
+| Dancer          | 1      | 17     | 33     | 49     | 65     |
+| High Roller     | 3      | 19     | 35     | 51     | 67     |
+| Gardener        | 5      | 21     | 37     | 53     | 69     |
+| Chef            | 7      | 27     | 43     | 59     | 75     |
+| Red General     | 9      | 25     | 41     | 57     | 73     |
+| Tinkerer        | 11     | 23     | 39     | 55     | 71     |
+| Monk            | 13     | 29     | 45     | 61     | 77     |
+| Berry Picker    | 15     | 31     | 47     | 63     | 79     |
+
 ### Microchips
 
 Microchips reappear the next day on their old places, no digging/breaking needed.
