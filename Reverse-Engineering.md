@@ -14,6 +14,21 @@ There is a dumper out there to generate a header file for Ghidra, information is
 
 * https://gist.github.com/BadMagic100/47096cbcf64ec0509cf75d48cfbdaea5
 
+## Savefiles
+
+* https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2
+
+How i unlocked vault 370 (search for "370 Opened" you edit more ofc
+
+0. If you have a current save, make a backup in case anything goes wrong.
+1. Upload your save to es3.tusinean.ro/, under the Decryption heading.
+2. For the encryption password, use the following: D#vnrl%TI_9q0euFPIx+wKRuNx%Aja2-AtuH1jtMSk2k%H1jXjUPor08QaeQE=p5l=LAIWaSYms-68SYVS0PPoWxgM1B8?8tirM+UGr=cp!5a3=B5tBsKYEUfqxN!H9DvRVkLW?6cMeZWxgov%OOXmfl9zRiqWPsXq95lEc4yax7hqf5m_i5ssn-OGgLA8LJu2ETibBi7DwLc-zQ4M9jRGIdV_izS_J_=3FA=rAo0HUiEr-HWYVnuK$OQUyaVMchXxf%EBo3A7Z-PXYm$6PPG%fJfWzV7M$L5he#y5cb?kVR67IfGzG$UzBcLhNMDhQFwQSEX59ZG7hP32q?6PgirmvGTd-45+7ZKyG$FrDHoNw7ceUhrxYdzYSHd0yRz0T_RR_R5$GZda%DDfCUPHIaVlIhMq4FEOzo?GL7wyXr9XD7SD_QGpjZh&NDwycjnBeOy2mmFazlOV5eR7jsiwYDde9jCOH&cOxeTody=iUEt|l7JCQ8IyX|0g3H&NO6DMveVqC9|OPkOZpO3DpM|||3LJ7PX40rZJXmLILu0UXU9hpM5
+3. Download the decrypted save file. You can now edit the file in notepad or any text editor.
+4. Go through and change options from FALSE to TRUE for your trophies, permanent progression, etc. There are a few where you can set a value as well, like for allowance or the number of times you've beaten the parlor/billiard puzzles.
+5. Once you're done, upload it to the website again in the encryption section, and then download the encrypted save.
+6. Change the name to match the original save game name and put it back in the save folder.
+
+
 ## RNG
 
 ### Tips
