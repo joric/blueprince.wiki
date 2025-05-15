@@ -271,7 +271,7 @@ See [[Parlor]] for solvers.
 
 ### Sanctum Keys
 
-* https://www.gamespot.com/gallery/blue-prince-found-floorplans-blueprints/2900-6455/
+Taken from https://www.gamespot.com/gallery/blue-prince-found-floorplans-blueprints/2900-6455/
 
 * First key: "Found here on the furthest rank." (Room 46)
 * Second key: "Locked tight in the vault of a bank." (Vault deposit box 370)
