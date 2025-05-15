@@ -301,16 +301,16 @@ Taken from https://www.gamespot.com/gallery/blue-prince-found-floorplans-bluepri
 
 Taken from https://www.gamespot.com/gallery/blue-prince-sigil-puzzle-sanctum-solution/2900-6451/
 
-# | Symbol | Settings
---|--------|----------
-1 | Plate | * Inner motes: 5x chips<br>* Rays: 3x Byzantine crosses<br>* Border: Small and large opaque circles
-2 | Pentagon | * Inner motes: 8x double triangles<br>* Rays: 4x Byzantine crosses<br>* Border: Wavy lines
-3 | Mountain | * Inner motes: 5x square boxes<br>* Rays: Lightning strikes<br>* Border: Spiky triangles
+#  | Symbol    | Settings
+---|-----------|----------
+1 | Plate     | * Inner motes: 5x chips<br>* Rays: 3x Byzantine crosses<br>* Border: Small and large opaque circles
+2 | Pentagon  | * Inner motes: 8x double triangles<br>* Rays: 4x Byzantine crosses<br>* Border: Wavy lines
+3 | Mountain  | * Inner motes: 5x square boxes<br>* Rays: Lightning strikes<br>* Border: Spiky triangles
 4 | Hourglass | * Inner motes: 5x flowers<br>* Rays: 3x triple rods<br>* Border: Horizontal and vertical lines
-5 | Heart | * Inner motes: 8x triple vertical lines<br>* Rays: 4x skewers<br>* Border: Alternating reversed triangles
-6 | Cap | * Inner motes: 8x control pads<br>* Rays: 8x singular straight lines<br>* Border: Hollowed circles
-7 | Jigsaw | * Inner motes: 8x Nordic sun wheel, i.e. circles with bars and dots<br>* Rays: 5x wavy curved lines<br>* Border: Tire treads
-8 | Diamond | * Inner motes: 4x double triangles (bottom half)<br>* Rays: 5x smooth curved lines (upper half)<br>* Border: Shaded boxes
+5 | Heart     | * Inner motes: 8x triple vertical lines<br>* Rays: 4x skewers<br>* Border: Alternating reversed triangles
+6 | Cap       | * Inner motes: 8x control pads<br>* Rays: 8x singular straight lines<br>* Border: Hollowed circles
+7 | Jigsaw    | * Inner motes: 8x Nordic sun wheel, i.e. circles with bars and dots<br>* Rays: 5x wavy curved lines<br>* Border: Tire treads
+8 | Diamond   | * Inner motes: 4x double triangles (bottom half)<br>* Rays: 5x smooth curved lines (upper half)<br>* Border: Shaded boxes
 
 ### Mora Jai Boxes
 
