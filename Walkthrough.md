@@ -193,8 +193,18 @@ The following locations contain a Power Hammer spot, allowing you to break weake
 
 See [[Parlor]] for solvers.
 
+Other solutions:
+
+| Blue Box                                                         | White Box                                                  | Black Box                                                                                                       | Solution | Day |
+|------------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|----:|
+| The gems are in the only true box.                               | Only one statement is true.                                | The gems are in the blue box.                                                                                   | BLACK    |  -  |
+| This box's statement is both true and false.                     | The blue box contains the gems if its statement is false.  | This statement is as true as the white box's statement                                                          | BLUE     |  -  |
+| Only one box is true                                             | The black box contains the gems                            | The blue box contains the gems                                                                                  | WHITE    |  -  |
+| The gems are in this box                                         | This statement is of no help at all                        | The gems are in the blue box                                                                                    | BLUE     |  43 |
+| The gems are in the black box                                    | Every statement with the word black is false               | The gems are in the blue box     
+
 <details>
-<summary>Cheat sheet (Click to expand)</summary>
+<summary>Other solutions (Click to expand)</summary>
 
 | Blue Box                                                         | White Box                                                  | Black Box                                                                                                       | Solution |
 |------------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|
@@ -259,17 +269,7 @@ See [[Parlor]] for solvers.
 | There are two false statements                                   | This is the only true statement                            | The white box is empty                                                                                          | WHITE    |
 | Only one statement is false                                      | Only one statement is true                                 | The gems are in a box with a false statement                                                                    | WHITE    |
 
-</details>
-
-Other solutions:
-
-| Blue Box                                                         | White Box                                                  | Black Box                                                                                                       | Solution | Day |
-|------------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|----:|
-| The gems are in the only true box.                               | Only one statement is true.                                | The gems are in the blue box.                                                                                   | BLACK    |  -  |
-| This box's statement is both true and false.                     | The blue box contains the gems if its statement is false.  | This statement is as true as the white box's statement                                                          | BLUE     |  -  |
-| Only one box is true                                             | The black box contains the gems                            | The blue box contains the gems                                                                                  | WHITE    |  -  |
-| The gems are in this box                                         | This statement is of no help at all                        | The gems are in the blue box                                                                                    | BLUE     |  43 |
-| The gems are in the black box                                    | Every statement with the word black is false               | The gems are in the blue box                                                                                    | BLACK    |  44 |
+</details>                                                                               | BLACK    |  44 |
 
 ### Sigils
 
