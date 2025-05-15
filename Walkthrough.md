@@ -194,26 +194,15 @@ How i unlocked vault 370 (search for "370 Opened" you edit more ofc
 
 ### Parlor
 
---
-
 1. There will be at least one box that displays only true statements.
 2. There will be at least one box that displays only false statements.
 3. Only one box has a prize within. The other two are always empty.
 
-There should be a logical solution. In case if two contradicting boxes and no other logical solution the 3rd box has the prize.
-
-The boxes say:
-
-Blue box: The empty boxes are both true.
-White box: The gems are in the black box.
-Black box: This is not an empty box.
-
-https://www.reddit.com/r/BluePrince/comments/1jy1fg8/paradox_in_the_box_game/
-
-Table: https://gamerant.com/blue-prince-parlor-game-solution-three-boxes-puzzle-white-blue-black-box/
+* https://www.reddit.com/r/BluePrince/comments/1jy1fg8/paradox_in_the_box_game/
+* https://gamerant.com/blue-prince-parlor-game-solution-three-boxes-puzzle-white-blue-black-box/
 
 <details>
-<summary>Click to expand</summary>
+<summary>Cheat sheet (Click to expand)</summary>
 
 | Blue Box                                                         | White Box                                                  | Black Box                                                                                                       | Solution |
 |------------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|
