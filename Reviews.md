@@ -2,6 +2,10 @@
 
 ### Jonathan Blow
 
+Video:
+
+[![](http://i3.ytimg.com/vi/yDcChtbT6uQ/hqdefault.jpg)](https://youtu.be/yDcChtbT6uQ)
+
 "This is very close to being a really interesting, fun game, okay? But it's designed by somebody who hates you. And that prevents it from actually being fun." https://www.twitch.tv/videos/2430874510?t=0h34m58s
 
 "I think your testosterone has to be below a certain level to enjoy this game. That's my theory. Cause you have to enjoy just to being bust around and have very little volition." https://www.twitch.tv/videos/2432437318?t=1h38m42s
