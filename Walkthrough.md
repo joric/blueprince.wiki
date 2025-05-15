@@ -279,8 +279,8 @@ See [[Parlor]] for solvers.
 * Fourth key: "Beneath all the docks." (bottom of the Reservoir)
 * Fifth key: "Held by a king on his throne." (Throne room, needs floorplan from Blackbridge Grotto)
 * Sixth key: "Left in a station by one of your own." (Safehouse accessible by the boat at water level 6)
-* Seventh key: "A major if you draft it quite late." (Music room, less than 3 rooms remaining in the manor, or draft it as outer room)
-* Eighth key: "Behind the last door of eight." (Mechanarium drafted after 7 gear rooms, needs floor plan from big gear level 2)
+* Seventh key: "A major if you draft it quite late." (Music room, less than 3 rooms slots, or draft it as outer room)
+* Eighth key: "Behind the last door of eight." (Mechanarium drafted last after 7 gear rooms)
 
 ### Sigils
 
