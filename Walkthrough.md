@@ -301,53 +301,16 @@ Taken from https://www.gamespot.com/gallery/blue-prince-found-floorplans-bluepri
 
 Taken from https://www.gamespot.com/gallery/blue-prince-sigil-puzzle-sanctum-solution/2900-6451/
 
-Sigil 1: Plate
-
-* Inner motes: 5x chips
-* Rays: 3x Byzantine crosses
-* Border: Small and large opaque circles
-
-Sigil 2: Pentagon
-
-* Inner motes: 8x double triangles
-* Rays: 4x Byzantine crosses
-* Border: Wavy lines
-
-Sigil 3: Mountain
-
-* Inner motes: 5x square boxes
-* Rays: Lightning strikes
-* Border: Spiky triangles
-
-Sigil 4: Hourglass
-
-* Inner motes: 5x flowers
-* Rays: 3x triple rods
-* Border: Horizontal and vertical lines
-
-Sigil 5: Heart
-
-* Inner motes: 8x triple vertical lines
-* Rays: 4x skewers
-* Border: Alternating reversed triangles
-
-Sigil 6: Cap
-
-* Inner motes: 8x control pads
-* Rays: 8x singular straight lines
-* Border: Hollowed circles
-
-Sigil 7: Jigsaw
-
-* Inner motes: 8x Nordic sun wheel--i.e. circles with bars and dots
-* Rays: 5x wavy curved lines
-* Border: Tire treads
-
-Sigil 8: Diamond
-
-* Inner motes: 4x double triangles (bottom half)
-* Rays: 5x smooth curved lines (upper half)
-* Border: Shaded boxes
+Sigil | Settings
+------|----------
+Sigil 1: Plate | * Inner motes: 5x chips<br>* Rays: 3x Byzantine crosses<br>* Border: Small and large opaque circles
+Sigil 2: Pentagon | * Inner motes: 8x double triangles<br>* Rays: 4x Byzantine crosses<br>* Border: Wavy lines
+Sigil 3: Mountain | * Inner motes: 5x square boxes<br>* Rays: Lightning strikes<br>* Border: Spiky triangles
+Sigil 4: Hourglass | * Inner motes: 5x flowers<br>* Rays: 3x triple rods<br>* Border: Horizontal and vertical lines
+Sigil 5: Heart | * Inner motes: 8x triple vertical lines<br>* Rays: 4x skewers<br>* Border: Alternating reversed triangles
+Sigil 6: Cap | * Inner motes: 8x control pads<br>* Rays: 8x singular straight lines<br>* Border: Hollowed circles
+Sigil 7: Jigsaw | * Inner motes: 8x Nordic sun wheel--i.e. circles with bars and dots<br>* Rays: 5x wavy curved lines<br>* Border: Tire treads
+Sigil 8: Diamond | * Inner motes: 4x double triangles (bottom half)<br>* Rays: 5x smooth curved lines (upper half)<br>* Border: Shaded boxes
 
 ### Mora Jai Boxes
 
