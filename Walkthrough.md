@@ -36,6 +36,17 @@ THINK PONDER REALIZE RUMINATE
 | Jack Hammer          | Vastly increased rewards from mining Dig Spots.                                                      | Shovel                 | Battery Pack   | Broken Lever |
 | Power Hammer         | A stronger Sledgehammer that can also knock down weak brick walls.                                   | Sledgehammer           | Battery Pack   | Broken Lever |
 
+### Power Hammer
+
+The following locations contain a Power Hammer spot, allowing you to break weaker walls. 
+
+* Secret Garden: You will find a breakable wall to the right side of the Artchamber lever (the Half-Moon emblem). Destroying it reveals a valve that controls the top wind vane. 
+* Greenhouse: Located right next to the Artchamber lever. Destroying the wall reveals a clue and opens another pathway for Greenhouse. 
+* Weight Room: A weak wall is located behind the punching bag, revealing an alternate lever for the Antechamber upon breaking. 
+* Freezer: You can also use the Power Hammer to knock down the ice wall in the room, instead of thawing it. 
+* The Precipice: The chess puzzle chamber contains a breakable wall, which reveals the clue to the Castle Puzzle. 
+* The Grounds: You will find an entrance blocked by wooden planks at the front of the Manor. Use the Power Hammer to clear the debris, which leads you to the Sealed Entrance. Smash the wall at the end of the Sealed Entrance to find a secret entrance to the Basement. 
+
 ### Tomb
 
 * Gardener - Rimmed hat and a hoe
@@ -186,16 +197,6 @@ Day 25 | December 01
 Day 26 | December 02
 Day 27 | December 03
 
-### Power Hammer
-
-The following locations contain a Power Hammer spot, allowing you to break weaker walls. 
-
-* Secret Garden: You will find a breakable wall to the right side of the Artchamber lever (the Half-Moon emblem). Destroying it reveals a valve that controls the top wind vane. 
-* Greenhouse: Located right next to the Artchamber lever. Destroying the wall reveals a clue and opens another pathway for Greenhouse. 
-* Weight Room: A weak wall is located behind the punching bag, revealing an alternate lever for the Antechamber upon breaking. 
-* Freezer: You can also use the Power Hammer to knock down the ice wall in the room, instead of thawing it. 
-* The Precipice: The chess puzzle chamber contains a breakable wall, which reveals the clue to the Castle Puzzle. 
-* The Grounds: You will find an entrance blocked by wooden planks at the front of the Manor. Use the Power Hammer to clear the debris, which leads you to the Sealed Entrance. Smash the wall at the end of the Sealed Entrance to find a secret entrance to the Basement. 
 
 ### Parlor
 
