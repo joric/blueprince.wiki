@@ -180,20 +180,6 @@ The following locations contain a Power Hammer spot, allowing you to break weake
 * The Precipice: The chess puzzle chamber contains a breakable wall, which reveals the clue to the Castle Puzzle. 
 * The Grounds: You will find an entrance blocked by wooden planks at the front of the Manor. Use the Power Hammer to clear the debris, which leads you to the Sealed Entrance. Smash the wall at the end of the Sealed Entrance to find a secret entrance to the Basement. 
 
-### Save editor
-
-* https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2
-
-How i unlocked vault 370 (search for "370 Opened" you edit more ofc
-
-0. If you have a current save, make a backup in case anything goes wrong.
-1. Upload your save to es3.tusinean.ro/, under the Decryption heading.
-2. For the encryption password, use the following: D#vnrl%TI_9q0euFPIx+wKRuNx%Aja2-AtuH1jtMSk2k%H1jXjUPor08QaeQE=p5l=LAIWaSYms-68SYVS0PPoWxgM1B8?8tirM+UGr=cp!5a3=B5tBsKYEUfqxN!H9DvRVkLW?6cMeZWxgov%OOXmfl9zRiqWPsXq95lEc4yax7hqf5m_i5ssn-OGgLA8LJu2ETibBi7DwLc-zQ4M9jRGIdV_izS_J_=3FA=rAo0HUiEr-HWYVnuK$OQUyaVMchXxf%EBo3A7Z-PXYm$6PPG%fJfWzV7M$L5he#y5cb?kVR67IfGzG$UzBcLhNMDhQFwQSEX59ZG7hP32q?6PgirmvGTd-45+7ZKyG$FrDHoNw7ceUhrxYdzYSHd0yRz0T_RR_R5$GZda%DDfCUPHIaVlIhMq4FEOzo?GL7wyXr9XD7SD_QGpjZh&NDwycjnBeOy2mmFazlOV5eR7jsiwYDde9jCOH&cOxeTody=iUEt|l7JCQ8IyX|0g3H&NO6DMveVqC9|OPkOZpO3DpM|||3LJ7PX40rZJXmLILu0UXU9hpM5
-3. Download the decrypted save file. You can now edit the file in notepad or any text editor.
-4. Go through and change options from FALSE to TRUE for your trophies, permanent progression, etc. There are a few where you can set a value as well, like for allowance or the number of times you've beaten the parlor/billiard puzzles.
-5. Once you're done, upload it to the website again in the encryption section, and then download the encrypted save.
-6. Change the name to match the original save game name and put it back in the save folder.
-
 ### Parlor
 
 1. There will be at least one box that displays only true statements.
@@ -295,6 +281,56 @@ Don't get me wrong, I am not defending the game, okay? Like, it makes a lot of r
 I'm not saying oh it's perfect, I'm just saying it does get better and it's very respectable game,
 it's very original, it's not like all these other games that you see that are just copying things.
 https://www.twitch.tv/videos/2434163610?t=22m47s
+
+### Sigils
+
+Sigil 1: Plate
+
+* Inner motes: 5x chips
+* Rays: 3x Byzantine crosses
+* Border: Small and large opaque circles
+
+Sigil 2: Pentagon
+
+* Inner motes: 8x double triangles
+* Rays: 4x Byzantine crosses
+* Border: Wavy lines
+
+Sigil 3: Mountain
+
+* Inner motes: 5x square boxes
+* Rays: Lightning strikes
+* Border: Spiky triangles
+
+Sigil 4: Hourglass
+
+* Inner motes: 5x flowers
+* Rays: 3x triple rods
+* Border: Horizontal and vertical lines
+
+Sigil 5: Heart
+
+* Inner motes: 8x triple vertical lines
+* Rays: 4x skewers
+* Border: Alternating reversed triangles
+
+Sigil 6: Cap
+
+* Inner motes: 8x control pads
+* Rays: 8x singular straight lines
+* Border: Hollowed circles
+
+Sigil 7: Jigsaw
+
+* Inner motes: 8x Nordic sun wheel--i.e. circles with bars and dots
+* Rays: 5x wavy curved lines
+* Border: Tire treads
+
+Sigil 8: Diamond
+
+* Inner motes: 4x double triangles (bottom half)
+* Rays: 5x smooth curved lines (upper half)
+* Border: Shaded boxes
 
 
 ## References
