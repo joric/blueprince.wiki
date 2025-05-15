@@ -201,6 +201,8 @@ How i unlocked vault 370 (search for "370 Opened" you edit more ofc
 * https://www.reddit.com/r/BluePrince/comments/1jy1fg8/paradox_in_the_box_game/
 * https://gamerant.com/blue-prince-parlor-game-solution-three-boxes-puzzle-white-blue-black-box/
 
+See [[Parlor]] for solvers.
+
 <details>
 <summary>Cheat sheet (Click to expand)</summary>
 
