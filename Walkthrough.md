@@ -19,7 +19,7 @@ THINK PONDER REALIZE RUMINATE
 
 ### Contraptions
 
-| Contraption Name     | Description                                                                                          | Special Items Required |                |              |
+| Name     | Description                                                                                          | Special Items Required |                |              |
 |----------------------|------------------------------------------------------------------------------------------------------|------------------------|----------------|--------------|
 | Electromagnet        | You are more likely to draft Mechanical Rooms while drafting. Automatically collects Coins and Keys. | Compass                | Battery Pack   |              |
 | Lucky Purse          | Doubles the amount of Coins gained.                                                                  | Coin Purse             | Rabbit's Foot  |              |
