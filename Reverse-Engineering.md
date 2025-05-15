@@ -24,6 +24,8 @@ There are tools that allow decoding Unity save files in es3 format, such as [Blu
 
 This is how you can unlock vault 370, for example (search for "370 Opened" on web):
 
+Savefiles are located at `%HOME%\AppData\LocalLow\Dogubomb\BLUE PRINCE\storage`.
+
 * https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2
 
 0. If you have a current save, make a backup in case anything goes wrong.
