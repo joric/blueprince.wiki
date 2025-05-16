@@ -4,7 +4,7 @@
 
 * Web: https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
 * Source code: https://github.com/adamrb/blue-prince-dartboard-puzzle-solver/
-* Reddit: https://www.reddit.com/r/BluePrince/comments/1k3vfa9/i_made_an_interactive_solver_for_the_billiards
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1k3vfa9/i_made_an_interactive_solver_for_the_billiards/
 
 ### brenno-lugon
 
