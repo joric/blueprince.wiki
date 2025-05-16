@@ -4,7 +4,7 @@
 
 * Web: https://theshiftingquiet.github.io/Blue-Prince-Parlor-Solver/
 * Source code: https://github.com/TheShiftingQuiet/Blue-Prince-Parlor-Solver
-* Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=3481682257
+* Steam community: https://steamcommunity.com/sharedfiles/filedetails/?id=3481682257
 
 Examples (click on the solution to go to the pre-filled solver):
 
