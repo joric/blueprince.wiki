@@ -1,13 +1,5 @@
 Kudos to [Hyphz](https://www.reddit.com/user/Hyphz/) for the posts.
 
-## Trainers
-
-There is a lot of content but the game is pretty much unplayable as is. I use this trainer for unlimited dice and 2.5-5x speed:
-
-* https://flingtrainer.com/trainer/blue-prince-trainer/ (all the virus warnings are on you, run it in a sandbox if you want)
-
-It doesn't allow setting values to 0, but I got the [Key of Aries](https://www.gamespot.com/gallery/blue-prince-treasure-trove-royal-scepter/2900-6456/) by spending all resources. Note that ending the day in "Coat Check" (or any room) with "Blessing of the Monk" removes the room from the inner rooms RNG pool for the next day.
-
 ## Decompiling
 
 * https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng/mndw7j9/
@@ -47,6 +39,14 @@ D#vnrl%TI_9q0euFPIx+wKRuNx%Aja2-AtuH1jtMSk2k%H1jXjUPor08QaeQE=p5l=LAIWaSYms-68SY
 6. Change the name to match the original save game name and put it back in the save folder.
 
 In this case, search for "370 Opened" and set all them to true (there are 4 occurences, for all user profiles). Upload to site, download encrypted, rename to MtHollyBlueprint.es3 and you're good to go.
+
+## Trainers
+
+There is a lot of content but the game is pretty much unplayable as is. I use this trainer for unlimited dice and 2.5-5x speed:
+
+* https://flingtrainer.com/trainer/blue-prince-trainer/ (all the virus warnings are on you, run it in a sandbox if you want)
+
+It doesn't allow setting values to 0, but I got the [Key of Aries](https://www.gamespot.com/gallery/blue-prince-treasure-trove-royal-scepter/2900-6456/) by spending all resources. Note that ending the day in "Coat Check" (or any room) with "Blessing of the Monk" removes the room from the inner rooms RNG pool for the next day.
 
 ## RNG
 
