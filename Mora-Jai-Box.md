@@ -1,7 +1,5 @@
 ## Solvers
 
-### joric
-
 * Web: https://joric.github.io/blueprince/
 * Source code: https://github.com/joric/blueprince/
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
