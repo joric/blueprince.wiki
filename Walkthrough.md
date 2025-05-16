@@ -277,6 +277,18 @@ See [[Parlor]] for solvers.
 
 </details>
 
+Other Solutions:
+
+| Blue Box                                                         | White Box                                                  | Black Box                                                                                                       | Solution | Day |
+|------------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|----:|
+| The gems are in the only true box.                               | Only one statement is true.                                | The gems are in the blue box.                                                                                   | BLACK    |  -  |
+| This box's statement is both true and false.                     | The blue box contains the gems if its statement is false.  | This statement is as true as the white box's statement                                                          | BLUE     |  -  |
+| Only one box is true                                             | The black box contains the gems                            | The blue box contains the gems                                                                                  | WHITE    |  -  |
+| The gems are in this box                                         | This statement is of no help at all                        | The gems are in the blue box                                                                                    | BLUE     |  43 |
+| The gems are in the black box                                    | Every statement with the word black is false               | The gems are in the blue box     | BLACK    |  44 |
+
+
+
 ### Sanctum Keys
 
 Taken from https://www.gamespot.com/gallery/blue-prince-found-floorplans-blueprints/2900-6455/
@@ -304,16 +316,6 @@ Taken from https://www.gamespot.com/gallery/blue-prince-sigil-puzzle-sanctum-sol
 | 6 | Cap       | * Inner motes: 8x control pads<br>* Rays: 8x singular straight lines<br>* Border: Hollowed circles
 | 7 | Jigsaw    | * Inner motes: 8x Nordic sun wheel, i.e. circles with bars and dots<br>* Rays: 5x wavy curved lines<br>* Border: Tire treads
 | 8 | Diamond   | * Inner motes: 4x double triangles (bottom half)<br>* Rays: 5x smooth curved lines (upper half)<br>* Border: Shaded boxes
-
-Other Solutions:
-
-| Blue Box                                                         | White Box                                                  | Black Box                                                                                                       | Solution | Day |
-|------------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------|----:|
-| The gems are in the only true box.                               | Only one statement is true.                                | The gems are in the blue box.                                                                                   | BLACK    |  -  |
-| This box's statement is both true and false.                     | The blue box contains the gems if its statement is false.  | This statement is as true as the white box's statement                                                          | BLUE     |  -  |
-| Only one box is true                                             | The black box contains the gems                            | The blue box contains the gems                                                                                  | WHITE    |  -  |
-| The gems are in this box                                         | This statement is of no help at all                        | The gems are in the blue box                                                                                    | BLUE     |  43 |
-| The gems are in the black box                                    | Every statement with the word black is false               | The gems are in the blue box     | BLACK    |  44 |
 
 
 ### Mora Jai Boxes
