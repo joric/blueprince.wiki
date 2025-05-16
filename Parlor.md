@@ -3,27 +3,12 @@
 * Web: https://theshiftingquiet.github.io/Blue-Prince-Parlor-Solver/
 * Source code: https://github.com/TheShiftingQuiet/Blue-Prince-Parlor-Solver
 
-### Example
+Examples (click on the solution to go to the pre-filled solver):
 
-Blue Box:
-
-* This box has at least two true statements.
-* The Black Box has at least two true statements.
-* The gems are in this box
-
-White:
-
-* Every statement on the blue box is false
-* Every statement on the black box is true
-* The gems are in this box
-
-Black:
-
-* This is a true statement
-* This is a true statement
-* The gems are in this box
-
-Pre-filled form for this example: [direct link to the solver](https://theshiftingquiet.github.io/Blue-Prince-Parlor-Solver/?blueCount=3&Blue_s1_true_label=always+true&Blue_s1_true_code=true&Blue_s1_false_label=impossible&Blue_s1_false_code=false&Blue_s2_true_label=The+Black+Box+has+at+least+two+true+statements.+%28always+true%29&Blue_s2_true_code=true&Blue_s2_false_label=impossible&Blue_s2_false_code=false&Blue_s3_true_label=The+gems+are+in+this+box&Blue_s3_true_code=blue.hasGems&Blue_s3_false_label=The+gems+are+in+white+or+black&Blue_s3_false_code=blue.isEmpty&whiteCount=3&White_s1_true_label=Every+statement+on+the+blue+box+is+false&White_s1_true_code=blue.isAllFalse&White_s1_false_label=Blue+has+at+least+one+true+statement&White_s1_false_code=%21blue.isAllFalse&White_s2_true_label=Every+statement+on+the+black+box+is+true&White_s2_true_code=black.isAllTrue&White_s2_false_label=Black+has+at+least+one+false+statement&White_s2_false_code=%21black.isAllTrue&White_s3_true_label=The+gems+are+in+this+box&White_s3_true_code=white.hasGems&White_s3_false_label=The+gems+are+in+blue+or+black&White_s3_false_code=white.isEmpty&blackCount=3&Black_s1_true_label=This+is+a+true+statement&Black_s1_true_code=true&Black_s1_false_label=paradox%2C+impossible&Black_s1_false_code=false&Black_s2_true_label=This+is+a+true+statement&Black_s2_true_code=true&Black_s2_false_label=paradox%2C+impossible&Black_s2_false_code=false&Black_s3_true_label=The+gems+are+in+this+box&Black_s3_true_code=black.hasGems&Black_s3_false_label=The+gems+are+in+blue+or+white&Black_s3_false_code=black.isEmpty).
+Blue Box | White Box | Black Box | Solution | 
+|---|---|---|---|
+| The statement on the white box is true | There is a second wind-up key in this room | This box and the white box are both empty | BLUE |
+| * This box has at least two true statements.<br>* The Black Box has at least two true statements.<br>* The gems are in this box | * Every statement on the blue box is false<br>* Every statement on the black box is true<br>* The gems are in this box | * This is a true statement<br>* This is a true statement<br>* The gems are in this box | [BLUE](https://theshiftingquiet.github.io/Blue-Prince-Parlor-Solver/?blueCount=3&Blue_s1_true_label=always+true&Blue_s1_true_code=true&Blue_s1_false_label=impossible&Blue_s1_false_code=false&Blue_s2_true_label=The+Black+Box+has+at+least+two+true+statements.+%28always+true%29&Blue_s2_true_code=true&Blue_s2_false_label=impossible&Blue_s2_false_code=false&Blue_s3_true_label=The+gems+are+in+this+box&Blue_s3_true_code=blue.hasGems&Blue_s3_false_label=The+gems+are+in+white+or+black&Blue_s3_false_code=blue.isEmpty&whiteCount=3&White_s1_true_label=Every+statement+on+the+blue+box+is+false&White_s1_true_code=blue.isAllFalse&White_s1_false_label=Blue+has+at+least+one+true+statement&White_s1_false_code=%21blue.isAllFalse&White_s2_true_label=Every+statement+on+the+black+box+is+true&White_s2_true_code=black.isAllTrue&White_s2_false_label=Black+has+at+least+one+false+statement&White_s2_false_code=%21black.isAllTrue&White_s3_true_label=The+gems+are+in+this+box&White_s3_true_code=white.hasGems&White_s3_false_label=The+gems+are+in+blue+or+black&White_s3_false_code=white.isEmpty&blackCount=3&Black_s1_true_label=This+is+a+true+statement&Black_s1_true_code=true&Black_s1_false_label=paradox%2C+impossible&Black_s1_false_code=false&Black_s2_true_label=This+is+a+true+statement&Black_s2_true_code=true&Black_s2_false_label=paradox%2C+impossible&Black_s2_false_code=false&Black_s3_true_label=The+gems+are+in+this+box&Black_s3_true_code=black.hasGems&Black_s3_false_label=The+gems+are+in+blue+or+white&Black_s3_false_code=black.isEmpty) | 
 
 
 ## Rules
