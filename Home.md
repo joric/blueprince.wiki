@@ -4,6 +4,8 @@ Notable articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]], [[Walkthrough]], 
 
 If you have new links, suggestions or issues please post them to the [Issues](https://github.com/joric/blueprince/issues) section.
 
+* **New!** dartboard solver by lymm37, [[Dartboard#lymm37]].
+
 ## References
 
 * https://en.wikipedia.org/wiki/Blue_Prince_(video_game)
