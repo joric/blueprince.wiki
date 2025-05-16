@@ -2,9 +2,7 @@ Welcome to the blueprince wiki!
 
 Notable articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]], [[Walkthrough]], [[Reverse Engineering]].
 
-If you have new links, suggestions or issues please post them to the [Issues](https://github.com/joric/blueprince/issues) section.
-
-* **New!** dartboard solver by lymm37, [[Dartboard#lymm37]].
+You can submit new links, suggestions or issues to the [Issues](https://github.com/joric/blueprince/issues) section.
 
 ## References
 
