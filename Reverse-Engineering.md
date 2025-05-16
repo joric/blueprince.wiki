@@ -40,14 +40,6 @@ D#vnrl%TI_9q0euFPIx+wKRuNx%Aja2-AtuH1jtMSk2k%H1jXjUPor08QaeQE=p5l=LAIWaSYms-68SY
 
 In this case, search for "370 Opened" and set all them to true (there are 4 occurences, for all user profiles). Upload to site, download encrypted, rename to MtHollyBlueprint.es3 and you're good to go.
 
-## Trainers
-
-There is a lot of content but the game is pretty much unplayable as is. I use this trainer for unlimited dice and 2.5-5x speed:
-
-* https://flingtrainer.com/trainer/blue-prince-trainer/ (all the virus warnings are on you, run it in a sandbox if you want)
-
-It doesn't allow setting values to 0, but I got the [Key of Aries](https://www.gamespot.com/gallery/blue-prince-treasure-trove-royal-scepter/2900-6456/) by spending all resources. Note that ending the day in "Coat Check" (or any room) with "Blessing of the Monk" removes the room from the inner rooms RNG pool for the next day.
-
 ## RNG
 
 ### Tips
@@ -165,6 +157,10 @@ Parlor: Some of the puzzles seem to be awkwardly designed and have short circuit
 
 A non-exhaustive thing from reverse engineering: The probability distribution of rooms changes on weeks 2 and 3.
 
+## Trainers
 
+There is a lot of content but the game is pretty much unplayable as is. I use this trainer for unlimited dice and 2.5-5x speed:
 
+* https://flingtrainer.com/trainer/blue-prince-trainer/ (all the virus warnings are on you, run it in a sandbox if you want)
 
+It doesn't allow setting values to 0, but I got the [Key of Aries](https://www.gamespot.com/gallery/blue-prince-treasure-trove-royal-scepter/2900-6456/) by spending all resources. Note that ending the day in "Coat Check" (or any room) with "Blessing of the Monk" removes the room from the inner rooms RNG pool for the next day.
