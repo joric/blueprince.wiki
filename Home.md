@@ -2,14 +2,6 @@ Welcome to the blueprince wiki!
 
 Notable articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]], [[Walkthrough]], [[Reverse Engineering]].
 
-## Trainers
-
-There is a lot of content but the game is pretty much unplayable as is. I use this trainer for unlimited dice and 2.5-5x speed:
-
-* https://flingtrainer.com/trainer/blue-prince-trainer/
-
-It doesn't allow setting values to 0, but I got the [Key of Aries](https://www.gamespot.com/gallery/blue-prince-treasure-trove-royal-scepter/2900-6456/) by spending all resources. Note that ending the day in "Coat Check" (or any room) with "Blessing of the Monk" removes the room from the inner rooms RNG pool for the next day.
-
 ## References
 
 * https://en.wikipedia.org/wiki/Blue_Prince_(video_game)
