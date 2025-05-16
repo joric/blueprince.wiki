@@ -2,7 +2,7 @@ Welcome to the blueprince wiki!
 
 Notable articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]], [[Walkthrough]], [[Reverse Engineering]].
 
-You can submit new links, suggestions or issues to the [Issues](https://github.com/joric/blueprince/issues) section.
+Submit new links, suggestions or issues to the [Issues](https://github.com/joric/blueprince/issues) section.
 
 ## References
 
