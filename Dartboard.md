@@ -10,6 +10,7 @@
 
 * Web: https://brenno-lugon.github.io/blue-prince-darts-puzzle
 * Source code: https://github.com/brenno-lugon/blue-prince-darts-puzzle
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1k5hq4t/anyone_smarter_than_me_can_explain_the_new/
 
 ### lymm37
 
