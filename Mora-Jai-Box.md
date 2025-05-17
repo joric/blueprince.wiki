@@ -1,6 +1,6 @@
 ## Solvers
 
-### Joric
+### joric
 
 * Web: https://joric.github.io/blueprince/
 * Source code: https://github.com/joric/blueprince/
