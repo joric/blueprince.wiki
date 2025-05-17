@@ -4,7 +4,7 @@
 * Source code: https://github.com/joric/blueprince/
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 
-Click on the title to toggle between edit and simulation modes.
+Click on the play button to toggle between edit and simulation modes. Click on the color tile to clear color.
 
 In order to solve the puzzle you must know the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners in the game (wrong color resets the puzzle).
 
