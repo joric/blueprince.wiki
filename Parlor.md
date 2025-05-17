@@ -1,3 +1,5 @@
+See [[Walkthrough#parlor]] for known solutions.
+
 ## Solvers
 
 ### Divadop
@@ -21,8 +23,6 @@ The solution is supposed to be logical. In case if two opposing statements on th
 1. There will be at least one box that displays only true statements.
 2. There will be at least one box that displays only false statements.
 3. Only one box has a prize within. The other two are always empty.
-
-See [[Walkthrough#parlor]] for known solutions.
 
 ## References 
 
