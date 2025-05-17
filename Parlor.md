@@ -1,4 +1,4 @@
-See [[Walkthrough#parlor]] for the known solutions.
+See [[Walkthrough#parlor]] for known solutions.
 
 ## Solvers
 
