@@ -1,5 +1,7 @@
 ## Solvers
 
+### Joric
+
 * Web: https://joric.github.io/blueprince/
 * Source code: https://github.com/joric/blueprince/
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
@@ -8,9 +10,7 @@ Click on the tile to toggle colors. Click on the play button to toggle between e
 
 In order to solve the puzzle you must know the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners in the game (wrong color resets the puzzle).
 
-### Alternatives
-
-#### zzAIMoo
+### zzAIMoo
 
 Uses a mix of BFS (Breadth First Search) up to 7 steps, if that doesn't solve it then uses IDDFS.
 
@@ -18,7 +18,7 @@ Uses a mix of BFS (Breadth First Search) up to 7 steps, if that doesn't solve it
 * Source code: https://github.com/zzAIMoo/zzaimoo.github.io
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1kmgu66/i_have_created_a_solver_for_one_of_the_puzzle/
 
-#### kkawabat
+### kkawabat
 
 Not a solver, but rather a simulator. Includes a lot of original Mora Jai Box puzzles and solutions.
 
@@ -26,14 +26,14 @@ Not a solver, but rather a simulator. Includes a lot of original Mora Jai Box pu
 * Source code: https://github.com/kkawabat/MoraJaiBox
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1jwyu8z/late_game_puzzle_help_box
 
-#### louislourson
+### louislourson
 
 Python script only, no GUI.
 
 * Source code: https://www.online-python.com/OBbh7oa60v
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 
-#### tehalexf
+### tehalexf
 
 Very early experimental solver, supports text import (lowercase color names) and simulation mode.
 
