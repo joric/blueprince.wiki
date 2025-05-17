@@ -33,7 +33,7 @@ Python script only, no GUI.
 
 ### tehalexf
 
-Very early experimental solver, supports text import (lowercase color names) and simulation mode.
+Supports text import (lowercase color names) and simulation mode.
 
 * Web: https://tehalexf.github.io/mora-jai-solver/
 * Source code: https://github.com/tehalexf/mora-jai-solver/
