@@ -1,7 +1,5 @@
 ## Solvers
 
-In order to solve the puzzle you must know the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners in the game (wrong color resets the puzzle).
-
 ### joric
 
 Click on the tile to toggle colors. Click on the play button to toggle between edit and simulation modes.
@@ -41,6 +39,8 @@ Very early experimental solver, supports text import (lowercase color names) and
 * Source code: https://github.com/tehalexf/mora-jai-solver/
 
 ## Rules
+
+In order to solve the puzzle you must know the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners in the game (wrong color resets the puzzle).
 
 From https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-to-solve
 
