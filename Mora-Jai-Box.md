@@ -2,7 +2,7 @@
 
 ### joric
 
-Click on the tile to toggle colors. Click on the play button to toggle between edit and simulation modes.
+Select color from palette, click on the tiles to toggle color. Click on the play button to toggle between edit and simulation modes.
 
 * Web: https://joric.github.io/blueprince/
 * Source code: https://github.com/joric/blueprince/
