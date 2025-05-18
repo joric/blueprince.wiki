@@ -343,6 +343,9 @@ Path to room 46 (https://www.gamespot.com/gallery/blue-prince-atelier-maze-bluep
 * There are a couple of PURPLE lanterns on the ceiling, so keep going forward.
 * You should then see another RED lantern. Look at what's on your left. It's the blueprint version of Room 46!
 
+The map:
+
+![4479482-blue-prince-atelier-maze-rough-draft-lanterns-2b](https://github.com/user-attachments/assets/cf1d254d-f093-4552-95d0-a0d704f6b7ce)
 
 ### Mora Jai Boxes
 
