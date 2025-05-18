@@ -370,7 +370,21 @@ Inside each Mora Jai box is a one-word clue. If you put them all together, you g
 
 ### Mora Jai Boxes
 
-See [[Mora Jai Box]].
+* https://gamerant.com/blue-prince-all-sanctum-mora-jai-puzzle-box-solutions/
+
+Country | Name | Color
+---|---|---
+![blue-prince-country-symbols-orinda-aries_result](https://github.com/user-attachments/assets/19c0fc76-29ab-48bc-8e1e-bb3f65d916d6)|Orinda Aries|Black
+![blue-prince-country-symbols-fenn-aries_result](https://github.com/user-attachments/assets/6a839f68-1325-4b37-971f-d713f5959ba6)|Fenn Aries|Red
+![blue-prince-country-symbols-arch-aries_result](https://github.com/user-attachments/assets/1e4067d2-8e86-4455-81e0-eae4d48dbaf8)|Arch Aries|Yellow
+![blue-prince-country-symbols-eraja_result](https://github.com/user-attachments/assets/b627a068-6ac8-4d23-b06e-b8683220851d)|Eraja|Purple
+![blue-prince-country-symbols-corarica_result](https://github.com/user-attachments/assets/3452acca-9ee5-42e5-97d6-a54b52575221)|Corarica|Orange
+![blue-prince-country-symbols-mora-jai_result](https://github.com/user-attachments/assets/a0b8e12f-36d6-40da-
+b02f-88fe84c52d10)|Mora Jai|White
+![blue-prince-country-symbols-verra_result](https://github.com/user-attachments/assets/81a8556d-068e-483c-9db5-9c1d79e491ac)|Verra|Pink
+![blue-prince-country-symbols-nuance_result](https://github.com/user-attachments/assets/18e9d32a-75ad-4a64-828e-0ea1dc517cd1)|Nuance|Green
+
+Also see [[Mora Jai Box]].
 
 ## References
 
