@@ -349,7 +349,7 @@ The map:
 
 Furnace is somehow always the room 46 with the word BLUE, I can't find the real H5 and the corresponding box with TRUTH.
 
-The real room 45 is after Vestibule and it's closed.
+The real room 45 is after Vestibule and it's closed. It doesn't open even if you open the real room 46.
 
 * https://www.ign.com/wikis/blue-prince/How_to_Solve_the_Atelier_Blueprints_Maze
 
