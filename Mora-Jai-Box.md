@@ -70,6 +70,9 @@ From https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-
 ![blue-prince-all-sanctum-sigil-puzzle-solutions-arch-aries-map](https://github.com/user-attachments/assets/af05ac29-dbb8-4cb7-88a8-3149168d202f)
 <br>_4th Grade Classroom tests showing countries (including Mora Jai) that are named and labeled with each symbol._
 
+![furnace](https://github.com/user-attachments/assets/ecd9d53a-83c8-4107-92d6-9bb6abcc154e)
+<br>_Blueprints H5 (Furnace, contains the word TRUTH). You can get there if you take a shortcut path._
+
 </details>
 
 </details>
