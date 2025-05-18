@@ -1,4 +1,4 @@
-Mora Jai is the fictional country (or 'realm') from which these box puzzles originate, i.e. the realm behind Sanctum Door 6.
+Mora Jai is the fictional country from which these box puzzles originate, i.e. "the realm" behind Sanctum Door 6.
 
 ## Solvers
 
