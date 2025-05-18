@@ -317,6 +317,11 @@ Taken from https://www.gamespot.com/gallery/blue-prince-sigil-puzzle-sanctum-sol
 | 7 | Jigsaw    | * Inner motes: 8x Nordic sun wheel, i.e. circles with bars and dots<br>* Rays: 5x wavy curved lines<br>* Border: Tire treads
 | 8 | Diamond   | * Inner motes: 4x double triangles (bottom half)<br>* Rays: 5x smooth curved lines (upper half)<br>* Border: Shaded boxes
 
+* https://techraptor.net/gaming/guides/blue-prince-sigil
+
+![blue-prince-sigil-complete](https://github.com/user-attachments/assets/1fb04fdf-68e2-48eb-8f60-1ce133f387c5)
+
+
 ### Atelier Blueprints Maze
 
 You have to light dynamite in Trading Post, find a Watering Can, empty it, fill it from the Trading Post, check it in Coat Check,
