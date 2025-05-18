@@ -70,4 +70,5 @@ From https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-
 ## References
 
 * https://gamerant.com/blue-prince-all-sanctum-mora-jai-puzzle-box-solutions/
+* https://gamerant.com/blue-prince-lost-and-found-room-mora-jai-puzzle-box-answer-solution/
 
