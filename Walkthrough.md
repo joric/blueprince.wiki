@@ -349,7 +349,7 @@ The map:
 
 The real room 46 is after Vestibule and it's closed. It doesn't open even if you open the real room 46.
 
-The "magic" room 46 replaces Furnace (H5) if you follow the path.
+The "magic" room 46 replaces Furnace (H5) if you follow the path. See https://github.com/kkawabat/MoraJaiBox/issues/1
 
 * https://www.ign.com/wikis/blue-prince/How_to_Solve_the_Atelier_Blueprints_Maze
 
