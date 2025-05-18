@@ -341,7 +341,7 @@ Path to room 46 (https://www.gamespot.com/gallery/blue-prince-atelier-maze-bluep
 * There's a violet lantern, so go straight ahead through the Spare Room.
 * When you exit the Spare Room, you should see a red lantern, so turn left along the corridor.
 * There are a couple of violet lanterns on the ceiling, so keep going forward.
-* You should then see another red lantern. Look at what's on your left. No, it's not the Falcon. It's the blueprint version of Room 46!
+* You should then see another red lantern. Look at what's on your left. It's the blueprint version of Room 46!
 
 
 ### Mora Jai Boxes
