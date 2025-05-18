@@ -374,7 +374,6 @@ Inside each Mora Jai box is a one-word clue. If you put them all together, you g
 
 Country | Name | Color
 ---|---|---
-
 ![orinda-aries](https://github.com/user-attachments/assets/e4b388c1-b726-49a9-af16-04ac8add3f1d)|Orinda Aries|Black
 ![fenn-aries](https://github.com/user-attachments/assets/1ddef1d5-0223-4601-b90e-cbd519a8227f)|Fenn Aries|Red
 ![arch-aries](https://github.com/user-attachments/assets/4afe8113-4d78-4d44-98c3-da70916fe82f)|Arch Aries|Yellow
