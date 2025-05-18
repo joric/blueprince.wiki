@@ -1,4 +1,6 @@
-Mora Jai is the fictional country (or 'realm') from which these box puzzles originate, i.e. the realm behind Sanctum Door 6. You can see the name of the country in the 4th Grade Classroom, which will have tests showing which countries are named and labeled with each symbol.
+Mora Jai is the fictional country (or 'realm') from which these box puzzles originate, i.e. the realm behind Sanctum Door 6.
+
+You can see the name of the country in the 4th Grade Classroom, which will have tests showing which countries are named and labeled with each symbol.
 
 <details>
 <summary>World map (click to expand)</summary>
