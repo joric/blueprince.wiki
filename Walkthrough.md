@@ -317,6 +317,32 @@ Taken from https://www.gamespot.com/gallery/blue-prince-sigil-puzzle-sanctum-sol
 | 7 | Jigsaw    | * Inner motes: 8x Nordic sun wheel, i.e. circles with bars and dots<br>* Rays: 5x wavy curved lines<br>* Border: Tire treads
 | 8 | Diamond   | * Inner motes: 4x double triangles (bottom half)<br>* Rays: 5x smooth curved lines (upper half)<br>* Border: Shaded boxes
 
+### Atelier Blueprints Maze
+
+You have to light dynamite in Trading Post, find a Watering Can, empty it, fill it from the Trading Post, check it in Coat Check,
+do Blessing of the Monk and end the day in the Secret Passage. The next day build a Library, water couple of books, build a Secret Passage as an outer room, water books, pull the blue book and you get into yhe Atelier. From there you just pull the door handle to get to the Rought Draft Maze.
+
+* BLUE - START
+* ORANGE - RIGHT
+* PURPLE - FORWARD
+* RED - LEFT
+
+Path to room 46 (https://www.gamespot.com/gallery/blue-prince-atelier-maze-blueprints-rough-draft/2900-6473/):
+
+* From the Atelier, look for the blue lantern.
+* Enter the Pantry and go out the other way. There's a red lantern above you, so turn left.
+* You'll see an orange lantern, so turn right and enter the Gallery.
+* There's an orange lantern above you when you exit the Gallery, so turn right at the corridor.
+* The next lantern is also orange, so turn right and enter the Library.
+* Upon exiting the Library, there's a red lantern, so turn left.
+* Take another left and enter the Observatory.
+* There's a purple lantern where you exit, so go straight through the Music Room.
+* Two orange lanterns in succession, so turn right at the corridor, then turn right again to enter the Ballroom.
+* There's a violet lantern, so go straight ahead through the Spare Room.
+* When you exit the Spare Room, you should see a red lantern, so turn left along the corridor.
+* There are a couple of violet lanterns on the ceiling, so keep going forward.
+* You should then see another red lantern. Look at what's on your left. No, it's not the Falcon. It's the blueprint version of Room 46!
+
 
 ### Mora Jai Boxes
 
