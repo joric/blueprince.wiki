@@ -2,7 +2,7 @@ Mora Jai is the fictional country from which these box puzzles originate, specif
 
 In order to solve the puzzle you must know the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners in the game (wrong color resets the puzzle).
 
-Note that corner tiles are not always the same color, e.g. in a few puzzles in the Rough Draft Maze (namely Blueprints l1-l5) opposing corners have different colors.
+Note that corner tiles are not always the same color, e.g. in a few puzzles in the Rough Draft Maze (namely Blueprints l1-l5) opposing corners have different colors. You can tell it by the shape.
 
 ## Solvers
 
