@@ -347,6 +347,8 @@ The map:
 
 ![4479482-blue-prince-atelier-maze-rough-draft-lanterns-2b](https://github.com/user-attachments/assets/cf1d254d-f093-4552-95d0-a0d704f6b7ce)
 
+it's not a real maze but rather just a grid of rooms with passages between them so it's much easier to navigate.
+
 The "real" room 46 (J3) is after Vestibule and it's closed. It doesn't open even if you open the real room 46.
 
 The "magic" room 46 replaces Furnace (H5) if you follow the path. See https://github.com/kkawabat/MoraJaiBox/issues/1
