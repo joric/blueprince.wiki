@@ -370,6 +370,8 @@ Inside each Mora Jai box is a one-word clue. If you put them all together, you g
 
 ### Mora Jai Boxes
 
+Each color has its own symbol. Also see [[Mora Jai Box]].
+
 * https://gamerant.com/blue-prince-all-sanctum-mora-jai-puzzle-box-solutions/
 
 Country | Name | Color
@@ -382,8 +384,6 @@ Country | Name | Color
 ![mora-jai](https://github.com/user-attachments/assets/b54744ba-0732-4357-a2ec-3c93444b6636)|Mora Jai|White
 ![verra](https://github.com/user-attachments/assets/2c9128a6-1957-4a1d-89dd-0a0b3c7f754b)|Verra|Pink
 ![nuance](https://github.com/user-attachments/assets/f96a97b2-d1c5-4c18-823f-74d76116d7d3)|Nuance|Green
-
-Also see [[Mora Jai Box]].
 
 ## References
 
