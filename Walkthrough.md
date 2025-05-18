@@ -347,6 +347,21 @@ The map:
 
 ![4479482-blue-prince-atelier-maze-rough-draft-lanterns-2b](https://github.com/user-attachments/assets/cf1d254d-f093-4552-95d0-a0d704f6b7ce)
 
+* https://www.ign.com/wikis/blue-prince/How_to_Solve_the_Atelier_Blueprints_Maze
+
+Inside each Mora Jai box is a one-word clue. If you put them all together, you get this set of notes:
+
+* THROUGH LANTERN LIGHT IN SKETCHES
+* CAST A TINT OF TRUTH
+* TO FIND OUR PATH A
+* HUE OF WISDOM TO TURN
+* US RIGHT A SHADE OF
+* RAIN TO PASS THE LIGHT
+* THROUGH LANTERN LIGHT IN SHADOWS
+* PAST WE SEEK WHAT'S LEFT
+* OF THE LIES WE CAST
+
+
 ### Mora Jai Boxes
 
 See [[Mora Jai Box]].
