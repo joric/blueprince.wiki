@@ -347,9 +347,9 @@ The map:
 
 ![4479482-blue-prince-atelier-maze-rough-draft-lanterns-2b](https://github.com/user-attachments/assets/cf1d254d-f093-4552-95d0-a0d704f6b7ce)
 
-Furnace is somehow always the room 46 with the word BLUE, I can't find the real H5 and the corresponding box with TRUTH.
+The real room 46 is after Vestibule and it's closed. It doesn't open even if you open the real room 46.
 
-The real room 45 is after Vestibule and it's closed. It doesn't open even if you open the real room 46.
+The "magic" room 46 replaces Furnace (H5) if you follow the path.
 
 * https://www.ign.com/wikis/blue-prince/How_to_Solve_the_Atelier_Blueprints_Maze
 
