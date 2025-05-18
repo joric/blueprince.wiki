@@ -1,14 +1,5 @@
 Mora Jai is the fictional country (or 'realm') from which these box puzzles originate, i.e. the realm behind Sanctum Door 6.
 
-You can see the name of the country in the 4th Grade Classroom, which will have tests showing which countries are named and labeled with each symbol.
-
-<details>
-<summary>World map (click to expand)</summary>
-
-![blue-prince-all-sanctum-sigil-puzzle-solutions-arch-aries-map](https://github.com/user-attachments/assets/af05ac29-dbb8-4cb7-88a8-3149168d202f)
-
-</details>
-
 ## Solvers
 
 ### joric
@@ -73,6 +64,11 @@ From https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-
 
 ![Screenshot 2025-05-13 022255](https://github.com/user-attachments/assets/6d5a1f4e-8d87-4c32-9017-539f6fbbd45c)
 <br>_Mora Jai Box ad (behind the first sanctum door)_
+
+![blue-prince-all-sanctum-sigil-puzzle-solutions-arch-aries-map](https://github.com/user-attachments/assets/af05ac29-dbb8-4cb7-88a8-3149168d202f)
+<br>_4th Grade Classroom tests showing countries (such as Mora Jai) that are named and labeled with each symbol
+
+</details>
 
 </details>
 
