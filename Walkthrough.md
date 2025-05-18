@@ -347,6 +347,8 @@ The map:
 
 ![4479482-blue-prince-atelier-maze-rough-draft-lanterns-2b](https://github.com/user-attachments/assets/cf1d254d-f093-4552-95d0-a0d704f6b7ce)
 
+Furnace is somehow always the room 46 with the word BLUE, I can't find the real H5 and the corresponding box with TRUTH.
+
 * https://www.ign.com/wikis/blue-prince/How_to_Solve_the_Atelier_Blueprints_Maze
 
 Inside each Mora Jai box is a one-word clue. If you put them all together, you get this set of notes:
