@@ -329,19 +329,19 @@ do Blessing of the Monk and end the day in the Secret Passage. The next day buil
 
 Path to room 46 (https://www.gamespot.com/gallery/blue-prince-atelier-maze-blueprints-rough-draft/2900-6473/):
 
-* From the Atelier, look for the blue lantern.
-* Enter the Pantry and go out the other way. There's a red lantern above you, so turn left.
-* You'll see an orange lantern, so turn right and enter the Gallery.
-* There's an orange lantern above you when you exit the Gallery, so turn right at the corridor.
-* The next lantern is also orange, so turn right and enter the Library.
-* Upon exiting the Library, there's a red lantern, so turn left.
+* From the Atelier, look for the BLUE lantern.
+* Enter the Pantry and go out the other way. There's a RED lantern above you, so turn left.
+* You'll see an ORANGE lantern, so turn right and enter the Gallery.
+* There's an ORANGE lantern above you when you exit the Gallery, so turn right at the corridor.
+* The next lantern is also ORANGE, so turn right and enter the Library.
+* Upon exiting the Library, there's a RED lantern, so turn left.
 * Take another left and enter the Observatory.
-* There's a purple lantern where you exit, so go straight through the Music Room.
-* Two orange lanterns in succession, so turn right at the corridor, then turn right again to enter the Ballroom.
-* There's a violet lantern, so go straight ahead through the Spare Room.
-* When you exit the Spare Room, you should see a red lantern, so turn left along the corridor.
-* There are a couple of violet lanterns on the ceiling, so keep going forward.
-* You should then see another red lantern. Look at what's on your left. It's the blueprint version of Room 46!
+* There's a PURPLE lantern where you exit, so go straight through the Music Room.
+* Two ORANGE lanterns in succession, so turn right at the corridor, then turn right again to enter the Ballroom.
+* There's a PURPLE lantern, so go straight ahead through the Spare Room.
+* When you exit the Spare Room, you should see a RED lantern, so turn left along the corridor.
+* There are a couple of PURPLE lanterns on the ceiling, so keep going forward.
+* You should then see another RED lantern. Look at what's on your left. It's the blueprint version of Room 46!
 
 
 ### Mora Jai Boxes
