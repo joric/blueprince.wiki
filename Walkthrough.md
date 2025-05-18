@@ -323,9 +323,9 @@ You have to light dynamite in Trading Post, find a Watering Can, empty it, fill 
 do Blessing of the Monk and end the day in the Secret Passage. The next day build a Library, water couple of books, build a Secret Passage as an outer room, water books, pull the blue book and you get into yhe Atelier. From there you just pull the door handle to get to the Rought Draft Maze.
 
 * BLUE - START
+* RED - LEFT
 * ORANGE - RIGHT
 * PURPLE - FORWARD
-* RED - LEFT
 
 Path to room 46 (https://www.gamespot.com/gallery/blue-prince-atelier-maze-blueprints-rough-draft/2900-6473/):
 
