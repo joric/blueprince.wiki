@@ -66,7 +66,7 @@ From https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-
 <br>_Mora Jai Box ad (behind the first sanctum door)_
 
 ![blue-prince-all-sanctum-sigil-puzzle-solutions-arch-aries-map](https://github.com/user-attachments/assets/af05ac29-dbb8-4cb7-88a8-3149168d202f)
-<br>_4th Grade Classroom tests showing countries (including Mora Jai) that are named and labeled with each symbol
+<br>_4th Grade Classroom tests showing countries (including Mora Jai) that are named and labeled with each symbol._
 
 </details>
 
