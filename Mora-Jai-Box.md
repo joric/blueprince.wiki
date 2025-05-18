@@ -1,4 +1,4 @@
-Mora Jai is the fictional country from which these box puzzles originate, specifically "the realm" behind the Sanctum Door 6.
+Mora Jai is the fictional country from which these box puzzles originate, specifically the realm behind the Sanctum Door 6.
 
 In order to solve the puzzle you must know the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners in the game (wrong color resets the puzzle).
 
