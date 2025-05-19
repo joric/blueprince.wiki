@@ -1,6 +1,6 @@
 Mora Jai is the fictional country from which these box puzzles originate, specifically the realm behind the Sanctum Door 6.
 
-In order to solve the puzzle you must know the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners in the game (wrong color resets the puzzle).
+In order to solve the puzzle you must set the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners in the game (wrong color resets the puzzle).
 
 Note that corner tiles are not always the same color, e.g. in a few puzzles in the Rough Draft Maze (namely Blueprints i1-i5) opposing corners have different colors. You can tell them apart by their shape.
 
