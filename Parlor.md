@@ -4,6 +4,8 @@ See [[Walkthrough#parlor]] for known solutions.
 
 ### Divadop
 
+This solver users JEXL logical expressions to define logical statements.
+
 * Web: https://theshiftingquiet.github.io/Blue-Prince-Parlor-Solver/
 * Source code: https://github.com/TheShiftingQuiet/Blue-Prince-Parlor-Solver
 * Steam community: https://steamcommunity.com/sharedfiles/filedetails/?id=3481682257
