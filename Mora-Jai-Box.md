@@ -28,7 +28,7 @@ Not a solver, but rather a simulator. Includes a lot of original Mora Jai Box pu
 
 * Web: https://kkawabat.github.io/MoraJaiBox/
 * Source code: https://github.com/kkawabat/MoraJaiBox
-* Reddit: https://www.reddit.com/r/BluePrince/comments/1jwyu8z/late_game_puzzle_help_box
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1jwyu8z/late_game_puzzle_help_box/msg16y9/
 
 ### tehalexf
 
