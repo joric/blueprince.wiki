@@ -30,19 +30,19 @@ Not a solver, but rather a simulator. Includes a lot of original Mora Jai Box pu
 * Source code: https://github.com/kkawabat/MoraJaiBox
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1jwyu8z/late_game_puzzle_help_box
 
-### louislourson
-
-Python script only, no GUI.
-
-* Source code: https://www.online-python.com/OBbh7oa60v
-* Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
-
 ### tehalexf
 
 Supports text import (lowercase color names) and simulation mode.
 
 * Web: https://tehalexf.github.io/mora-jai-solver/
 * Source code: https://github.com/tehalexf/mora-jai-solver/
+
+### louislourson
+
+Python script only, no GUI.
+
+* Source code: https://www.online-python.com/OBbh7oa60v
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 
 ## Rules
 
