@@ -71,7 +71,7 @@ From https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-
 <br>_4th Grade Classroom tests showing countries (including Mora Jai) that are named and labeled with each symbol._
 
 ![TradingPostBox2_BP](https://github.com/user-attachments/assets/ce6a5779-74b8-44c5-9a92-6023a36f4b43)
-<br>_Trading Post puzzle. Note that corners normally don't provide colors, you have to know color encoding with the shapes._
+<br>_Trading Post puzzle. Note that corners normally don't provide visible colors, you have to get the color from the shapes._
 
 ![furnace](https://github.com/user-attachments/assets/ecd9d53a-83c8-4107-92d6-9bb6abcc154e)
 <br>_Blueprints Maze H5 box (Furnace room, contains the word TRUTH). You can get there if you take a wrong path._
