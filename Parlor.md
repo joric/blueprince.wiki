@@ -28,3 +28,4 @@ The solution is supposed to be logical. In case if two opposing statements on th
 
 * https://gamerant.com/blue-prince-parlor-game-solution-three-boxes-puzzle-white-blue-black-box/
 * https://www.reddit.com/r/BluePrince/comments/1k45il6/guide_solve_every_parlor_puzzle_using_truth_tables/
+* https://www.reddit.com/r/BluePrince/comments/1kpns4v/my_parlor_experience_on_later_days/
