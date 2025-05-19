@@ -35,7 +35,7 @@ More rules here https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
 <summary>Click to expand</summary>
 
 ![blue-prince-dartboard-puzzle-solver-feat](https://github.com/user-attachments/assets/02d16755-6d9d-46df-9b2f-6a20bdbff04c)
-<br>_Dartboard later in the game, with the outer ring for the new operations._
+<br>_Dartboard later in the game, with the outer ring for the more complex operations._
 
 </details>
 
