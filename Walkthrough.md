@@ -162,6 +162,8 @@ There are several ways to get stars in the game. Each visit to the Observatory a
 However, if you really want to get a lot of stars in Blue Prince, you need to make use of experiments in the Laboratory.
 This process involves collecting all Microchips so you can place them in the Sundial.
 
+Custom Laboratory experiments need downloading a packet, and selecting 8+ conditions and 8+ outcomes. Extra experiments such as "remove 1 crate from the tunnel" won't work without explicitly going through the "Packet Management" option in the Laboratory terminal.
+
 ### Rank
 
 Room rank describes how far you’ve progressed in the house. Rooms in the same row as the Entrance Hall are Rank One, with the ranks ascending to Rank Nine as you get closer to the Antechamber.
