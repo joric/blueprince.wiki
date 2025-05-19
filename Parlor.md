@@ -4,7 +4,7 @@ See [[Walkthrough#parlor]] for known solutions.
 
 ### Divadop
 
-This solver users JEXL logical expressions to define logical statements.
+This solver users JS/JEXL logical expressions to define statements on the boxes.
 
 * Web: https://theshiftingquiet.github.io/Blue-Prince-Parlor-Solver/
 * Source code: https://github.com/TheShiftingQuiet/Blue-Prince-Parlor-Solver
