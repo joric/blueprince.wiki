@@ -5,8 +5,6 @@ Welcome to the blueprince wiki!
 
 ## Assets
 
-See [[Reverse Engineering#Assets]].
-
 The majority of the Blue Prince assets were made remotely by Davide Pellino from Avellino, Italy.
 
 * https://www.davidepellino.com/about.html
