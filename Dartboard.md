@@ -24,6 +24,16 @@ A tool designed to help you solve the dartboard math puzzles in [Blue Prince](ht
 
 * Web: https://www.dartboardsolver.com
 
+### ragu-gs
+
+* Web: https://radu-gs.github.io/blueprince-dartboard-solver/
+* Source code: https://github.com/radu-gs/blueprince-dartboard-solver
+
+### caprica
+
+* Web: https://caprica.github.io/blue-prince-dartboard-solver/
+* Source code: https://github.com/caprica/blue-prince-dartboard-solver
+
 ## Rules
 
 The colors represent algebraic operators. Innermost colors execute first, then expand outward (circular direction doesn't matter). The operator in the bullseye is applied on each level after the corresponding colors are computed.
