@@ -2,7 +2,7 @@
 
 ### caprica
 
-Mobile-frienly UI, supports all colors, 1/3 mods and bullseye operations (read help).
+Mobile-frienly UI, supports all colors, mods and bullseye operations (read help).
 
 * Web: https://caprica.github.io/blue-prince-dartboard-solver/
 * Source code: https://github.com/caprica/blue-prince-dartboard-solver
