@@ -7,7 +7,7 @@ Welcome to the blueprince wiki!
 
 See [[Reverse Engineering#Assets]].
 
-All Blue Prince assets are done remotely by Davide Pellino from Avellino, Italy, where he still lives.
+All Blue Prince assets are done remotely by Davide Pellino from Avellino (Italy) where he still lives.
 
 * https://www.davidepellino.com/about.html
 * https://www.davidepellino.com/art-direction.html
