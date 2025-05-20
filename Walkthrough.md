@@ -3,8 +3,8 @@ There is no "true ending", it's just room 46 with ending credits and then freepl
 * Getting to the room 46 (THE-TRUE-ENDING.m4v, 05:53 cutscene).
 * Blue Throne reclamation - needs Crown, Scepter and Cursed Effigy (1:45 cutscene).
 * Clearing the tunnel, opening all the blue doors and the parlor boxes (01:02 cutscene).
-* Unlocking the Atelier Maze and getting to the draft version of room 46 (no cutscene).
-* Collecting all the trophies (needs Blackbrige Grotto terminal to import trophies).
+* Unlocking the [[Atelier Maze]] and getting to the draft version of room 46 (no cutscene).
+* Collecting all the [[trophies]] (needs [[Blackbrige Grotto]] terminal to import trophies).
 
 ### Room 46
 
@@ -322,7 +322,7 @@ Taken from https://www.gamespot.com/gallery/blue-prince-found-floorplans-bluepri
 Each symbol has its own color. All sanctuary doors, left to right:
 Orinda Aries (Black), Fenn Aries (Red), Arch Aries (Yellow), Eraja (Purple), Corarica (Orange), Mora Jai (White), Verra (Pink), Nuance (Green). Also see [[Mora Jai Box]]. 
 
-### Atelier Blueprints Maze
+### Atelier Maze
 
 You have to light dynamite in Trading Post, find a Watering Can, empty it, fill it from the Trading Post, check it in Coat Check,
 do Blessing of the Monk and end the day in the Secret Passage. The next day build a Library, water couple of books, build a Secret Passage as an outer room, water books, pull the blue book and you get into yhe Atelier. From there you just pull the door handle to get to the Rought Draft Maze.
