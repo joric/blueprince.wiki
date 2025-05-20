@@ -7,7 +7,7 @@ Welcome to the blueprince wiki!
 
 See [[Reverse Engineering#Assets]].
 
-The majority of the Blue Prince graphics is done remotely by Davide Pellino from Avellino (Italy) where he still lives.
+The majority of the Blue Prince graphics is done remotely by Davide Pellino from Avellino, Italy.
 
 * https://www.davidepellino.com/about.html
 * https://www.davidepellino.com/art-direction.html
