@@ -319,6 +319,10 @@ Taken from https://www.gamespot.com/gallery/blue-prince-found-floorplans-bluepri
 
 ![blue-prince-sigil-complete](https://github.com/user-attachments/assets/1fb04fdf-68e2-48eb-8f60-1ce133f387c5)
 
+All sanctuary doors, left to right:
+
+Orinda Aries (Black), Fenn Aries (Red), Arch Aries (Yellow), Eraja (Purple), Corarica (Orange), Mora Jai (White), Verra (Pink), Nuance (Green).
+
 ### Atelier Blueprints Maze
 
 You have to light dynamite in Trading Post, find a Watering Can, empty it, fill it from the Trading Post, check it in Coat Check,
@@ -372,20 +376,9 @@ Inside each Mora Jai box is a one-word clue. If you put them all together, you g
 
 ### Mora Jai Boxes
 
-Each color has its own symbol. Also see [[Mora Jai Box]].
+Each color has its own symbol. See [[Mora Jai Box]]. Also see [[Walkthrough#sigils]].
 
 * https://gamerant.com/blue-prince-all-sanctum-mora-jai-puzzle-box-solutions/
-
-Country | Name | Color
----|---|---
-![orinda-aries](https://github.com/user-attachments/assets/e4b388c1-b726-49a9-af16-04ac8add3f1d)|Orinda Aries|Black
-![fenn-aries](https://github.com/user-attachments/assets/1ddef1d5-0223-4601-b90e-cbd519a8227f)|Fenn Aries|Red
-![arch-aries](https://github.com/user-attachments/assets/4afe8113-4d78-4d44-98c3-da70916fe82f)|Arch Aries|Yellow
-![eraja](https://github.com/user-attachments/assets/ee4b2afd-46d9-493b-a971-79c06719e641)|Eraja|Purple
-![corarica](https://github.com/user-attachments/assets/fedcbdd5-61f8-4115-9932-21383eac8622)|Corarica|Orange
-![mora-jai](https://github.com/user-attachments/assets/b54744ba-0732-4357-a2ec-3c93444b6636)|Mora Jai|White
-![verra](https://github.com/user-attachments/assets/2c9128a6-1957-4a1d-89dd-0a0b3c7f754b)|Verra|Pink
-![nuance](https://github.com/user-attachments/assets/f96a97b2-d1c5-4c18-823f-74d76116d7d3)|Nuance|Green
 
 ### Trophies
 
