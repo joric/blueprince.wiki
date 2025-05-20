@@ -173,7 +173,7 @@ It's very easy to extract, just use [Asset Ripper](https://assetripper.github.io
 
 Name | Description
 ---|---
-_INTRO.m4v | Start game video
+_INTRO.m4v | New game
 ALZARA [1-6].m4v | Alzara predictions (from the Rumpus Room)
 ARCHIVES.m4v | Archives theme, black screen with music (10 secons)
 BOAT-[NORTH/SOUTH]-[ARRIVAL/DEPART].m4v | Boat animations
