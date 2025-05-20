@@ -7,6 +7,20 @@ In order to solve the puzzle you must set the color of the corner tiles. If you 
 
 Note that corner shapes are not always the same color, e.g. in a few puzzles in the Rough Draft Maze (namely Blueprints i1-i5) opposing corners have different symbols.
 
+<details>
+<summary>More pictures (click to expand)</summary>
+
+![Screenshot 2025-05-13 022255](https://github.com/user-attachments/assets/6d5a1f4e-8d87-4c32-9017-539f6fbbd45c)
+<br>_Mora Jai Box ad (behind the first sanctum door)_
+
+![blue-prince-all-sanctum-sigil-puzzle-solutions-arch-aries-map](https://github.com/user-attachments/assets/af05ac29-dbb8-4cb7-88a8-3149168d202f)
+<br>_4th Grade Classroom tests showing countries (including Mora Jai) that are named and labeled with each symbol._
+
+![furnace](https://github.com/user-attachments/assets/ecd9d53a-83c8-4107-92d6-9bb6abcc154e)
+<br>_Blueprints Maze H5 box (Furnace room, contains the word TRUTH). You can get there if you take a wrong path._
+
+</details>
+
 ## Solvers
 
 ### joric
@@ -61,26 +75,6 @@ From https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-
 * Orange - Changes colors to match the majority of its adjacent tiles. If they are evenly split, the color stays the same.
 * White  - Expands outwards if there are any adjacent gray tiles. If there are none, the tile disappears.
 * Blue   - Copies the ability of the tile in the middle of the 3x3 grid.
-
-## Pictures
-
-<details>
-<summary>Click to expand</summary>
-
-![Screenshot 2025-05-13 022255](https://github.com/user-attachments/assets/6d5a1f4e-8d87-4c32-9017-539f6fbbd45c)
-<br>_Mora Jai Box ad (behind the first sanctum door)_
-
-![blue-prince-all-sanctum-sigil-puzzle-solutions-arch-aries-map](https://github.com/user-attachments/assets/af05ac29-dbb8-4cb7-88a8-3149168d202f)
-<br>_4th Grade Classroom tests showing countries (including Mora Jai) that are named and labeled with each symbol._
-
-![furnace](https://github.com/user-attachments/assets/ecd9d53a-83c8-4107-92d6-9bb6abcc154e)
-<br>_Blueprints Maze H5 box (Furnace room, contains the word TRUTH). You can get there if you take a wrong path._
-
-</details>
-
-</details>
-
-
 
 ## References
 
