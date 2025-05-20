@@ -1,5 +1,12 @@
 ## Solvers
 
+### caprica
+
+Cool mobile-frienly UI, supports all colors, 1/3 and bullseye operations (read help).
+
+* Web: https://caprica.github.io/blue-prince-dartboard-solver/
+* Source code: https://github.com/caprica/blue-prince-dartboard-solver
+
 ### adamrb
 
 * Web: https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
@@ -28,13 +35,6 @@ A tool designed to help you solve the dartboard math puzzles in [Blue Prince](ht
 
 * Web: https://radu-gs.github.io/blueprince-dartboard-solver/
 * Source code: https://github.com/radu-gs/blueprince-dartboard-solver
-
-### caprica
-
-Cool mobile-frienly UI, supports all colors, 1/3 and bullseye operations (read help).
-
-* Web: https://caprica.github.io/blue-prince-dartboard-solver/
-* Source code: https://github.com/caprica/blue-prince-dartboard-solver
 
 ## Rules
 
