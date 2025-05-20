@@ -165,7 +165,7 @@ Other Solutions:
 | The gems are in this box                                         | This statement is of no help at all                        | The gems are in the blue box                                                                                    | BLUE     |  43 |
 | The gems are in the black box                                    | Every statement with the word black is false               | The gems are in the blue box     | BLACK    |  44 |
 | The true boxes are both empty                                    | The false boxes are both true               | The gems are in the blue box     | BLUE    |  46 |
-| The gems are not in this box | The gems are in this box | The white box is true | BLACK | 47
+| The gems are not in this box | The gems are in this box | The white box is true | [BLACK](https://theshiftingquiet.github.io/Blue-Prince-Parlor-Solver/?data=eyJCbHVlIjp7ImNvdW50IjoxLCJzdGF0ZW1lbnRzIjpbeyJ0cnVlIjp7ImxhYmVsIjoiIiwiY29kZSI6IndoaXRlLmhhc0dlbXMgfHwgYmxhY2suaGFzR2VtcyJ9LCJmYWxzZSI6eyJsYWJlbCI6IiIsImNvZGUiOiIhKCB3aGl0ZS5oYXNHZW1zIHx8IGJsYWNrLmhhc0dlbXMgKSJ9fV19LCJXaGl0ZSI6eyJjb3VudCI6MSwic3RhdGVtZW50cyI6W3sidHJ1ZSI6eyJsYWJlbCI6IiIsImNvZGUiOiJ3aGl0ZS5oYXNHZW1zIn0sImZhbHNlIjp7ImxhYmVsIjoiIiwiY29kZSI6IiEoIHdoaXRlLmhhc0dlbXMgKSJ9fV19LCJCbGFjayI6eyJjb3VudCI6MSwic3RhdGVtZW50cyI6W3sidHJ1ZSI6eyJsYWJlbCI6IiIsImNvZGUiOiJ3aGl0ZS5pc1RydWUifSwiZmFsc2UiOnsibGFiZWwiOiIiLCJjb2RlIjoiISggd2hpdGUuaXNUcnVlICkifX1dfX0=) | 47
 
 ### Microchips
 
