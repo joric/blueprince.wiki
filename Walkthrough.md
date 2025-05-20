@@ -378,19 +378,13 @@ Country | Name | Color
 ![verra](https://github.com/user-attachments/assets/2c9128a6-1957-4a1d-89dd-0a0b3c7f754b)|Verra|Pink
 ![nuance](https://github.com/user-attachments/assets/f96a97b2-d1c5-4c18-823f-74d76116d7d3)|Nuance|Green
 
+### Trophies
+
+It's possible to import trophies from other saves (namely Dare and Cursed trophies) without cheating, using Blackbridge Grotto admin terminal. The admin key is, for example, BabbA (there are 6 known admin keys, see https://screenplaysmag.com/blog/how-to-find-grotto-admin-key-in-blue-prince/).
+
 ## References
 
 * https://www.reddit.com/r/RoyaleHigh_Roblox/comments/1ctxi5g/throne_tower_complete_guide/
 
-### Solvers
-
-* https://brenno-lugon.github.io/blue-prince-darts-puzzle/
-* https://www.adamrb.com/blue-prince-dartboard-puzzle-solver/
-* https://www.online-python.com/OBbh7oa60v
-
-Reddit:
-
-* https://www.reddit.com/r/BluePrince/comments/1k3vfa9/i_made_an_interactive_solver_for_the_billiards/
-* https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver/
 
 
