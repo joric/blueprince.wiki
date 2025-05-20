@@ -3,10 +3,6 @@ Welcome to the blueprince wiki!
 * Notable articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]], [[Walkthrough]], [[Reverse Engineering]].
 * Submit new links and suggestions to the [Issues](https://github.com/joric/blueprince/issues) section.
 
-## Reviews
-
-### Jonathan Blow
-
 [![](https://i3.ytimg.com/vi/yDcChtbT6uQ/maxresdefault.jpg)](https://youtu.be/yDcChtbT6uQ)
 
 _This is very close to being a really interesting, fun game, okay? But it's designed by somebody who hates you. And that prevents it from actually being fun._ [source](https://www.twitch.tv/videos/2430874510?t=0h34m58s)
