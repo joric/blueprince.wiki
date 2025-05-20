@@ -1,5 +1,5 @@
 ![TradingPostBox2_BP](https://github.com/user-attachments/assets/ce6a5779-74b8-44c5-9a92-6023a36f4b43)
-<br>_Trading Post puzzle. Note that corner shapes normally don't have colors, you guess them from the in-game hints._
+<br>_Trading Post puzzle. The corner shapes normally don't have any colors, you guess them from the in-game hints._
 
 Mora Jai is the fictional country from which these box puzzles originate, specifically the realm behind the Sanctum Door 6.
 
