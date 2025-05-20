@@ -167,9 +167,15 @@ It doesn't allow setting values to 0, but I got the [Key of Aries](https://www.g
 
 ## Assets
 
-### Videos
-
 It's very easy to extract, just use [Asset Ripper](https://assetripper.github.io/AssetRipper/articles/Downloads.html) on the Blue Prince directory.
+
+There are 1027 .png textures in `/Assets/Texture2D` and 25 .m4v videos in `Assets/VideoClip`.
+
+### Textures
+
+All rooms appear to be saved in 512x512 pngs in all possible rotations and mods (up to 16 images per room).
+
+### Videos
 
 Name | Description
 ---|---
