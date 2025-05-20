@@ -172,7 +172,7 @@ There are 1027 .png textures in `/Assets/Texture2D` and 25 .m4v videos in `Asset
 
 ### Textures
 
-All room thumbnails appear to be saved in 512x512 pngs in all possible rotations and mods (up to 16 images per room).
+All room thumbnails are stored in 512x512 pngs in all possible rotations and mods (up to 16 images per room).
 
 ### Videos
 
