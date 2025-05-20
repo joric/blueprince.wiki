@@ -323,6 +323,8 @@ All sanctuary doors, left to right:
 
 Orinda Aries (Black), Fenn Aries (Red), Arch Aries (Yellow), Eraja (Purple), Corarica (Orange), Mora Jai (White), Verra (Pink), Nuance (Green).
 
+Each symbol has its own color. Also see [[Mora Jai Box]].
+
 ### Atelier Blueprints Maze
 
 You have to light dynamite in Trading Post, find a Watering Can, empty it, fill it from the Trading Post, check it in Coat Check,
@@ -372,13 +374,6 @@ Inside each Mora Jai box is a one-word clue. If you put them all together, you g
 * THROUGH LANTERN LIGHT IN SHADOWS
 * PAST WE SEEK WHAT'S LEFT
 * OF THE LIES WE CAST
-
-
-### Mora Jai Boxes
-
-Each color has its own symbol. See [[Mora Jai Box]]. Also see [[Walkthrough#sigils]].
-
-* Solver: https://joric.github.io/blueprince/
 
 ### Trophies
 
