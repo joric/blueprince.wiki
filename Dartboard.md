@@ -1,4 +1,5 @@
 ![blue-prince-darts-puzzle-5](https://github.com/user-attachments/assets/70f459bd-0222-4e28-afdd-4006dd09fa88)
+<br>_In this case, the blue 13 is your base number, then the yellow 3, the pink 5, and the purple 10. 13 - 3 = 10; 10 x 5 = 50; 50 / 10 = 5_
 
 ## Solvers
 
