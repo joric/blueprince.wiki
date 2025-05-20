@@ -1,6 +1,16 @@
 ![blue-prince-darts-puzzle-5](https://github.com/user-attachments/assets/70f459bd-0222-4e28-afdd-4006dd09fa88)
 <br>_The blue 13 is your base number, then the yellow 3, the pink 5, and the purple 10. 13-3=10, 10x5=50, 50/10=5. ([polygon.com](https://www.polygon.com/blue-prince-guides/554634/darts-puzzle-billiard-room-how-to-solve-answers))_
 
+<details>
+<summary>More pictures (click to expand)</summary>
+
+![blue-prince-dartboard-puzzle-solver-feat](https://github.com/user-attachments/assets/02d16755-6d9d-46df-9b2f-6a20bdbff04c)
+<br>_Dartboard later in the game, with the outer ring for the more complex operations._
+
+(Got all trophies at day 100, the 40th board still didn't have the outer ring, but had 10 simple questions in a row.)
+
+</details>
+
 The colors represent algebraic operators. Innermost colors execute first, then expand outward (circular direction doesn't matter). The operator in the bullseye is applied on each level after the corresponding colors are computed.
 
 * Green: Addition
@@ -47,18 +57,6 @@ A tool designed to help you solve the dartboard math puzzles in [Blue Prince](ht
 
 * Web: https://radu-gs.github.io/blueprince-dartboard-solver/
 * Source code: https://github.com/radu-gs/blueprince-dartboard-solver
-
-## Pictures
-
-<details>
-<summary>Click to expand</summary>
-
-![blue-prince-dartboard-puzzle-solver-feat](https://github.com/user-attachments/assets/02d16755-6d9d-46df-9b2f-6a20bdbff04c)
-<br>_Dartboard later in the game, with the outer ring for the more complex operations._
-
-(Got all trophies at day 100, the 40th board still didn't have the outer ring, but had 10 simple questions in a row.)
-
-</details>
 
 ## References
 
