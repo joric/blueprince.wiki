@@ -1,6 +1,15 @@
 ![blue-prince-darts-puzzle-5](https://github.com/user-attachments/assets/70f459bd-0222-4e28-afdd-4006dd09fa88)
 <br>_The blue 13 is your base number, then the yellow 3, the pink 5, and the purple 10. (13-3 = 10; 10x5 = 50; 50/10 = 5)_
 
+The colors represent algebraic operators. Innermost colors execute first, then expand outward (circular direction doesn't matter). The operator in the bullseye is applied on each level after the corresponding colors are computed.
+
+* Green: Addition
+* Yellow: Subtraction
+* Pink: Multiplication
+* Purple: Division
+
+More rules here https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
+
 ## Solvers
 
 ### caprica
@@ -38,17 +47,6 @@ A tool designed to help you solve the dartboard math puzzles in [Blue Prince](ht
 
 * Web: https://radu-gs.github.io/blueprince-dartboard-solver/
 * Source code: https://github.com/radu-gs/blueprince-dartboard-solver
-
-## Rules
-
-The colors represent algebraic operators. Innermost colors execute first, then expand outward (circular direction doesn't matter). The operator in the bullseye is applied on each level after the corresponding colors are computed.
-
-* Green: Addition
-* Yellow: Subtraction
-* Pink: Multiplication
-* Purple: Division
-
-More rules here https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
 
 ## Pictures
 
