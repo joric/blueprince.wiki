@@ -1,3 +1,11 @@
+There is no "true ending", it's just room 46 with 6-minute ending credits and then freeplay with some leftover quests.
+
+Notable quests (in order of complexity):
+
+* Blue Throne reclamation - needs Crown, Scepter and Cursed Effigy (1:45 cutscene)
+* Clearing the tunnel, opening all the blue doors and the parlor boxes (01:02 cutscene)
+* Unlocking the Atelier Maze and getting to the draft version of room 46 (no cutscene)
+
 ### Room 46
 
 From https://youtu.be/h5K1kUce-CA
