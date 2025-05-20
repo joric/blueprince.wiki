@@ -168,7 +168,7 @@ It doesn't allow setting values to 0, but I got the [Key of Aries](https://www.g
 ## Assets
 
 It's very easy to extract, just use [Asset Ripper](https://assetripper.github.io/AssetRipper/articles/Downloads.html) on the Blue Prince directory.
-There are 1027 .png textures in `/Assets/Texture2D` and 25 .m4v videos in `Assets/VideoClip` (v1.03).
+There are 1027 .png textures in `/Assets/Texture2D` and 25 .m4v videos in `Assets/VideoClip` (v1.04).
 
 ### Textures
 
