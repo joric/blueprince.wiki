@@ -1,11 +1,13 @@
 ![blue-prince-solve-parlor-game-solutions-white-blue-red-box-puzzle](https://github.com/user-attachments/assets/94015366-82ee-4700-bd49-f6c313ae4c07)
-<br>_Courtesy of [gamerant.com](https://gamerant.com/blue-prince-parlor-game-solution-three-boxes-puzzle-white-blue-black-box/). See [[Walkthrough#parlor]] for known solutions._
+<br>_Courtesy of [gamerant.com](https://gamerant.com/blue-prince-parlor-game-solution-three-boxes-puzzle-white-blue-black-box/).
 
 The solution is supposed to be logical. In case if two opposing statements on the boxes the remaining box has the prize.
 
 1. There will be at least one box that displays only true statements.
 2. There will be at least one box that displays only false statements.
 3. Only one box has a prize within. The other two are always empty.
+
+See [[Walkthrough#parlor]] for known solutions._
 
 ## Solvers
 
