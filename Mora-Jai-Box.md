@@ -1,11 +1,11 @@
-![TradingPostBox2_BP](https://github.com/user-attachments/assets/ce6a5779-74b8-44c5-9a92-6023a36f4b43)
-<br>_Trading Post puzzle. Note that corners normally don't have colors, you guess the color from the shape._
-
 Mora Jai is the fictional country from which these box puzzles originate, specifically the realm behind the Sanctum Door 6.
 
 In order to solve the puzzle you must set the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners in the game (wrong color resets the puzzle).
 
-Note that corner tiles are not always the same color, e.g. in a few puzzles in the Rough Draft Maze (namely Blueprints i1-i5) opposing corners have different colors. You can tell them apart by their shape.
+Note that corner tiles are not always the same color, e.g. in a few puzzles in the Rough Draft Maze (namely Blueprints i1-i5) opposing corners have different colors. You can tell them apart by their symbol.
+
+![TradingPostBox2_BP](https://github.com/user-attachments/assets/ce6a5779-74b8-44c5-9a92-6023a36f4b43)
+<br>_Trading Post puzzle. Note that corners normally don't have colors, you guess the color from the shape._
 
 ## Solvers
 
