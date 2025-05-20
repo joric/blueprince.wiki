@@ -178,7 +178,7 @@ Other Solutions:
 | The box next to this box is false | A box next to this box is true | The box next to this box contains gems | WHITE | 48 
 | The gems are not in a box with true statement | The statement on the blue box is as true as this statement | The gems are not in a box with a true statement | WHITE | 50
 
-### Microchips
+### Blackbridge Grotto
 
 Microchips reappear the next day on their old places, no digging/breaking needed.
 
