@@ -165,7 +165,7 @@ There is a lot of content but the game is pretty much unplayable as is. I use th
 
 It doesn't allow setting values to 0, but I got the [Key of Aries](https://www.gamespot.com/gallery/blue-prince-treasure-trove-royal-scepter/2900-6456/) by spending all resources. Note that ending the day in "Coat Check" (or any room) with "Blessing of the Monk" removes the room from the inner rooms RNG pool for the next day.
 
-## Resources
+## Assets
 
 ### Videos
 
