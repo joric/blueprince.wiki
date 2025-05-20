@@ -3,13 +3,6 @@ Welcome to the blueprince wiki!
 * Notable articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]], [[Walkthrough]], [[Reverse Engineering]].
 * Submit new links and suggestions to the [Issues](https://github.com/joric/blueprince/issues) section.
 
-## Assets
-
-The majority of the Blue Prince assets were made remotely by Davide Pellino from Avellino, Italy.
-
-* https://www.davidepellino.com/about.html
-* https://www.davidepellino.com/art-direction.html
-
 ## References
 
 * https://en.wikipedia.org/wiki/Blue_Prince_(video_game)
