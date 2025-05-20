@@ -1,5 +1,5 @@
 ![blue-prince-darts-puzzle-5](https://github.com/user-attachments/assets/70f459bd-0222-4e28-afdd-4006dd09fa88)
-<br>_The blue 13 is your base number, then the yellow 3, the pink 5, and the purple 10. (13-3 = 10; 10x5 = 50; 50/10 = 5)_
+<br>_The blue 13 is your base number, then the yellow 3, the pink 5, and the purple 10. 13-3=10, 10x5=50, 50/10=5. ([polygon.com](https://www.polygon.com/blue-prince-guides/554634/darts-puzzle-billiard-room-how-to-solve-answers))_
 
 The colors represent algebraic operators. Innermost colors execute first, then expand outward (circular direction doesn't matter). The operator in the bullseye is applied on each level after the corresponding colors are computed.
 
