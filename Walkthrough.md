@@ -380,7 +380,7 @@ Country | Name | Color
 
 ### Trophies
 
-It's possible to import trophies from other saves (namely Dare and Cursed trophies) without cheating, using Blackbridge Grotto admin terminal. The admin key is, for example, BabbA (there are 6 known admin keys, see https://screenplaysmag.com/blog/how-to-find-grotto-admin-key-in-blue-prince/).
+It's possible to import trophies from other saves (namely Dare and Cursed trophies) without cheating, using "Data Files" - "Import Trophy Data" from the Blackbridge Grotto admin terminal. The admin key is MoorR (there are more, see https://screenplaysmag.com/blog/how-to-find-grotto-admin-key-in-blue-prince/).
 
 ## References
 
