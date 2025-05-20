@@ -164,3 +164,28 @@ There is a lot of content but the game is pretty much unplayable as is. I use th
 * https://flingtrainer.com/trainer/blue-prince-trainer/ (all the virus warnings are on you, run it in a sandbox if you want)
 
 It doesn't allow setting values to 0, but I got the [Key of Aries](https://www.gamespot.com/gallery/blue-prince-treasure-trove-royal-scepter/2900-6456/) by spending all resources. Note that ending the day in "Coat Check" (or any room) with "Blessing of the Monk" removes the room from the inner rooms RNG pool for the next day.
+
+## Resources
+
+### Videos
+
+It's very easy to extract, just use [Asset Ripper](https://assetripper.github.io/AssetRipper/articles/Downloads.html) on the Blue Prince directory.
+
+Name | Description
+---|---
+_INTRO.m4v | Start game video
+ALZARA [1-6].m4v | Alzara predictions (from the Rumpus Room)
+ARCHIVES.m4v | Archives theme, black screen with music (10 secons)
+BOAT-[NORTH/SOUTH]-[ARRIVAL/DEPART].m4v | Boat animations
+end-of-day.m4v | End of the day background with the tent
+GROTTO.m4v | Blackbridge grotto opening after inserting microchips
+HSS_[A/B/C].m4v | Security room footages
+OVERTURE.m4v | Dogubomb presents Blue Prince
+RECLAMATION.m4v | Blue Throne reclamation
+SECURITY-nosound.m4v | Security room introduction
+THE-TRUE-ENDING.m4v | Standard Room 46 ending (there is only one), 6 minutes
+WINDUP.m4v | Opening blue box in the end of the tunnel (1 minute)
+WIRES.m4v | Satellite dish after inserting Microchips
+x_demo-blueloop.m4v | Blue Prince logo on a looped blurry background (1 minute)
+
+
