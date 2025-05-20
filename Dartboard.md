@@ -1,3 +1,5 @@
+![blue-prince-darts-puzzle-5](https://github.com/user-attachments/assets/70f459bd-0222-4e28-afdd-4006dd09fa88)
+
 ## Solvers
 
 ### caprica
