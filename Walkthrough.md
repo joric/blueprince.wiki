@@ -288,7 +288,7 @@ Other Solutions:
 | Only one box is true                                             | The black box contains the gems                            | The blue box contains the gems                                                                                  | WHITE    |  -  |
 | The gems are in this box                                         | This statement is of no help at all                        | The gems are in the blue box                                                                                    | BLUE     |  43 |
 | The gems are in the black box                                    | Every statement with the word black is false               | The gems are in the blue box     | BLACK    |  44 |
-
+| The true boxes are both empty                                    | The false boxes are both true               | The gems are in the blue box     | BLUE    |  46 |
 
 
 ### Sanctum Keys
