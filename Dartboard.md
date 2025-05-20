@@ -31,6 +31,8 @@ A tool designed to help you solve the dartboard math puzzles in [Blue Prince](ht
 
 ### caprica
 
+Cool mobile-frienly UI, supports all colors, 1/3 and bullseye operations (read help).
+
 * Web: https://caprica.github.io/blue-prince-dartboard-solver/
 * Source code: https://github.com/caprica/blue-prince-dartboard-solver
 
