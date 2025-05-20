@@ -12,7 +12,7 @@ From https://youtu.be/h5K1kUce-CA
 
 ![blue_prince_1](https://github.com/user-attachments/assets/b037e4fe-79ae-4ad2-8da2-637cb82109c4)
 
-### Codes
+### Passwords
 
 Сode | Place
 -----|---
@@ -25,9 +25,10 @@ From https://youtu.be/h5K1kUce-CA
 MAY8 | Red Door
 1128 | Apple Orchid
 
-### Gallery
-
-THINK PONDER REALIZE RUMINATE
+* Gallery: THINK PONDER REALIZE RUMINATE
+* Admin key: MoorR
+* Network: swansong
+* Security room: swangsonghss
 
 ### Contraptions
 
@@ -268,10 +269,6 @@ Custom Laboratory experiments need downloading a packet, and selecting 8+ condit
 ### Rank
 
 Room rank describes how far you’ve progressed in the house. Rooms in the same row as the Entrance Hall are Rank One, with the ranks ascending to Rank Nine as you get closer to the Antechamber.
-
-### Network
-
-Network password: SWANSONG
 
 ### Vault
 
