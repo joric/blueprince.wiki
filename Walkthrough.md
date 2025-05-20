@@ -384,7 +384,7 @@ Dare and Cursed modes have to be run from separate saves after unlocking in the 
 
 It's possible to import trophies from other saves (namely Dare and Cursed trophies) without cheating, using "Data Files" - "Import Trophy Data" from the Blackbridge Grotto admin terminal. The admin key is MoorR (there are more, see https://screenplaysmag.com/blog/how-to-find-grotto-admin-key-in-blue-prince/).
 
-* To get the drafting strategies trophy you simply must draft 20 or more dead-end rooms in a single run.
+* To get the drafting strategies trophy you must draft 20 or more dead-end rooms in a single run. You would have to read the last page of Drafting Strategies Volume 5 (available from the library) or it won't count.
 
 ## References
 
