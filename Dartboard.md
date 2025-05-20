@@ -18,6 +18,12 @@
 * Source code: https://github.com/lymm37/blue-prince-dart-puzzle
 * Article: https://www.videogamer.com/features/tool-made-hate-the-blue-prince-dartboard-puzzle-less/
 
+### dartboardsolver.com
+
+© NerdOfEpic. All rights reserved. Design: [HTML5 UP](http://html5up.net/)
+
+* Web: https://www.dartboardsolver.com
+
 ## Rules
 
 The colors represent algebraic operators. Innermost colors execute first, then expand outward (circular direction doesn't matter). The operator in the bullseye is applied on each level after the corresponding colors are computed.
