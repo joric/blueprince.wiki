@@ -56,6 +56,8 @@ A tool designed to help you solve the dartboard math puzzles in [Blue Prince](ht
 ![blue-prince-dartboard-puzzle-solver-feat](https://github.com/user-attachments/assets/02d16755-6d9d-46df-9b2f-6a20bdbff04c)
 <br>_Dartboard later in the game, with the outer ring for the more complex operations._
 
+(Got all trophies at day 100, the 40th board still didn't have the outer ring, but had 10 simple questions in a row.)
+
 </details>
 
 ## References
