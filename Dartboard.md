@@ -20,6 +20,7 @@
 
 ### dartboardsolver.com
 
+A tool designed to help you solve the dartboard math puzzles in [Blue Prince](https://www.blueprincegame.com/).
 © NerdOfEpic. All rights reserved. Design: [HTML5 UP](http://html5up.net/)
 
 * Web: https://www.dartboardsolver.com
