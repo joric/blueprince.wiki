@@ -1,3 +1,6 @@
+![TradingPostBox2_BP](https://github.com/user-attachments/assets/ce6a5779-74b8-44c5-9a92-6023a36f4b43)
+<br>_Trading Post puzzle. Note that corners normally don't have colors, you guess the color from the shape._
+
 Mora Jai is the fictional country from which these box puzzles originate, specifically the realm behind the Sanctum Door 6.
 
 In order to solve the puzzle you must set the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners in the game (wrong color resets the puzzle).
@@ -69,9 +72,6 @@ From https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-
 
 ![blue-prince-all-sanctum-sigil-puzzle-solutions-arch-aries-map](https://github.com/user-attachments/assets/af05ac29-dbb8-4cb7-88a8-3149168d202f)
 <br>_4th Grade Classroom tests showing countries (including Mora Jai) that are named and labeled with each symbol._
-
-![TradingPostBox2_BP](https://github.com/user-attachments/assets/ce6a5779-74b8-44c5-9a92-6023a36f4b43)
-<br>_Trading Post puzzle. Note that corners normally don't have colors, you guess the color from the shape._
 
 ![furnace](https://github.com/user-attachments/assets/ecd9d53a-83c8-4107-92d6-9bb6abcc154e)
 <br>_Blueprints Maze H5 box (Furnace room, contains the word TRUTH). You can get there if you take a wrong path._
