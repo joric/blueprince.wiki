@@ -319,11 +319,8 @@ Taken from https://www.gamespot.com/gallery/blue-prince-found-floorplans-bluepri
 
 ![blue-prince-sigil-complete](https://github.com/user-attachments/assets/1fb04fdf-68e2-48eb-8f60-1ce133f387c5)
 
-All sanctuary doors, left to right:
-
-Orinda Aries (Black), Fenn Aries (Red), Arch Aries (Yellow), Eraja (Purple), Corarica (Orange), Mora Jai (White), Verra (Pink), Nuance (Green).
-
-Each symbol has its own color. Also see [[Mora Jai Box]].
+Each symbol has its own color. All sanctuary doors, left to right:
+Orinda Aries (Black), Fenn Aries (Red), Arch Aries (Yellow), Eraja (Purple), Corarica (Orange), Mora Jai (White), Verra (Pink), Nuance (Green). Also see [[Mora Jai Box]]. 
 
 ### Atelier Blueprints Maze
 
