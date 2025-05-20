@@ -1,7 +1,7 @@
+Mora Jai is the fictional country from which these box puzzles originate, specifically the realm behind the Sanctum Door 6.
+
 ![TradingPostBox2_BP](https://github.com/user-attachments/assets/ce6a5779-74b8-44c5-9a92-6023a36f4b43)
 <br>_Trading Post puzzle. Note that corner shapes normally don't have colors, you guess them collecting the hints in the game._
-
-Mora Jai is the fictional country from which these box puzzles originate, specifically the realm behind the Sanctum Door 6.
 
 In order to solve the puzzle you must set the color of the corner tiles. If you can't find it in the clues (e.g. Arch Aries flag color), just guess by pressing the corners in the game (wrong color resets the puzzle).
 
