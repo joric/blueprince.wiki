@@ -378,7 +378,7 @@ Inside each Mora Jai box is a one-word clue. If you put them all together, you g
 
 Each color has its own symbol. See [[Mora Jai Box]]. Also see [[Walkthrough#sigils]].
 
-* https://gamerant.com/blue-prince-all-sanctum-mora-jai-puzzle-box-solutions/
+* Solver: https://joric.github.io/blueprince/
 
 ### Trophies
 
