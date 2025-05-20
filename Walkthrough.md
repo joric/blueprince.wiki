@@ -167,6 +167,7 @@ Other Solutions:
 | The true boxes are both empty                                    | The false boxes are both true               | The gems are in the blue box     | BLUE    |  46 |
 | The gems are not in this box | The gems are in this box | The white box is true | BLACK | 47
 | One of the other statements is false | One of the other boxes contains gems | If you replace the word one in the other two statements with both they will both be false | WHITE | 47
+| The box next to this box is false | A box next to this box is true | The box next to this box contains gems | WHITE | 48 
 
 ### Microchips
 
