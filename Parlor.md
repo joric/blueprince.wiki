@@ -1,7 +1,5 @@
 ![blue-prince-solve-parlor-game-solutions-white-blue-red-box-puzzle](https://github.com/user-attachments/assets/94015366-82ee-4700-bd49-f6c313ae4c07)
-<br>_Courtesy of [gamerant.com](https://gamerant.com/blue-prince-parlor-game-solution-three-boxes-puzzle-white-blue-black-box/)_
-
-See [[Walkthrough#parlor]] for known solutions.
+<br>_Courtesy of [gamerant.com](https://gamerant.com/blue-prince-parlor-game-solution-three-boxes-puzzle-white-blue-black-box/). See [[Walkthrough#parlor]] for known solutions._
 
 ## Solvers
 
