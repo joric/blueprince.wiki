@@ -18,7 +18,7 @@ The colors represent algebraic operators. Innermost colors execute first, then e
 * Pink: Multiplication
 * Purple: Division
 
-More rules here https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
+As the game progresses, more rules are introduced, see https://www.adamrb.com/blue-prince-dartboard-puzzle-solver
 
 ## Solvers
 
