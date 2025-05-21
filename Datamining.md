@@ -184,7 +184,7 @@ ARCHIVES.m4v | 00:10 | Archives theme, black screen with music
 BOAT-[NORTH/SOUTH]-[ARRIVAL/DEPART].m4v | 00:10 | Boat animations
 end-of-day.m4v | 02:32 | End of the day background with the tent
 GROTTO.m4v | 00:56 | Blackbridge Grotto after getting all microchips
-HSS_[A/B/C].m4v | 01:18 | Security room footages (login with "swangsonghss")
+HSS_[A/B/C].m4v | 01:18 | Security room footages after logging in with "swangsonghss"
 OVERTURE.m4v | 02:30 | Dogubomb presents Blue Prince (security footage)
 RECLAMATION.m4v | 01:45 | Blue Throne reclamation
 SECURITY-nosound.m4v | 01:29 | Security room introduction
