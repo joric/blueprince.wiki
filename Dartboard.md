@@ -24,7 +24,7 @@ As the game progresses, more rules are introduced, see https://www.adamrb.com/bl
 
 ### caprica
 
-Mobile-frienly UI, supports all colors, mods and bullseye operations (read help).
+Mobile-frienly UI, supports all colors, mods and bullseye operations (read the help first).
 
 * Web: https://caprica.github.io/blue-prince-dartboard-solver/
 * Source code: https://github.com/caprica/blue-prince-dartboard-solver
