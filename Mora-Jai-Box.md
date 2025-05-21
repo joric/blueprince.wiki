@@ -19,7 +19,7 @@ In order to solve the puzzle you must set the color of the corner tiles. If you 
 
 </details>
 
-Each symbol has its color corresponding to the specific "realm" (in order of Sanctum doors): Frame - Orinda Aries (Black), Pentagon - Fenn Aries (Red), Mountain - Arch Aries (Yellow), Hourglass - Eraja (Purple), Heart - Corarica (Orange), Rainbow - Mora Jai (White), Puzzle - Verra (Pink), Rhombus - Nuance (Green), Doors - Mansion (Blue).
+Each symbol has its color corresponding to the specific "realm". In order of Sanctum doors: Frame - Orinda Aries (Black), Pentagon - Fenn Aries (Red), Mountain - Arch Aries (Yellow), Hourglass - Eraja (Purple), Heart - Corarica (Orange), Rainbow - Mora Jai (White), Puzzle - Verra (Pink), Rhombus - Nuance (Green), Doors - Mansion (Blue).
 
 From https://www.polygon.com/blue-prince-guides/559559/mora-jai-puzzle-boxs-how-to-solve
 
