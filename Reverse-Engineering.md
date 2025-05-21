@@ -1,4 +1,4 @@
-Kudos to [Hyphz](https://www.reddit.com/user/Hyphz/) for the posts.
+Kudos to [Hyphz](https://www.reddit.com/user/Hyphz/) for the posts. Also check out this datamining subreddit: https://www.reddit.com/r/BluePrince69/
 
 ## Decompiling
 
