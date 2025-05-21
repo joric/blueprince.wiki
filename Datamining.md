@@ -176,7 +176,7 @@ All room thumbnails are stored in 512x512 pngs in all possible rotations and mod
 
 ### Videos
 
-Name | Duration (Average) | Description
+Name | Time | Description
 ---|--:|---
 _INTRO.m4v | 03:14 | The "new game" cutscene
 ALZARA [1-6].m4v | 01:55 | Alzara predictions (from the Rumpus Room)
