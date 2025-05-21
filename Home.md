@@ -3,6 +3,12 @@ Welcome to the blueprince wiki!
 * Notable articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]], [[Walkthrough]], [[Reverse Engineering]].
 * Submit new links and suggestions to the [Issues](https://github.com/joric/blueprince/issues) section.
 
+## Solvers
+
+* [[Mora Jai box]]: https://joric.github.io/blueprince/
+* [[Dartboard]]: https://caprica.github.io/blue-prince-dartboard-solver/
+* [[Parlor]]: https://theshiftingquiet.github.io/Blue-Prince-Parlor-Solver/
+
 ## Assets
 
 See [[Reverse Engineering#Assets]].
