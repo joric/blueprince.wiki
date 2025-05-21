@@ -1,6 +1,6 @@
 There is no "true ending", it's just room 46 with ending credits and then freeplay with leftover objectives. That's basically, it.
 
-* Getting to the room 46 (THE-TRUE-ENDING.m4v, 05:53 cutscene).
+* Getting to the room 46 (05:53 cutscene aka THE-TRUE-ENDING.m4v).
 * Blue Throne reclamation - needs Crown, Scepter and Cursed Effigy (1:45 cutscene).
 * Clearing the tunnel, opening all the blue doors and the parlor boxes (01:02 cutscene).
 * Unlocking the [Atelier Maze](#atelier-maze) and getting to the draft version of room 46 (no cutscene).
