@@ -1,5 +1,5 @@
 ![TradingPostBox2_BP](https://github.com/user-attachments/assets/ce6a5779-74b8-44c5-9a92-6023a36f4b43)
-<br>_Trading Post puzzle. You have to guess the desired corner colors from the shapes._
+<br>_Trading Post puzzle. You have to guess the corner colors using the shapes as clues._
 
 <details>
 <summary>More pictures (click to expand)</summary>
