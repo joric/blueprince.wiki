@@ -19,3 +19,4 @@ The majority of the Blue Prince assets were made remotely by Davide Pellino from
 * https://blue-prince.fandom.com/wiki/Blue_Prince_Wiki
 * https://strategywiki.org/wiki/Blue_Prince
 * https://reddit.com/r/bluePrince
+* https://www.reddit.com/r/BluePrinceUncensored
