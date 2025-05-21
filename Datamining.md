@@ -176,22 +176,22 @@ All room thumbnails are stored in 512x512 pngs in all possible rotations and mod
 
 ### Videos
 
-Name | Description
----|---
-_INTRO.m4v | The "new game" cutscene
-ALZARA [1-6].m4v | Alzara predictions (from the Rumpus Room)
-ARCHIVES.m4v | Archives theme, black screen with music (10 secons)
-BOAT-[NORTH/SOUTH]-[ARRIVAL/DEPART].m4v | Boat animations
-end-of-day.m4v | End of the day background with the tent
-GROTTO.m4v | Blackbridge grotto opening after inserting microchips
-HSS_[A/B/C].m4v | Security room footages (login with "swangsonghss")
-OVERTURE.m4v | Dogubomb presents Blue Prince
-RECLAMATION.m4v | Blue Throne reclamation
-SECURITY-nosound.m4v | Security room introduction
-THE-TRUE-ENDING.m4v | Standard Room 46 ending (there is only one), 6 minutes
-WINDUP.m4v | Opening blue box in the end of the tunnel (1 minute)
-WIRES.m4v | Satellite dish after inserting Microchips
-x_demo-blueloop.m4v | Blue Prince logo on a looped blurry background (1 minute)
+Name | Duration (Average) | Description
+---|--:|---
+_INTRO.m4v | 03:14 | The "new game" cutscene
+ALZARA [1-6].m4v | 01:55 | Alzara predictions (from the Rumpus Room)
+ARCHIVES.m4v | 00:10 | Archives theme, black screen with music
+BOAT-[NORTH/SOUTH]-[ARRIVAL/DEPART].m4v | 00:10 | Boat animations
+end-of-day.m4v | 02:32 | End of the day background with the tent
+GROTTO.m4v | 00:56 | Blackbridge grotto opening after inserting microchips
+HSS_[A/B/C].m4v | 01:18 | Security room footages (login with "swangsonghss")
+OVERTURE.m4v | 02:30 | Dogubomb presents Blue Prince (security footage)
+RECLAMATION.m4v | 01:45 | Blue Throne reclamation
+SECURITY-nosound.m4v | 01:29 | Security room introduction
+THE-TRUE-ENDING.m4v | 05:53 | Standard Room 46 ending (there is only one)
+WINDUP.m4v | 01:02 | Opening blue box in the end of the tunnel
+WIRES.m4v | 00:32 | Satellite dish after inserting Microchips
+x_demo-blueloop.m4v | 00:54 | Blue Prince logo on a looped blurry background
 
 ## References
 
