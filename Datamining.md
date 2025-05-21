@@ -187,7 +187,7 @@ GROTTO.m4v | 00:56 | Blackbridge Grotto after getting all microchips
 HSS_[A/B/C].m4v | 01:18 | Security room footages after logging in with "swangsonghss"
 OVERTURE.m4v | 02:30 | Dogubomb presents Blue Prince (security footage)
 RECLAMATION.m4v | 01:45 | Blue Throne reclamation
-SECURITY-nosound.m4v | 01:29 | Security room introduction
+SECURITY-nosound.m4v | 01:29 | Security room cutscene
 THE-TRUE-ENDING.m4v | 05:53 | Standard Room 46 ending (there is only one)
 WINDUP.m4v | 01:02 | Opening blue box in the end of the tunnel
 WIRES.m4v | 00:32 | Blackbridge Grotto unlocks after powering up the Laboratory
