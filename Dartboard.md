@@ -5,7 +5,7 @@
 <summary>More pictures (click to expand)</summary>
 
 ![blue-prince-dartboard-puzzle-solver-feat](https://github.com/user-attachments/assets/02d16755-6d9d-46df-9b2f-6a20bdbff04c)
-<br>_Dartboard later in the game, with the outer ring for extra operations. The solution to this is 4 (20 ignored, (-3+3/3)^2=4)._
+<br>_Dartboard later in the game, with the outer ring for extra operations. The solution to this is 4: 20 ignored, (-3+3/3)^2=4._
 
 (Got all trophies at day 100, the 40th board still didn't have the outer ring, but had 10 simple questions in a row.)
 
