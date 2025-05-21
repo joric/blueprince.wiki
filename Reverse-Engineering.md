@@ -193,4 +193,8 @@ WINDUP.m4v | Opening blue box in the end of the tunnel (1 minute)
 WIRES.m4v | Satellite dish after inserting Microchips
 x_demo-blueloop.m4v | Blue Prince logo on a looped blurry background (1 minute)
 
+## References
 
+* https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng
+* https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2
+* https://www.reddit.com/r/BluePrince69/comments/1kguedm/basic_game_assets_export_and_unity_guide/
