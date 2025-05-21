@@ -196,5 +196,6 @@ x_demo-blueloop.m4v | Blue Prince logo on a looped blurry background (1 minute)
 ## References
 
 * https://www.reddit.com/r/BluePrince/comments/1k06b4c/reverse_engineering_and_the_rng
+* https://forums.somethingawful.com/showthread.php?threadid=4086243&pagenumber=31
 * https://www.cheathappens.com/show_board2.asp?headID=159152&titleID=81546&onPage=2
 * https://www.reddit.com/r/BluePrince69/comments/1kguedm/basic_game_assets_export_and_unity_guide/
