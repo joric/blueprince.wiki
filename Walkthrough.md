@@ -216,7 +216,7 @@ Numbering is from bottom right, counterclockwise. When all flames are lit, it op
 
 ### Gemstone Cavern
 
-Breaker box puzzle unlock the Gemstone Cavern which gives +2 gems each day. Also gives an access to the one of the blue flames valves.
+Breaker box puzzle (in the Utility Closet room) unlock the Gemstone Cavern which gives +2 gems each day. Also gives an access to the one of the blue flames valves.
 
 1. Set every button to green by pressing each button once.
 2. Click either button 1 or 6 to turn it blue.
