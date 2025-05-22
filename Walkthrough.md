@@ -203,7 +203,6 @@ Put scorch marks anywhere and rotate to combine narrow tiles. Sundial with micro
 * You can light candles in the Church to open a Piggy Bank.
 * You can open an old tunnel (near the blue flames), light the torch on the wall.
 
-
 ### Blue Flames
 
 See https://youtu.be/dngByd94KCw
@@ -215,7 +214,9 @@ See https://youtu.be/dngByd94KCw
 
 Numbering is from bottom right, counterclockwise. When all flames are lit, it opens entrance to the chess puzzle.
 
-### Breaker box puzzle
+### Gemstone Cavern
+
+Breaker box puzzle unlock the Gemstone Cavern which gives +2 gems each day. Also gives an access to the one of the blue flames valves.
 
 1. Set every button to green by pressing each button once.
 2. Click either button 1 or 6 to turn it blue.
