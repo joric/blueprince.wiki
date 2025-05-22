@@ -74,6 +74,7 @@ Python script only, no GUI.
 
 ## References
 
+* https://steamcommunity.com/sharedfiles/filedetails/?id=3465565584
 * https://gamerant.com/blue-prince-all-sanctum-mora-jai-puzzle-box-solutions/
 * https://gamerant.com/blue-prince-lost-and-found-room-mora-jai-puzzle-box-answer-solution/
 
