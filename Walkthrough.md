@@ -320,6 +320,8 @@ Taken from https://www.gamespot.com/gallery/blue-prince-found-floorplans-bluepri
 Each symbol has its own color. All sanctuary doors, left to right:
 Orinda Aries (Black), Fenn Aries (Red), Arch Aries (Yellow), Eraja (Purple), Corarica (Orange), Mora Jai (White), Verra (Pink), Nuance (Green). Also see [[Mora Jai Box]]. 
 
+Also see https://www.gamespot.com/gallery/blue-prince-sigil-puzzle-sanctum-solution/2900-6451/
+
 ### Atelier Maze
 
 You have to light dynamite in Trading Post, find a Watering Can, empty it, fill it from the Trading Post, check it in Coat Check,
