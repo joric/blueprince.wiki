@@ -383,6 +383,7 @@ It's possible to import trophies from other saves (namely Dare and Cursed trophi
 ## References
 
 * https://www.reddit.com/r/RoyaleHigh_Roblox/comments/1ctxi5g/throne_tower_complete_guide/
+* https://steamcommunity.com/sharedfiles/filedetails/?id=3465565584 (Mount Holly Archives by StephENT)
 
 
 
