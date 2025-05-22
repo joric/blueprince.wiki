@@ -19,7 +19,7 @@ In order to solve the puzzle you must set the colors of the corner tiles. If you
 
 </details>
 
-Each symbol has its own color corresponding to the specific "realm". In order of Sanctum doors: Plate - Orinda Aries (Black), Pentagon - Fenn Aries (Red), Mountain - Arch Aries (Yellow), Hourglass - Eraja (Purple), Cap - Corarica (Orange), Rainbow - Mora Jai (White), Jigsaw - Verra (Pink), Diamond - Nuance (Green), Door - Mansion (Blue).
+Each symbol has its own color corresponding to the specific "realm". In order of Sanctum doors: Plate - Orinda Aries (Black), Pentagon - Fenn Aries (Red), Mountain - Arch Aries (Yellow), Hourglass - Eraja (Purple), Heart - Corarica (Orange), Cap - Mora Jai (White), Jigsaw - Verra (Pink), Diamond - Nuance (Green), Door - Mansion (Blue).
 
 * Gray   - Acts as an empty space and has no function.
 * Black  - Moves all of the tiles in the row one to the right.
