@@ -7,7 +7,7 @@ Welcome to the blueprince wiki!
 
 See [[Datamining#Assets]].
 
-The majority of the Blue Prince assets were made by Davide Pellino in 8 years, working remotely from Avellino, Italy.
+The majority of the Blue Prince assets were made by Davide Pellino, 8 years working remotely from Avellino, Italy.
 
 * https://www.davidepellino.com/about.html
 * https://www.davidepellino.com/art-direction.html
