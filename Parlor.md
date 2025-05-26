@@ -19,7 +19,7 @@ Uses JS/JEXL logical expressions to define statements on the boxes.
 * Source code: https://github.com/TheShiftingQuiet/Blue-Prince-Parlor-Solver
 * Steam community: https://steamcommunity.com/sharedfiles/filedetails/?id=3481682257
 
-There is even an OCR built in, see https://youtu.be/5BayAGZtNHc
+There is even a built-in OCR, see https://youtu.be/5BayAGZtNHc
 
 Examples (click on the solution to go to the pre-filled solver):
 
