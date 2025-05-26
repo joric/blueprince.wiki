@@ -1,5 +1,6 @@
 Welcome to the blueprince wiki!
 
+* Online demo: https://joric.github.io/blueprince/
 * Notable articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]], [[Walkthrough]], [[Datamining]].
 * Submit new links and suggestions to the [Issues](https://github.com/joric/blueprince/issues) section.
 
