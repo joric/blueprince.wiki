@@ -149,17 +149,21 @@ EDGE PIERCE RARE: Furnace, Mail Room, Wine Cellar, Study, Gymnasium, Maid’s Ch
 EDGE PIERCE RARE G: Vault, Locksmith, Freezer, Attic, Music Room, Trophy Room, Servant’s Quarters, Laundry Room.
 ```
 
+A non-exhaustive thing from reverse engineering: The probability distribution of rooms changes on weeks 2 and 3.
+
+### Q&A
+
 After West Gate: I noticed that the Shelter activated on the Lavatory when I drafted it. Does the Lavatory actually have any negative effects other than being a dead end that doesn't have any other bonus?
 
-**Upd. From playing some time ago: When I sheltered the lavatory 2-3 items spawned in the room, otherwise it is just empty.**
+**From playing some time ago: When I sheltered the lavatory 2-3 items spawned in the room, otherwise it is just empty.**
 
 Rare Draft: Is there any actual point to the Chamber of Mirrors apart from screwing you by adding all your throwaways back into the deck? I got to the central button and it took me to an upside-down version where I couldn't do anything.
 
-**Upd. On the second floor of camber of mirrors are 4 closets/counters in the corners, inside you can find duplicate floorplans that you can add permanently to your deck, but you have to lower the appropriate glass walls to get to the appropriate closets of floor 2.**
+**On the second floor of camber of mirrors are 4 closets/counters in the corners, inside you can find duplicate floorplans that you can add permanently to your deck, but you have to lower the appropriate glass walls to get to the appropriate closets of floor 2.**
 
 Parlor: Some of the puzzles seem to be awkwardly designed and have short circuits. For example, I just got "One of the other statements is false." "One of the other boxes contains gems." "If you replace ONE in the other statements with BOTH they would both be false." I didn't bother working out the knights and knaves, I just opened the second box straight away because it being false is the only statement that could place the gems in a single box.
 
-A non-exhaustive thing from reverse engineering: The probability distribution of rooms changes on weeks 2 and 3.
+**There is a parlor solver that has a built in OCR and uses LLM engines to parse the statements, see [[Parlor]].**
 
 ## Trainers
 
