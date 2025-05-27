@@ -40,6 +40,42 @@ D#vnrl%TI_9q0euFPIx+wKRuNx%Aja2-AtuH1jtMSk2k%H1jXjUPor08QaeQE=p5l=LAIWaSYms-68SY
 
 In this case, search for "370 Opened" and set all them to true (there are 4 occurences, for all user profiles). Upload to site, download encrypted, rename to MtHollyBlueprint.es3 and you're good to go.
 
+## Trainers
+
+There is a lot of content but the game is pretty much unplayable as is. I use this trainer for unlimited dice and 2.5-5x speed:
+
+* https://flingtrainer.com/trainer/blue-prince-trainer/ (all the virus warnings are on you, run it in a sandbox if you want)
+
+It doesn't allow setting values to 0, but I got the [Key of Aries](https://www.gamespot.com/gallery/blue-prince-treasure-trove-royal-scepter/2900-6456/) by spending all resources. Note that ending the day in "Coat Check" (or any room) with "Blessing of the Monk" removes the room from the inner rooms RNG pool for the next day.
+
+## Assets
+
+It's very easy to extract, just use [Asset Ripper](https://assetripper.github.io/AssetRipper/articles/Downloads.html) on the Blue Prince directory.
+There are 1027 .png textures in `/Assets/Texture2D` and 25 .m4v videos in `Assets/VideoClip` (v1.04, 2025-04-30).
+
+### Textures
+
+All room thumbnails are stored in 512x512 pngs in all possible rotations and mods (up to 16 images per room).
+
+### Videos
+
+Name | Time | Description
+---|--:|---
+_INTRO.m4v | 03:14 | The "new game" cutscene
+ALZARA [1-6].m4v | 01:55 | Alzara predictions (from the Rumpus Room)
+ARCHIVES.m4v | 00:10 | Archives theme, black screen with music
+BOAT-[NORTH/SOUTH]-[ARRIVAL/DEPART].m4v | 00:10 | Boat animations
+end-of-day.m4v | 02:32 | End of the day background with the tent
+GROTTO.m4v | 00:56 | Blackbridge Grotto after getting all microchips
+HSS_[A/B/C].m4v | 01:18 | Security room footages after logging in with "swangsonghss"
+OVERTURE.m4v | 02:30 | Dogubomb presents Blue Prince (security footage)
+RECLAMATION.m4v | 01:45 | Blue Throne reclamation
+SECURITY-nosound.m4v | 01:29 | Security room cutscene
+THE-TRUE-ENDING.m4v | 05:53 | Standard Room 46 ending (there is only one)
+WINDUP.m4v | 01:02 | Opening blue box in the end of the tunnel
+WIRES.m4v | 00:32 | Blackbridge Grotto unlocks after powering up the Laboratory
+x_demo-blueloop.m4v | 00:54 | Blue Prince logo on a moving blurry background
+
 ## RNG
 
 ### Tips
@@ -164,42 +200,6 @@ Rare Draft: Is there any actual point to the Chamber of Mirrors apart from screw
 Parlor: Some of the puzzles seem to be awkwardly designed and have short circuits. For example, I just got "One of the other statements is false." "One of the other boxes contains gems." "If you replace ONE in the other statements with BOTH they would both be false." I didn't bother working out the knights and knaves, I just opened the second box straight away because it being false is the only statement that could place the gems in a single box.
 
 **There is a parlor solver that has a built in OCR and uses LLM engines to parse the statements, see [[Parlor]].**
-
-## Trainers
-
-There is a lot of content but the game is pretty much unplayable as is. I use this trainer for unlimited dice and 2.5-5x speed:
-
-* https://flingtrainer.com/trainer/blue-prince-trainer/ (all the virus warnings are on you, run it in a sandbox if you want)
-
-It doesn't allow setting values to 0, but I got the [Key of Aries](https://www.gamespot.com/gallery/blue-prince-treasure-trove-royal-scepter/2900-6456/) by spending all resources. Note that ending the day in "Coat Check" (or any room) with "Blessing of the Monk" removes the room from the inner rooms RNG pool for the next day.
-
-## Assets
-
-It's very easy to extract, just use [Asset Ripper](https://assetripper.github.io/AssetRipper/articles/Downloads.html) on the Blue Prince directory.
-There are 1027 .png textures in `/Assets/Texture2D` and 25 .m4v videos in `Assets/VideoClip` (v1.04, 2025-04-30).
-
-### Textures
-
-All room thumbnails are stored in 512x512 pngs in all possible rotations and mods (up to 16 images per room).
-
-### Videos
-
-Name | Time | Description
----|--:|---
-_INTRO.m4v | 03:14 | The "new game" cutscene
-ALZARA [1-6].m4v | 01:55 | Alzara predictions (from the Rumpus Room)
-ARCHIVES.m4v | 00:10 | Archives theme, black screen with music
-BOAT-[NORTH/SOUTH]-[ARRIVAL/DEPART].m4v | 00:10 | Boat animations
-end-of-day.m4v | 02:32 | End of the day background with the tent
-GROTTO.m4v | 00:56 | Blackbridge Grotto after getting all microchips
-HSS_[A/B/C].m4v | 01:18 | Security room footages after logging in with "swangsonghss"
-OVERTURE.m4v | 02:30 | Dogubomb presents Blue Prince (security footage)
-RECLAMATION.m4v | 01:45 | Blue Throne reclamation
-SECURITY-nosound.m4v | 01:29 | Security room cutscene
-THE-TRUE-ENDING.m4v | 05:53 | Standard Room 46 ending (there is only one)
-WINDUP.m4v | 01:02 | Opening blue box in the end of the tunnel
-WIRES.m4v | 00:32 | Blackbridge Grotto unlocks after powering up the Laboratory
-x_demo-blueloop.m4v | 00:54 | Blue Prince logo on a moving blurry background
 
 ## References
 
