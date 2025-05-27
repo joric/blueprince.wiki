@@ -1,6 +1,6 @@
 Welcome to the blueprince wiki!
 
-* Live demo: https://joric.github.io/blueprince/
+* Live demo (just the Mora Jai solver for now): https://joric.github.io/blueprince/
 * Notable articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]], [[Walkthrough]], [[Datamining]].
 * Submit new links and suggestions to the [Issues](https://github.com/joric/blueprince/issues) section.
 
