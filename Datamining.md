@@ -195,7 +195,7 @@ After West Gate: I noticed that the Shelter activated on the Lavatory when I dra
 
 Rare Draft: Is there any actual point to the Chamber of Mirrors apart from screwing you by adding all your throwaways back into the deck? I got to the central button and it took me to an upside-down version where I couldn't do anything.
 
-**On the second floor of camber of mirrors are 4 closets/counters in the corners, inside you can find duplicate floorplans that you can add permanently to your deck, but you have to lower the appropriate glass walls to get to the appropriate closets of floor 2.**
+**On the second floor of chamber of mirrors are 4 closets/counters in the corners, inside you can find duplicate floorplans that you can add permanently to your deck, but you have to lower the appropriate glass walls to get to the appropriate closets of floor 2.**
 
 Parlor: Some of the puzzles seem to be awkwardly designed and have short circuits. For example, I just got "One of the other statements is false." "One of the other boxes contains gems." "If you replace ONE in the other statements with BOTH they would both be false." I didn't bother working out the knights and knaves, I just opened the second box straight away because it being false is the only statement that could place the gems in a single box.
 
