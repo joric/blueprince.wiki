@@ -199,7 +199,7 @@ Rare Draft: Is there any actual point to the Chamber of Mirrors apart from screw
 
 Parlor: Some of the puzzles seem to be awkwardly designed and have short circuits. For example, I just got "One of the other statements is false." "One of the other boxes contains gems." "If you replace ONE in the other statements with BOTH they would both be false." I didn't bother working out the knights and knaves, I just opened the second box straight away because it being false is the only statement that could place the gems in a single box.
 
-**Two clear contradictions, without any additional information, logically imply that the gem is in the remaining box. There is a parlor solver with a built-in OCR, that can use LLM to convert the statements into JSX expressions, see [[Parlor]].**
+**Two clear contradictions, independent of the third statement, logically imply that the gem is in the remaining box. There is a parlor solver with a built-in OCR, that can use LLM to convert the statements into JSX expressions, see [[Parlor]].**
 
 ## References
 
