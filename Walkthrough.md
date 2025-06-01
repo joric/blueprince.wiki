@@ -14,14 +14,16 @@ From https://youtu.be/h5K1kUce-CA
 
 ### Passwords
 
+Safes have multiple solutions, see https://www.reddit.com/r/BluePrince69/comments/1kws6e2/can_someone_please_check_if_8984_comes_up/
+
 Сode | Place
 -----|---
-0415 | Painting room
-1225 | Bodour
+0415, 1504, 154, 415 | Painting room
+1225, 2512 | Bodour
 0303 | Office
-1208 | Study 
+1208, 128 | Study 
 0303 | Office
-1108 | Drafting Studio
+1108, 811, 118 | Drafting Studio
 MAY8 | Red Door
 1128 | Apple Orchid
 
