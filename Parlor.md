@@ -1,5 +1,5 @@
 ![puzzle-box-examples-1](https://github.com/user-attachments/assets/dad8ea7b-cb6f-4b56-9967-ca0367cf1935)
-<br>_Courtesy of [dualshockers.com](https://www.dualshockers.com/blue-prince-how-to-solve-the-three-box-puzzle/). The answer is BLUE. _
+<br>_Courtesy of [dualshockers.com](https://www.dualshockers.com/blue-prince-how-to-solve-the-three-box-puzzle/). The answer is BLUE._
 
 The solution is supposed to be logical. In case if two opposing statements on the boxes the remaining box has the prize.
 
