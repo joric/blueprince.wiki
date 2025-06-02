@@ -1,5 +1,6 @@
-![blue-prince-solve-parlor-game-solutions-white-blue-red-box-puzzle](https://github.com/user-attachments/assets/94015366-82ee-4700-bd49-f6c313ae4c07)
-<br>_Courtesy of [gamerant.com](https://gamerant.com/blue-prince-parlor-game-solution-three-boxes-puzzle-white-blue-black-box/)._
+![puzzle-box-examples-1](https://github.com/user-attachments/assets/7bcfc02a-c693-4261-b391-ccd312cd902d)
+
+<br>_Courtesy of [dualshockers.com](https://www.dualshockers.com/blue-prince-how-to-solve-the-three-box-puzzle/)._
 
 The solution is supposed to be logical. In case if two opposing statements on the boxes the remaining box has the prize.
 
