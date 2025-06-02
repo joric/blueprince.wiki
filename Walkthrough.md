@@ -20,7 +20,6 @@ Safes have multiple solutions, see https://www.reddit.com/r/BluePrince69/comment
 -----|---
 0415, 1504, 154, 415 | Drawing Room
 1225, 2512 | Bodour
-0303 | Office
 1208, 128, 0812, 812 | Study 
 0303 | Office
 1108, 811, 118 | Drafting Studio
