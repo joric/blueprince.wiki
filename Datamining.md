@@ -187,7 +187,7 @@ EDGE PIERCE RARE G: Vault, Locksmith, Freezer, Attic, Music Room, Trophy Room, S
 
 A non-exhaustive thing from reverse engineering: The probability distribution of rooms changes on weeks 2 and 3.
 
-### Parlor
+## Parlor
 
 From https://www.reddit.com/r/BluePrince69/comments/1l7806z/all_parlor_puzzle_solutions/
 
