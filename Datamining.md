@@ -209,7 +209,7 @@ I didn't find all of these in one place in a guide or anywhere so I tried to put
 
 I cleaned the Parlor.prefab file from anything confusing and wrote a dumb python script to look for "name: Solution" and print the puzzles as a .csv file. I removed <size=8> or whatever tags they used for size but kept <BR> to see line breaks. Sometimes the text is enclosed in '' sometimes not, didn't bother with that... Hopefully they are ok, I only checked first 2. :D
 
-To find the solution when the game is running you can look into __SYSTEM/Room Spawn Pools/Parlor(Clone)001/_GAMEPLAY/PARLOR GAME go into its FSM and find the value of variable 'Solution'.
+To find the solution when the game is running you can look into `__SYSTEM/Room Spawn Pools/Parlor(Clone)001/_GAMEPLAY/PARLOR GAME` go into its FSM and find the value of variable 'Solution'.
 
 TDLR spreadsheet is here: https://docs.google.com/spreadsheets/d/1VfC0junaYKqOzfZDK-JvoDyU-vH7Qq0w/
 
