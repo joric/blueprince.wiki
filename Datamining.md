@@ -205,7 +205,7 @@ Parlor: Some of the puzzles seem to be awkwardly designed and have short circuit
 
 From https://www.reddit.com/r/BluePrince69/comments/1l7806z/all_parlor_puzzle_solutions/
 
-* I didn't find all of these in one place in a guide or anywhere so I tried to put them together, maybe could be useful for someone. Luckily they are all placed inside FSM variables in game objects called 1-120 under "THE PUZZLES (1-100)" game object. 10 of them are just empty, so there's 110 in total I guess.
+I didn't find all of these in one place in a guide or anywhere so I tried to put them together, maybe could be useful for someone. Luckily they are all placed inside FSM variables in game objects called 1-120 under "THE PUZZLES (1-100)" game object. 10 of them are just empty, so there's 110 in total I guess.
 
 I cleaned the Parlor.prefab file from anything confusing and wrote a dumb python script to look for "name: Solution" and print the puzzles as a .csv file. I removed <size=8> or whatever tags they used for size but kept <BR> to see line breaks. Sometimes the text is enclosed in '' sometimes not, didn't bother with that... Hopefully they are ok, I only checked first 2. :D
 
