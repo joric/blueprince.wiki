@@ -187,18 +187,6 @@ EDGE PIERCE RARE G: Vault, Locksmith, Freezer, Attic, Music Room, Trophy Room, S
 
 A non-exhaustive thing from reverse engineering: The probability distribution of rooms changes on weeks 2 and 3.
 
-## Parlor
-
-From https://www.reddit.com/r/BluePrince69/comments/1l7806z/all_parlor_puzzle_solutions/
-
-* I didn't find all of these in one place in a guide or anywhere so I tried to put them together, maybe could be useful for someone. Luckily they are all placed inside FSM variables in game objects called 1-120 under "THE PUZZLES (1-100)" game object. 10 of them are just empty, so there's 110 in total I guess.
-
-I cleaned the Parlor.prefab file from anything confusing and wrote a dumb python script to look for "name: Solution" and print the puzzles as a .csv file. I removed <size=8> or whatever tags they used for size but kept <BR> to see line breaks. Sometimes the text is enclosed in '' sometimes not, didn't bother with that... Hopefully they are ok, I only checked first 2. :D
-
-To find the solution when the game is running you can look into __SYSTEM/Room Spawn Pools/Parlor(Clone)001/_GAMEPLAY/PARLOR GAME go into its FSM and find the value of variable 'Solution'.
-
-TDLR spreadsheet is here: https://docs.google.com/spreadsheets/d/1VfC0junaYKqOzfZDK-JvoDyU-vH7Qq0w/
-
 ### Q&A
 
 After West Gate: I noticed that the Shelter activated on the Lavatory when I drafted it. Does the Lavatory actually have any negative effects other than being a dead end that doesn't have any other bonus?
@@ -212,6 +200,18 @@ Rare Draft: Is there any actual point to the Chamber of Mirrors apart from screw
 Parlor: Some of the puzzles seem to be awkwardly designed and have short circuits. For example, I just got "One of the other statements is false." "One of the other boxes contains gems." "If you replace ONE in the other statements with BOTH they would both be false." I didn't bother working out the knights and knaves, I just opened the second box straight away because it being false is the only statement that could place the gems in a single box.
 
 **Two clear contradictions, independent of the third statement, logically imply that the gem is in the third box. There is a parlor solver with a built-in OCR, that can use LLM to convert the statements into JSX expressions, see [[Parlor]].**
+
+## Parlor
+
+From https://www.reddit.com/r/BluePrince69/comments/1l7806z/all_parlor_puzzle_solutions/
+
+* I didn't find all of these in one place in a guide or anywhere so I tried to put them together, maybe could be useful for someone. Luckily they are all placed inside FSM variables in game objects called 1-120 under "THE PUZZLES (1-100)" game object. 10 of them are just empty, so there's 110 in total I guess.
+
+I cleaned the Parlor.prefab file from anything confusing and wrote a dumb python script to look for "name: Solution" and print the puzzles as a .csv file. I removed <size=8> or whatever tags they used for size but kept <BR> to see line breaks. Sometimes the text is enclosed in '' sometimes not, didn't bother with that... Hopefully they are ok, I only checked first 2. :D
+
+To find the solution when the game is running you can look into __SYSTEM/Room Spawn Pools/Parlor(Clone)001/_GAMEPLAY/PARLOR GAME go into its FSM and find the value of variable 'Solution'.
+
+TDLR spreadsheet is here: https://docs.google.com/spreadsheets/d/1VfC0junaYKqOzfZDK-JvoDyU-vH7Qq0w/
 
 ## References
 
