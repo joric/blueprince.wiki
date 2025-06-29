@@ -32,7 +32,7 @@ Blue Box | White Box | Black Box | Solution |
 
 ## Solutions
 
-From https://www.reddit.com/r/BluePrince69/comments/1l7806z/all_parlor_puzzle_solutions/
+Ripped from data files, see https://www.reddit.com/r/BluePrince69/comments/1l7806z/all_parlor_puzzle_solutions/
 
 |Solution|1 Blue|2 White|3 Black|
 |:----|:----|:----|:----|
