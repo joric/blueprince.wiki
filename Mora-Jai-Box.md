@@ -42,6 +42,12 @@ Select color from palette, click on the tiles to toggle color. Click on the play
 * Source code: https://github.com/joric/blueprince/
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 
+### eestsoftware
+
+* Web: https://eestsoftware.github.io/MoraJaiBox/
+* Source code: https://github.com/eestsoftware/MoraJaiBox/
+* https://www.reddit.com/r/BluePrince/comments/1lawalp/i_made_a_website_where_you_can_create_and_share/
+
 ### zuk310
 
 * Web: https://zuk310.github.io/mora-jai-solver/
