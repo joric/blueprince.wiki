@@ -42,6 +42,12 @@ Select color from palette, click on the tiles to toggle color. Click on the play
 * Source code: https://github.com/joric/blueprince/
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 
+### zuk310
+
+* Web: https://zuk310.github.io/mora-jai-solver/
+* Source code: https://github.com/zuk310/mora-jai-solver/
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1lmp6bx/create_the_longest_box/n0990dz/
+
 ### zzAIMoo
 
 Uses a mix of BFS (Breadth First Search) up to 7 steps, if that doesn't solve it then uses IDDFS.
