@@ -46,7 +46,7 @@ Select color from palette, click on the tiles to toggle color. Click on the play
 
 * Web: https://zuk310.github.io/mora-jai-solver/
 * Source code: https://github.com/zuk310/mora-jai-solver/
-* Reddit: https://www.reddit.com/r/BluePrince/comments/1lmp6bx/create_the_longest_box/n0990dz/
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1lmp6bx/create_the_longest_box/
 
 ### zzAIMoo
 
