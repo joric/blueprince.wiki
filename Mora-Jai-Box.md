@@ -46,7 +46,7 @@ Select color from palette, click on the tiles to toggle color. Click on the play
 
 * Web: https://eestsoftware.github.io/MoraJaiBox/
 * Source code: https://github.com/eestsoftware/MoraJaiBox/
-* https://www.reddit.com/r/BluePrince/comments/1lawalp/i_made_a_website_where_you_can_create_and_share/
+* Reddit: https://www.reddit.com/r/BluePrince/comments/1lawalp/i_made_a_website_where_you_can_create_and_share/
 
 ### zuk310
 
