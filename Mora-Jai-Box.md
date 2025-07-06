@@ -1,9 +1,7 @@
 ![TradingPostBox2_BP](https://github.com/user-attachments/assets/ce6a5779-74b8-44c5-9a92-6023a36f4b43)
 <br>_Trading Post puzzle. You have to set the corner tiles to the specific colors using the shapes as clues._
 
-Mora Jai is the fictional country from which these box puzzles originate (Sanctum Door 6).
-
-In order to solve the puzzle you must set the colors of the corner tiles. If you can't find it in the clues, just try pressing the corners (wrong color resets the puzzle). The corner shapes may differ, e.g. in a few puzzles in the Rough Draft Maze (namely Blueprints i1-i5) opposing corners have different symbols.
+Mora Jai is the fictional country from which these box puzzles originate (Sanctum Door 6). In order to solve the puzzle you must set the colors of the corner tiles. If you can't find it in the clues, just try pressing the corners (wrong color resets the puzzle). The corner shapes may differ, e.g. in a few puzzles in the Rough Draft Maze (namely Blueprints i1-i5) opposing corners have different symbols.
 
 <details>
 <summary>More pictures (click to expand)</summary>
