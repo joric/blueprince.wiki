@@ -42,6 +42,8 @@ Select color from palette, click on the tiles to toggle color. Click on the play
 * Source code: https://github.com/joric/blueprince/
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 
+You can also press Ctrl+C anywhere to copy board colors and Ctrl+V to paste colors or base64-encoded patterns from eestsoftware.
+
 ### eestsoftware
 
 * Web: https://eestsoftware.github.io/MoraJaiBox/
