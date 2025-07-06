@@ -27,7 +27,7 @@ Select color from palette, click on the tiles to toggle color. Click on the play
 * Source code: https://github.com/joric/blueprince/
 * Reddit: https://www.reddit.com/r/BluePrince/comments/1kefpbv/i_made_a_puzzle_box_solver
 
-You can also press Ctrl+C / Ctrl+V anywhere to copy/paste board colors (or base64-encoded patterns from eestsoftware).
+You can also press Ctrl+C/Ctrl+V anywhere to copy/paste board colors (or base64-encoded patterns from eestsoftware).
 
 ### eestsoftware
 
