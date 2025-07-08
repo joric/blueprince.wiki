@@ -15,7 +15,7 @@
 
 </details>
 
-Mora Jai is the fictional country from which these box puzzles originate (Sanctum Door 6). In order to solve the puzzle you must set the colors of the corner tiles. If you can't find clues, just try pressing the corners (wrong color resets the puzzle). The corner shapes may differ, e.g. in the Rough Draft Maze (namely Blueprints i1-i5) opposing corners have different symbols.
+Mora Jai is the fictional country from which these box puzzles originate (Sanctum Door 6). In order to solve the puzzle you must set the colors of the corner tiles. If you can't find clues, just try pressing the corners (wrong color resets the puzzle). The corner shapes may differ, e.g. in the Atelier Maze (namely Blueprints i1-i5) opposing corners have different symbols.
 
 ## Solvers
 
