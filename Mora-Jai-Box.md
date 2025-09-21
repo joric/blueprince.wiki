@@ -1,3 +1,5 @@
+* **New!** [Max difficulty puzzle box challenges & computer analysis](https://www.reddit.com/r/BluePrince/comments/1mf7cn6/max_difficulty_puzzle_box_challenges_computer/)
+
 ![TradingPostBox2_BP](https://github.com/user-attachments/assets/ce6a5779-74b8-44c5-9a92-6023a36f4b43)
 <br>_Trading Post puzzle. You have to set the corner tiles to the specific colors using the shapes as clues._
 
