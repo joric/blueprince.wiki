@@ -77,7 +77,7 @@ Each symbol has its own color corresponding to the specific "realm". In order of
 
 * Gray   - Acts as an empty space and has no function.
 * Black  - Moves all of the tiles in the row one to the right.
-* Red    - Turns all white tiles black and all black tiles red.
+* Red    - Turns all white tiles black and all black tiles red <sup>1</sup>.
 * Green  - Swaps positions with a tile in the opposite position.
 * Yellow - Moves up one position.
 * Pink   - Rotates every adjacent tile one clockwise position.
@@ -86,7 +86,7 @@ Each symbol has its own color corresponding to the specific "realm". In order of
 * White  - Expands outwards if there are any adjacent gray tiles. If there are none, the tile disappears.
 * Blue   - Copies the ability of the tile in the middle of the 3x3 grid.
 
-**Update.** the blue rule apparently affects colors of the red rule, see [c8e666bb](https://github.com/joric/blueprince/commit/c8e666bb5e74e24a9060cd9a3bf09ac10e96062c).
+1. The blue rule apparently affects colors of the red rule, see [c8e666bb](https://github.com/joric/blueprince/commit/c8e666bb5e74e24a9060cd9a3bf09ac10e96062c).
 
 ## References
 
