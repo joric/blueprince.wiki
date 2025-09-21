@@ -86,6 +86,8 @@ Each symbol has its own color corresponding to the specific "realm". In order of
 * White  - Expands outwards if there are any adjacent gray tiles. If there are none, the tile disappears.
 * Blue   - Copies the ability of the tile in the middle of the 3x3 grid.
 
+**Update.** the blue rule apparently affects colors of the red rule, see [c8e666bb](https://github.com/joric/blueprince/commit/c8e666bb5e74e24a9060cd9a3bf09ac10e96062c).
+
 ## References
 
 * https://steamcommunity.com/sharedfiles/filedetails/?id=3465565584
