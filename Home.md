@@ -1,4 +1,4 @@
-Welcome to the blueprince wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) and [Subnautica 2](https://github.com/joric/subnautica/wiki/) wikis.
+Welcome to the blueprince wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) and [Subnautica](https://github.com/joric/subnautica/wiki/) wikis.
 
 * Live demo (just the Mora Jai solver for now): https://joric.github.io/blueprince/
 * Notable articles: [[Mora Jai Box]], [[Dartboard]], [[Parlor]], [[Walkthrough]], [[Datamining]].
