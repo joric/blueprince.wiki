@@ -8,7 +8,7 @@ Welcome to the blueprince wiki! Also see my [Supraworld](https://github.com/jori
 
 See [[Datamining#Assets]].
 
-The majority of the Blue Prince game was made by Davide Pellino, working remotely from Avellino, Italy for 8 years.
+The majority of the Blue Prince was made by Davide Pellino, working remotely from Avellino, Italy for 8 years.
 
 * https://www.davidepellino.com/about.html
 * https://www.davidepellino.com/art-direction.html
