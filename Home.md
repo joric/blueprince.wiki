@@ -8,7 +8,7 @@ Welcome to the blueprince wiki! Also see my [Supraworld](https://github.com/jori
 
 See [[Datamining#Assets]].
 
-The majority of Blue Prince was made by Davide Pellino, working remotely from Avellino, Italy for 8 years.
+The majority of Blue Prince was made by Davide Pellino, working remotely from Avellino, Italy for 8 years (not Tonda Ros).
 
 * https://www.davidepellino.com/about.html
 * https://www.davidepellino.com/art-direction.html
